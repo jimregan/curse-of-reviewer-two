@@ -1,7 +1,3 @@
-Perfect! Josie becomes the legendary champion of the French branch of Ambika's strength-training disciples, and Katya gets her well-earned special advantage.
-
-Here is the revised Trial, ready for the game booklet.
-
 # **The Three Sacred Trials of Frenchness**
 
 *Strength, devotion and melted cheese.*
@@ -93,8 +89,6 @@ At an inconvenient moment, an irresistibly adorable cat enters the banquet hall,
 
 ## **The Artefact**
 
-[Boëttes, registres, layettes - Exposition numérique des Archives d'Avignon](https://images.openai.com/static-rsc-4/5JHzO6rnldqGNETR3OfJJ9vhJDf1zIJvSqL0xZt39fqox-sDMGjOTpiVZ0DpBsX1-7OGWfIzFhAgVR-OX_p_5Itdl2Od4xm9V_Tq4dwCbbgAhwDsNPcUI6JpEfeOSYyeWAi_k8qUOPI6-67PL7w_QM7Y-S5Df0TlLex1LDQYMiI?purpose=inline)
-
 **The Royal Certificate of Frenchness**
 
 Awarded for exceptional devotion, demonstrable strength and distinguished service to melted cheese.
@@ -108,7 +102,3 @@ Its academic relevance is questionable. Its administrative authority is absolute
 The High Council reluctantly grants the certificate anyway, on the condition that Charlotte accepts responsibility for organising the next fondue party and that every member of the party solemnly declares:
 
 # **LONG LIVE CHEESE!**
-
-The Trial now incorporates the real stories of Josie, Katya, Tino and your shared experiences with Ambika. I've limited Katya's automatic success to once during the Trial and replaced the optional d6 table with DM-selected dares to preserve the original game's d20-only system. The fictional embellishments and proposed Artefact power remain as drafted.
-
-I think four illustrations would work particularly well alongside this Trial: the enchanted barbell, the matrimonial paperwork, the Fondue of Fate and the Royal Certificate of Frenchness itself, all matching your character card's gothic style.

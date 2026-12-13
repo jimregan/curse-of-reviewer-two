@@ -97,9 +97,7 @@ The cafeteria begins to shake.
 
 From within the industrial oven emerges an unspeakable creature.
 
-[Grotesque Anthropomorphic Food Characters Midjourney Prompt | PromptBase](https://images.openai.com/static-rsc-4/Ep7Akl3XUTxm8cYBALqG-qgTN7GmviFPCd5cLNUWldL2N_-EhH8M5DyikaSL3Oj3WH775fhEgUdfPU3f-4Vsa-OcHy3VHA63bnUC7BltDcS0q34QYM3qarLEeI0PZ_BIH7kXNNcYk7h1G3I4KQFM29cKxvb4CnxL3SA81t_GG3s?purpose=inline)
-
-**THE BANANA PIZZA**
+**[THE BANANA PIZZA](card.png)**
 
 *Culinary Abomination. Enemy of Tradition. Destroyer of Civilisation.*
 

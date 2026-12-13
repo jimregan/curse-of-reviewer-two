@@ -1,7 +1,3 @@
-That establishes **Historiska museet, Stockholm**, as the setting. The museum's medieval exhibitions provide the backdrop, while the actual danskroki session is the party's destination.
-
-I would consolidate everything agreed so far into the following structure.
-
 # **The Siege of Danskroki**
 
 *The Battle of the Last Drawing Stool*
@@ -71,14 +67,3 @@ She willingly hands it over, provided the party helps her find somewhere to sit.
 > "Oh, you can have that. I think it's from last time."
 
 She then takes out her pencils and begins drawing, unaware that she has been the final boss of an entire adventure.
-
-## **Suggested additional comic details**
-
-These are new suggestions, rather than established elements of the Trial.
-
-- **The Museum's Oldest Exhibit:** Eventually, the museum staff start questioning whether the latest incarnation of the Grand Banya belongs in the medieval collection.
-- **The Archaeological Sandwich:** The only object in the banyatank whose presence she can explain. She made it this morning.
-- **The Final Insult:** Having survived the entire ordeal, the party discovers that the Grand Banya is exceptionally good at drawing.
-- **The Drawing Challenge:** The DM gives the players thirty seconds to sketch a dancer. The Grand Banya compliments their efforts, regardless of the results.
-
-I would make the peaceful resolution just as mechanically valid as defeating the boss through combat. The ultimate joke is that the entire catastrophe could have been avoided by offering a nice old lady a chair.
