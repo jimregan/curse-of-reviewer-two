@@ -17,5 +17,5 @@ The saved conversation (`Trial_ 509 Fridge.html`) ends during the interview. The
 
 ## Card checks
 
-- [The Forbidden Fridge — The Ghost of 509](card4.png) is 1122 × 1402 (roughly 4:5). The other three cards are 1024 × 1536 (2:3). The caption describes the fridge after confiscation. Its placement in the Trial remains open.
+- [The Forbidden Fridge — The Ghost of 509](card4.png) matches the other three cards at 1024 × 1536 (2:3). The caption describes the fridge after confiscation. Its placement in the Trial remains open.
 - [The Last Lapin Kulta](card1.png) clears all Stress from one character, as does the Coffee of Clarity. Both powers are preserved.
