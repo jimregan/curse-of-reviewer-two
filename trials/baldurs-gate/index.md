@@ -1,5 +1,3 @@
-Updated booklet entry, with the Chronometer's once-per-evening power now formally established and consistent with the Final Defence rules.
-
 # Trial: The Allure of Baldur's Gate
 
 *Location: The Forgotten Realm · Artefact: The Chronometer of Productivity*
@@ -179,5 +177,3 @@ Never make the side quests feel like obvious filler. The party should be able to
 The academic parallel is deliberate: collecting more data, following another interesting avenue, reading another paper or refining another detail can all be worthwhile without bringing you any closer to finishing the thesis.
 
 The One More Quest cannot truly be killed. It can only be resisted. And even when the party returns to KTH, one of the Chronometer's hands will still point towards something they haven't investigated yet.
-
-The Chronometer's power is now part of the established Trial text.
