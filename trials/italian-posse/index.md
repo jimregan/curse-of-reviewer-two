@@ -182,5 +182,3 @@ Encourage ridiculous arguments, theatrical speeches and creative solutions. The 
 The central joke is not that Italians are irrational about food.
 
 **The central joke is that the Italians are right.**
-
-This is a complete playable first draft. I have proposed the cafeteria setting, the three recruitment encounters, the Spirit of Culinary Relativism and the reward because those details weren't yet established. The numerical challenges follow the game's d20 system; the Seal's power and the posse's special action are suggestions for approval.

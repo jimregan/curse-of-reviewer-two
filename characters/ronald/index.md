@@ -5,7 +5,7 @@
 **Read aloud:**  
 “Ronald is a laid-back prophet of mechanical rebellion: a researcher in robotics and dialogue systems who set out to teach machines meaningful social interaction, only to discover that he had instead created a punk scene.”
 
-### Character text for the booklet
+### Background
 Ronald moves through chaos with the calm confidence of a man who has seen both academia and the mosh pit and concluded that the mosh pit is, on balance, the more orderly institution. A researcher in robotics and dialogue systems, he works at the intersection of technology and human communication, designing agent behaviours that make social interactions more meaningful, more natural, and occasionally more alarming than anyone intended. Having completed his PhD at KTH, with a graduate internship at Disney Research, Ronald has devoted himself to the noble cause of making machines more socially adept.
 
 Unfortunately, his robots have taken the lesson slightly too much to heart.

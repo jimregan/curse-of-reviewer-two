@@ -1,22 +1,26 @@
-I'd make this a set of five individual food cards, all in the same portrait dimensions and gothic engraving style as The Last Lapin Kulta and Tuplapukki.
+# Max — original food card proposal
 
-The fun mechanic would be that players roll to discover what Max actually serves them, rather than choosing which card they receive.
-Proposed food roll
+Five individual portrait cards, including the existing *The Mediocre Meal*. The four additional illustrations follow the parchment palette, engraved linework, decorative borders and proportions of *The Last Lapin Kulta* and *Tuplapukki*.
+
+## Proposed food roll
+
+Players roll to discover what Max serves them.
+
 Roll d20 + Resourcefulness when collecting an order.
-Result	Food received	Effect
-1–9	Raw Chicken Burger or Finger Pie	Inedible. If Bram eats it, he suffers an Upset Stomach.
-10–14	The Mediocre Meal	Edible, unremarkable, reasonably OK.
-15+	Perfectly Acceptable Milkshake or Average but Not Terrible Coffee	Refreshing. Clear 1 Stress from the drinker.
-Natural 20	Choice of food	Choose a safe item, with an additional benefit narrated by the player.
+
+| Result | Food received | Effect |
+| --- | --- | --- |
+| 1–9 | Raw Chicken Burger or Finger Pie | Inedible. If Bram eats it, he suffers an Upset Stomach. |
+| 10–14 | The Mediocre Meal | Edible, unremarkable, reasonably OK. |
+| 15+ | Perfectly Acceptable Milkshake or Average but Not Terrible Coffee | Refreshing. Clear 1 Stress from the drinker. |
+| Natural 20 | Choice of food | Choose a safe item, with an additional benefit narrated by the player. |
 
 For the two dangerous foods, the DM can choose which horror appears, or alternate between them. This uses the existing roll thresholds, although the food table and refreshing effects are proposed additions.
 
 The milkshake and coffee should be genuinely safe, which makes them almost miraculous in this setting.
 
-I'll make the four new individual cards now, retaining the existing Mediocre Meal card as the fifth.
+## Proposed wording
 
-The four new cards are illustrated separately, with the same parchment palette, engraved linework, decorative borders and portrait proportions as your references.
+The printed cards differ from the table. The original proposal used the titles *Perfectly Acceptable Milkshake* and *Average but Not Terrible Coffee*, both with the text “Consume to clear 1 Stress.”
 
-One refinement before printing: the generated text isn't completely consistent with the proposed food-roll table. I'd standardise the final card wording, especially the milkshake and coffee, so both explicitly say “Consume to clear 1 Stress.”
-
-I'd also rename the drink cards to your original, more understated titles: Perfectly Acceptable Milkshake and Average but Not Terrible Coffee. Those fit the Max Trial's humour better.
+See the [trial appendix](index.md) for the clarification about the Coffee of Clarity.
