@@ -22,9 +22,3 @@ That gives us scope to make her a slightly more formidable character. I particul
 - An enormous sack of industry gold.
 - The Longbow of the Industrial Defector.
 
-I've proposed two changes based on her Instagram bio:
-
-- Increased Rigour to 2 to reflect her engineering expertise, keeping the four-point stat budget.
-- Replaced the binoculars with a longbow, reflecting her interest in archery.
-
-For the illustration, I'd suggest Bahar as a gothic wandering bard with a longbow slung across her back, conducting a congregation of grotesque Furhat spiders with a microphone, whilst staring longingly at a completely oblivious little dog in the distance.
