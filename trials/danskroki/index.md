@@ -7,6 +7,10 @@
 **Artefact:** The Sketch of Absolute Truth\
 **Duration:** 30–45 minutes
 
+## Hook
+
+Find the drawing session, secure a seat and recover the Sketch of Absolute Truth before the last stool is taken.
+
 ## **Scene I — The Museum of Unquiet Antiquities**
 
 The party must locate the danskroki session somewhere within the museum.
@@ -14,6 +18,8 @@ The party must locate the danskroki session somewhere within the museum.
 They encounter animated medieval armour, wooden saints offering contradictory directions, and a lurking Furhat Spider. The distant sound of music guides them towards their destination.
 
 The monsters are genuinely hostile, unlike the pensioners they will subsequently encounter.
+
+**Difficulty:** 10–15. Follow the music (Resourcefulness 10) or test the saints’ directions against the museum plan (Rigour 10). Getting the armour to escort the party past the Spider takes Rhetoric 15. Choose one approach. On a catch the armour accompanies them all the way to the drawing session. On failure the Spider leads them there and takes the last vacant stool.
 
 ## **Scene II — The Ancient Order of the Sketchbook**
 
@@ -30,6 +36,8 @@ Their perceived levels of aggression escalate:
 | The Grand Banya                     | Brings a shopping trolley.                      |
 
 The DM must describe these entirely reasonable actions as increasingly terrifying acts of military aggression.
+
+**Difficulty:** 10–15. Ask whether a chair is free (Rhetoric 10) or rearrange the stools without spoiling a single sightline (Resourcefulness 15). Make one roll for the entire Order. On success the party secures a seat. On a catch it is directly behind a pillar. On failure everyone draws standing up.
 
 ## **Scene III — The Grand Banya**
 
@@ -57,6 +65,14 @@ Only one incarnation is active at a time. Each is equally peaceful and equally o
 
 **The peaceful victory:** The party can also defeat the encounter by finding her a satisfactory place to sit and draw.
 
+Offer her a suitable seat and she accepts immediately. A seat behind a pillar will do if the party can explain how she is going to see the dancer. A convincing solution needs no roll.
+
+**Difficulty:** 18 for a direct challenge. Each turn, one player may try to outdraw her (Rigour) or outmanoeuvre the banyatank (Resourcefulness). A single success wins the contest. She asks the winner to help her sit down and hands over the Sketch. On a miss, apply the Matryoshka Curse. After the first split, offer the choice of a chair or one final challenge. If that too fails, let the next incarnation emerge and use the fallback.
+
+## If things go badly
+
+The newest Grand Banya produces a folding stool from her trolley. She offers the party the Sketch in exchange for a small favour. The dancer needs a break. For the next thirty seconds the party must pose as *The Defeat of the Ancient Order of the Sketchbook*. She compliments their stillness.
+
 ## **The reward — The Sketch of Absolute Truth**
 
 Among the mysterious contents of the banyatank lies the Artefact required for the Defence.
@@ -68,3 +84,5 @@ She willingly hands it over, provided the party helps her find somewhere to sit.
 > "Oh, you can have that. I think it's from last time."
 
 She then takes out her pencils and begins drawing, unaware that she has been the final boss of an entire adventure.
+
+**Artefact power:** Once during the Final Defence, present the Sketch to automatically succeed on an answer.

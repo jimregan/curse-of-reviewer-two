@@ -153,6 +153,8 @@ It is said to remind its bearer that time is finite, deadlines are real, and the
 
 **Artefact power — Once per evening:** The party may reclaim one lost round during the Final Defence. The Committee's Doubt does not increase, and the next player gets another opportunity to answer the Opponent's question.
 
+**Timing:** Spend the Chronometer after a failed answer, before anyone attempts the usual follow-up. The first speaker still ticks Stress and Doubt stays put. The next player answers the same question without the usual −2. Resolve that answer normally, including Stress on a failure. This replaces the follow-up for that question. There is no third attempt.
+
 The Chronometer effectively grants the party another chance to make its case when an answer goes wrong. Time, it seems, can occasionally be reclaimed after all.
 
 ## Spotlight and Running Notes

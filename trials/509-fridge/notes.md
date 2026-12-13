@@ -9,13 +9,11 @@ The saved conversation (`Trial_ 509 Fridge.html`) ends during the interview. The
 - Tuplapukki was actually in the fridge. Lapin Kulta was not. Its rarity even in Finland makes it the legendary prize.
 - “Fun Police” was the actual nickname.
 
-## Still to settle
-
-- Who is the named NPC, how do they sound and what do they want?
-- What can the players try in each scene, and how difficult is it? When does the fridge get removed?
-- If the party fails, what funny price do they pay to get the Last Lapin Kulta anyway?
-
 ## Card checks
 
-- [The Forbidden Fridge — The Ghost of 509](card4.png) matches the other three cards at 1024 × 1536 (2:3). The caption describes the fridge after confiscation. Its placement in the Trial remains open.
+- [The Forbidden Fridge — The Ghost of 509](card4.png) matches the other three cards at 1024 × 1536 (2:3). The caption describes the fridge after confiscation.
 - [The Last Lapin Kulta](card1.png) clears all Stress from one character, as does the Coffee of Clarity. Both powers are preserved.
+
+## Playtest rulings — provisional
+
+Pat, the three scene checks, the splash consequences and the contents form are draft additions. The removal deadline is the single exit attempt. Harm prevents the explosion automatically. The Ghost of 509 is the closing image.

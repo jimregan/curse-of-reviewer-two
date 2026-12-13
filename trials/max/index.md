@@ -25,11 +25,17 @@ The lights are painfully bright, yet somehow illuminate nothing. The ordering te
 
 **The Lights That Eat Strength:** At the end of the scene, anyone still exposed rolls Resourcefulness (10). Failure ticks one Stress box. The same hazard can recur if the party spends an excessive amount of time inside.
 
+### Collecting order 47
+
+Keep the burger and pie scenes in order. The rolls decide who spots the problem and what else comes on the tray. Nobody has to eat anything. Give out each card as its contents arrive.
+
 ### Scene 2 — The Chicken That Was Never Cooked
 
 The burgers arrive. One contains raw chicken.
 
 Bram has encountered this particular betrayal before. His repeated misfortunes at Max make him especially suspicious.
+
+Make one inspection roll for the [Raw Chicken Burger](card1.png). On a catch the customer spots the pink centre only after passing the burger to Bram. On failure Employee 47 insists it is cooked. Let the party decide whether to risk a bite or demand a replacement.
 
 - **Rigour 10:** Identify the uncooked meat.
 - **Rhetoric 15:** Persuade the staff that raw chicken is unacceptable.
@@ -38,6 +44,8 @@ Bram has encountered this particular betrayal before. His repeated misfortunes a
 **Bram's Delicate Constitution:** If Bram eats something inedible, he develops an Upset Stomach. He rolls Resourcefulness (10); failure ticks one Stress box. The condition persists as a narrative complication, including if he later becomes a bird.
 
 ### Scene 3 — The Finger in the Pie
+
+Someone notices the [Finger Pie](card2.png) is missing. Roll Rhetoric (difficulty 15) to obtain it. On a catch the party has to explain the entire order again. On failure the pie goes to the next customer, who promptly brings it back. Either way, everyone gets to see the temperature check.
 
 A pie arrives. An employee tests its temperature by inserting a finger.
 
@@ -52,6 +60,17 @@ In this nightmare version, the finger remains inside the pie. The employee conti
 *"Was the finger inside the pie when you received it?"*
 
 ### The Adequate Feast
+
+**The replacement order:** If the party has already secured an edible replacement, hand over [The Mediocre Meal](card0.png). Otherwise make one of the replacement attempts above. On failure go to *If things go badly*, then continue to the car park. No further queueing rolls are required.
+
+**Optional drink:** While they wait, let the party order one drink. Roll once and use the matching card.
+
+| Order | Roll | On success |
+| --- | --- | --- |
+| [The Milkshake of Adequacy](card3.png) | Unmodified d20, 10+ (provisional) | Cold, drinkable, and entirely adequate. |
+| [The Max Coffee](card4.png) | d20 + Resourcefulness, 10+ | Warm, caffeinated, and disappointingly ordinary. |
+
+On a miss the drink never arrives. Neither drink clears Stress. [The Coffee of Clarity](../../artefacts/coffee-of-clarity/index.md) is a separate Artefact.
 
 Eventually, the party receives a meal that is cooked, contains no human body parts, and is tolerable.
 
@@ -75,9 +94,11 @@ On a failed roll during the attack, Bram may suffer the return of a curse famili
 
 **Bram has become a seagull.**
 
+**Two ways to become a bird:** The curse lasts until the party agrees to lift it. It neither spends nor refreshes Bram’s [Avian Armageddon](../../characters/bram/index.md). That voluntary Signature Move succeeds automatically once per evening, with the usual complication. Afterwards Bram returns to the form he was in before the move. If he was already cursed, he is still a seagull.
+
 He retains his intelligence, personality and stats, can fly and scout, but can attack only by defecating on enemies. **Aerial Bombardment** uses d20 + Resourcefulness and the normal success thresholds.
 
-**Restoration:** Bram can become human again only if every other party member unanimously agrees. Bram has no vote. The party may decide before the Defence, or leave him in bird form.
+**Restoration after the curse:** Bram can become human again only if every other party member unanimously agrees. Bram has no vote. The party may decide before the Defence, or leave him in bird form.
 
 ### If Things Go Badly
 
@@ -88,6 +109,8 @@ The staff eventually produce an edible replacement meal, but only after an agoni
 Reviewer 2 is uniquely terrified of bird droppings.
 
 If Bram remains a seagull, he may contribute to a Defence round using Aerial Bombardment instead of answering a question. Apply the normal Doubt reductions: 1 on 10–14, 2 on 15+, and 3 on a natural 20. Failure leaves Doubt unchanged and ticks Stress.
+
+An ordinary bombardment always requires the roll above. If Bram spends his unused Signature Move on it instead, count one clean success (−2 Doubt) and let the DM describe the collateral damage. Resolve the question only once.
 
 *Reviewer 2 recoils beneath the hood.*
 
@@ -100,30 +123,3 @@ If Bram remains a seagull, he may contribute to a Defence round using Aerial Bom
 **Artefact power — provisional:** Once during the Defence, the Receipt of Adequacy turns a failed roll into a success with a catch (10–14). This power requires organiser approval.
 
 **DM's closing note:** Max is not an evil restaurant. It is simply Max. The party's greatest achievement is obtaining a meal that is neither dangerous nor especially disappointing.
-
-### Appendix — Proposed food cards
-
-**Editorial note:** [The Max Coffee](card4.png) is the drink in this proposal. [The Coffee of Clarity](../../artefacts/coffee-of-clarity/index.md) has its own card and comes from the last working machine in the building.
-
-This proposal would let players roll to discover what Max actually serves them. Scenes 2 and 3 already specify the raw chicken burger and the finger pie. How the roll fits those scenes remains open.
-
-#### Proposed food roll
-
-Roll **d20 + Resourcefulness** when collecting an order. The food table and refreshing effects are proposed additions.
-
-| Result | Food received | Effect |
-| --- | --- | --- |
-| 1–9 | Raw Chicken Burger or Finger Pie | Inedible. If Bram eats it, he suffers an Upset Stomach. |
-| 10–14 | The Mediocre Meal | Edible, unremarkable, reasonably OK. |
-| 15+ | Perfectly Acceptable Milkshake or Average but Not Terrible Coffee | Refreshing. Clear 1 Stress from the drinker. |
-| Natural 20 | Choice of food | Choose a safe item, with an additional benefit narrated by the player. |
-
-For the two dangerous foods, the DM can choose which horror appears, or alternate between them.
-
-The milkshake and coffee should be genuinely safe, which makes them almost miraculous in this setting.
-
-#### Card design and wording
-
-Use five individual portrait cards in the same dimensions and gothic engraving style as *The Last Lapin Kulta* and *Tuplapukki*, with matching parchment, engraved linework and decorative borders. Retain the existing *The Mediocre Meal* card as the fifth.
-
-The generated card text differs from the proposed table. The suggested drink titles are *Perfectly Acceptable Milkshake* and *Average but Not Terrible Coffee*. The proposed wording for both is “Consume to clear 1 Stress.”

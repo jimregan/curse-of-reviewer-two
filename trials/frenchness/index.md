@@ -37,6 +37,8 @@ On a failed roll, the barbell grows heavier and the character takes one Stress.
 
 Charlotte may invoke the legend of Josie and Ambika to inspire the party or apply her Speciality when supporting another lifter.
 
+**Josie’s support:** When Josie supports another character on a strength-related roll during this Trial, add +2 to that character’s roll.
+
 ## **Scene II — The Matrimonial Administrative Paradox**
 
 *The Trial of Devotion*

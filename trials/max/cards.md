@@ -1,5 +1,7 @@
 # Max — original food card proposal
 
+Archived for comparison. Use the collection rules in the [Trial](index.md) during play.
+
 Five individual portrait cards, including the existing *The Mediocre Meal*. The four additional illustrations follow the parchment palette, engraved linework, decorative borders and proportions of *The Last Lapin Kulta* and *Tuplapukki*.
 
 ## Proposed food roll
@@ -23,4 +25,4 @@ The milkshake and coffee should be genuinely safe, which makes them almost mirac
 
 The printed cards differ from the table. The original proposal used the titles *Perfectly Acceptable Milkshake* and *Average but Not Terrible Coffee*, both with the text “Consume to clear 1 Stress.”
 
-See the [trial appendix](index.md) for the clarification about the Coffee of Clarity.
+See [The Adequate Feast](index.md#the-adequate-feast) for the clarification about the Coffee of Clarity.

@@ -53,3 +53,9 @@ Ambika's thesis cover could inspire the entrance to the Cognitive Labyrinth.
 | Item          | The Dials of Prosody                                  |
 | Artefact      | The Imago Animi                                       |
 | Miscellaneous | Certificate of Experimental Participation             |
+
+## Playtest rulings — provisional
+
+The scene exits, group use limits, shared MOS tally, optional Mimic substitution, spectator fallback, host’s lead and mirror check are draft rulings. The three observations in the game show are not three separate tests.
+
+The Master of Ceremonies card describes a ball. Use its gatekeeper challenge at the theatre entrance and the game-show voice in the text. The card still needs a wording correction. The temporary tools and confident Oracle use their printed effects. Distinguish the naturalness certificate from the participation souvenir.

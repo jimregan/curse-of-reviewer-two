@@ -12,6 +12,10 @@
 
 **Academic source:** Ambika Kirkland, *Exploring the perception of speech disfluencies with text-to-speech* (2026).
 
+**Running time:** Allow 10 minutes for the banquet, 15 for the MOS Pit and 15 for the game show, including the ending. For a 30-minute game allow 10 minutes per scene, use one school and ask the three questions in quick succession. Keep the actual answers behind the DM screen.
+
+**Props:** Pass each tool to the party when it appears. Its use limit applies to the whole party. Only the Imago Animi counts towards the Defence.
+
 ## **The hook**
 
 The party discovers an enormous illuminated manuscript resting upon a lectern. Its cover depicts medieval figures engaged in conversation beside a mysterious mechanical contraption.
@@ -92,6 +96,12 @@ The trick is that these creatures are not inherently malicious. They are manifes
 
 The party can banish them, accommodate them, or enlist their help.
 
+**Running the banquet:** Ask for one description of the apple, then have Hamlet interrupt it. Resolve the exchange with one roll using the chosen approach above. Use difficulty 10 to work a demon’s interruption into the speech or 15 to win over Hamlet outright. Choose one demon to interrupt the speaker. Do not run three separate fights.
+
+On success the scholar opens the door. On a catch Hamlet insists on an encore as they leave. On failure he follows them into the MOS Pit, demonstrating how they should have done it. The party takes the apple and the bottled hesitation either way.
+
+**[Apple of Lexical Access](item-the-apple-of-lexical-access.png):** Once per scene, turn a simple question into a debate about labels, definitions or categories.
+
 **Spotlight:** Birger may attempt to convert the entire audience to his cause. Jim may discover that refusing to speak is considerably more effective than engaging with Hamlet.
 
 ### **Reward**
@@ -100,7 +110,7 @@ The party can banish them, accommodate them, or enlist their help.
 
 A bottled hesitation containing a small quantity of additional thinking time.
 
-*Proposed power:* Once during the Trial, a player may reroll a failed action by taking a moment to reconsider it.
+**Use:** Once during the Trial, a player may reroll a failed action by taking a moment to reconsider it.
 
 ## **Scene II — Stuck in the MOS Pit**
 
@@ -170,15 +180,25 @@ Defeated by identifying or controlling the unintended variable.
 
 The judges can be defeated by exposing their inconsistent methodology, establishing meaningful evaluation criteria, or staging a sufficiently entertaining revolt.
 
+**Running the judging:** Ask for one demonstration, then pass the spotlight after each attempt. Use Rigour to isolate a variable, Rhetoric to challenge a judge or Resourcefulness to change the demonstration. Each success at difficulty 15 counts towards the same three, including a success against the Confound. The schools are choices, not three compulsory encounters.
+
+For an optional interruption, let the [Smiling Mimic](monster-the-smiling-mimic.png) describe a disaster with obvious delight. Hearing past the smile (Rigour 10) can replace one judging attempt and earn one of the three successes.
+
+At three successes the judges issue the certificate of sufficient naturalness. If time runs out first, they issue it to the most natural-sounding member of the audience. The party must bring that spectator along. Give out both tools and move on.
+
 ### **Rewards**
 
 **The Five-Point Scale of Dubious Validity**
 
 An instrument capable of assigning a precise numerical value to an inadequately defined concept.
 
+**Use:** Once per scene, force an opponent to explain their criteria before any judgement can stand.
+
 **The Dials of Prosody**
 
 Allows manipulation of pitch and speaking rate. Other consequences are entirely possible.
+
+**Use:** Once, change the apparent confidence, urgency or mood of a statement. The DM may introduce a side effect.
 
 These are temporary tools that may be used creatively in the final chamber.
 
@@ -198,6 +218,8 @@ An elaborately dressed, grinning figure who seems considerably more interested i
 
 **Desire:** Collect usable experimental data.
 
+**At the door:** A player can impress the host with style, charm or spectacle (Rhetoric or Resourcefulness, difficulty 10). On success the party earns a useful lead: ask what the two contestants have in common. On failure the host ushers them straight onstage as the control group.
+
 Two enchanted talking heads stand on pedestals. They provide competing answers to obscure questions.
 
 **The Oracle of Absolute Certainty**
@@ -209,6 +231,8 @@ Speaks fluently, authoritatively and without the slightest hesitation.
 Hesitates, repeats words, corrects itself and occasionally apologises.
 
 The party must decide whom to believe.
+
+**The confident Oracle’s offer:** The party may ask one question about a Trial. Give a forceful, confident answer whether or not it is correct.
 
 ### **The three rounds**
 
@@ -252,6 +276,10 @@ It is measuring impressions.
 
 The party must expose this distinction to break the enchantment and claim the mirror.
 
+**Running the reveal:** Ask one question per round. Take a quick vote and ask what persuaded the voters. Save the correct answers until all three votes are in. If the party has already challenged the premise, let them explain it straight away.
+
+A clear demonstration that delivery changes the impression while the facts stay the same wins outright. If the party needs a clue, allow one roll to inspect the reflections (Rigour 10), question the host (Rhetoric 15) or swap the voices (Resourcefulness 15). On success demonstrate the mismatch and invite an explanation. On failure, or if nobody can explain it before time runs out, use *If things go badly*.
+
 ## **The final Artefact**
 
 ## **The Imago Animi**
@@ -289,6 +317,8 @@ The party is returned to the lectern from which they entered the manuscript.
 The Master of Ceremonies awards the mirror anyway. The party's performance may have been disastrous, but their interaction data is exceptionally interesting.
 
 They are classified as an exploratory pilot study.
+
+In either ending, hand out the [Certificate of Experimental Participation](certificate-of-experimental-participation.png).
 
 ## **References for the booklet**
 

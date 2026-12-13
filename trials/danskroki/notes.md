@@ -12,3 +12,7 @@ The setting is the medieval exhibitions at Historiska museet, Stockholm.
 ## Proposed ruling
 
 Give the peaceful resolution the same mechanical weight as victory in combat. The entire catastrophe could have been avoided by offering a nice old lady a chair.
+
+## Playtest rulings — provisional
+
+The difficulty ranges, heroic 18 and Sketch power come from the cards. The routes, consequences, one-success challenge, limit of two challenges and group pose are proposals. A satisfactory seat wins without a roll.
