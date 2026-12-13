@@ -1,4 +1,7 @@
+Updated booklet entry, with the Chronometer's once-per-evening power now formally established and consistent with the Final Defence rules.
+
 # Trial: The Allure of Baldur's Gate
+
 *Location: The Forgotten Realm · Artefact: The Chronometer of Productivity*
 
 ## The Hook: A Portal to Another World
@@ -28,6 +31,7 @@ Every completed task reveals another. Every new objective appears to bring the p
 The villagers genuinely need help, the mysteries are intriguing, and the rewards are worthwhile. The party is making progress, or so it seems.
 
 **What they can try**
+
 - **Rigour:** Identify which clues actually relate to finding the Chronometer.
 - **Rhetoric:** Persuade the villagers or other NPCs to reveal what they know without taking on additional obligations.
 - **Resourcefulness:** Find shortcuts through the increasingly convoluted chain of quests.
@@ -57,6 +61,7 @@ The party might acquire powerful equipment, uncover fascinating secrets or devel
 The companions invite the party to stay at their camp. There is food, drink, conversation and a distinct absence of academic responsibilities.
 
 **What they can try**
+
 - **Rhetoric:** Persuade the companions to share their knowledge without taking on every personal quest.
 - **Rigour:** Establish whether their proposed assistance is actually necessary.
 - **Resourcefulness:** Find a way to locate the Chronometer independently.
@@ -90,6 +95,7 @@ The One More Quest makes its final argument:
 It is not lying. These really are worthwhile things to do. But they are not why the party came here.
 
 **What they can try**
+
 - **Rigour:** Recognise the difference between progress within Faerûn and progress towards the original objective.
 - **Rhetoric:** Convince the party that their original responsibility takes precedence.
 - **Resourcefulness:** Find a way to break the enchantment without completing its endless objectives.
@@ -125,6 +131,7 @@ Its greatest weapon is not laziness, but the conviction that everything worthwhi
 **Voice:** Warm, inviting and endlessly patient. Never threatening. It sounds genuinely disappointed when the party considers leaving.
 
 **Favourite phrases:**
+
 - "But you've only just arrived!"
 - "Surely you have time for one more?"
 - "You wouldn't want to leave that quest unfinished, would you?"
@@ -146,7 +153,9 @@ An ornate pocket watch with an absurd number of hands, each pointing towards a d
 
 It is said to remind its bearer that time is finite, deadlines are real, and there is always another side quest.
 
-**Artefact power:** To be agreed with the organiser. It can be spent once during the Final Defence, like the other Artefacts.
+**Artefact power — Once per evening:** The party may reclaim one lost round during the Final Defence. The Committee's Doubt does not increase, and the next player gets another opportunity to answer the Opponent's question.
+
+The Chronometer effectively grants the party another chance to make its case when an answer goes wrong. Time, it seems, can occasionally be reclaimed after all.
 
 ## Spotlight and Running Notes
 
@@ -170,3 +179,5 @@ Never make the side quests feel like obvious filler. The party should be able to
 The academic parallel is deliberate: collecting more data, following another interesting avenue, reading another paper or refining another detail can all be worthwhile without bringing you any closer to finishing the thesis.
 
 The One More Quest cannot truly be killed. It can only be resisted. And even when the party returns to KTH, one of the Chronometer's hands will still point towards something they haven't investigated yet.
+
+The Chronometer's power is now part of the established Trial text.
