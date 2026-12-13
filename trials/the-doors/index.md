@@ -1,13 +1,16 @@
-# TRIAL: THE DOORS
-### The Queen's Summons
+# The Doors
+
+*The Queen's Summons*
 
 **Location:** The Doors, Stockholm. Potentially Budapest. Unfortunately, Amsterdam.
+
+**Duration:** 30–45 minutes
 
 **Spotlight:** Anna, Queen of The Doors; Jim, Survivor of Schiphol.
 
 **Artefact:** Either the Pint of Liquid Courage **or** the Royal Beer Mat. Never both.
 
-### Hook — The Summons
+## Hook — The Summons
 
 The party receives a summons from Anna, the mysterious Queen of The Doors, whose authority within its walls is absolute and whose methods are best left unquestioned.
 
@@ -15,7 +18,7 @@ A great fellowship promises to attend. Almost none of them arrive. This is perfe
 
 The party must secure an Artefact for Ambika's Defence, rumoured to be obtainable only through the Queen's favour.
 
-### Scene I — The Phantom Fellowship
+## Scene I — The Phantom Fellowship
 
 **What the players see:** A fine pub with an excellent selection of beers. A table has been prepared for a large gathering, but nearly all the chairs remain empty.
 
@@ -29,7 +32,7 @@ The absent guests have all confirmed that they are coming. None has provided any
 
 The missing attendees never arrive, regardless of the outcome.
 
-### Scene II — The Perils of The Doors
+## Scene II — The Perils of The Doors
 
 The pub becomes increasingly hazardous. The party must survive three threats.
 
@@ -43,7 +46,7 @@ Failed rolls in danger cause Stress as normal. Funny solutions should work.
 
 Surviving the hazards earns the party an opportunity to invoke Anna's authority.
 
-### Scene III — The Queen's Favour
+## Scene III — The Queen's Favour
 
 Anna, as a player character, can guide the party toward either of two paths.
 
@@ -51,7 +54,7 @@ Anna, as a player character, can guide the party toward either of two paths.
 
 The party receives the **Pint of Liquid Courage** and ends the Trial.
 
-*Proposed Artefact power:* Once during the Defence, turn a failed Rhetoric roll into a success with a catch.
+**Artefact power (provisional):** Once during the Final Defence, turn a failed Rhetoric roll into a success with a catch.
 
 **Path B: Invoke the Budapest Protocol**
 
@@ -100,7 +103,7 @@ Once the party reaches Budapest, the city's mysterious restorative power takes e
 
 The party claims the **Royal Beer Mat**, completing the Trial.
 
-*Proposed Artefact power:* Once during the Defence, silence the Opponent and end one round of questioning.
+**Artefact power (provisional):** Once during the Final Defence, silence the Opponent and end one round of questioning.
 
 ### NPCs — The Boorish Swedes
 
@@ -112,7 +115,7 @@ The party claims the **Royal Beer Mat**, completing the Trial.
 
 They are not necessarily malicious. They simply possess no concept of personal space, indoor voices or gravity.
 
-### If Things Go Badly
+## If things go badly
 
 The party must always leave with an Artefact.
 

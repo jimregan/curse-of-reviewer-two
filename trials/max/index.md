@@ -1,4 +1,4 @@
-# Trial: MAX — The Restaurant at the End of Hope
+# MAX — The Restaurant at the End of Hope
 
 *“The food is adequate. The lighting is eternal. Your order number is 47.”*
 
@@ -7,7 +7,7 @@
 **Spotlight:** Bram  
 **Artefact:** The Receipt of Adequacy
 
-### Hook
+## Hook
 
 The party is hungry. Max is the only place serving food. They need nothing extraordinary: merely a reasonably OK meal.
 
@@ -15,7 +15,7 @@ Inside, fluorescent lights hum with a frequency that drains the will to live. Th
 
 **The objective:** Obtain a cooked, finger-free, tolerable meal and escape with the receipt.
 
-### Scene 1 — The Fluorescent Purgatory
+## Scene I — The Fluorescent Purgatory
 
 The lights are painfully bright, yet somehow illuminate nothing. The ordering terminals offer dozens of choices, none appealing.
 
@@ -23,13 +23,13 @@ The lights are painfully bright, yet somehow illuminate nothing. The ordering te
 - **Rhetoric 15:** Convince an employee to take the order directly.
 - **Resourcefulness 10:** Find shelter from the lights.
 
-**The Lights That Eat Strength:** At the end of the scene, anyone still exposed rolls Resourcefulness (10). Failure ticks one Stress box. The same hazard can recur if the party spends an excessive amount of time inside.
+**The Lights That Eat Strength:** At the end of the scene, anyone still exposed rolls Resourcefulness (difficulty 10). Failure ticks one Stress box. The same hazard can recur if the party spends an excessive amount of time inside.
 
 ### Collecting order 47
 
-Keep the burger and pie scenes in order. The rolls decide who spots the problem and what else comes on the tray. Nobody has to eat anything. Give out each card as its contents arrive.
+Keep the burger and pie scenes in order. Even if the burger is replaced immediately, the pie is still part of the order. The rolls decide whether the party spots the problem and what else comes on the tray. Nobody has to eat anything. Give out each card as its contents arrive.
 
-### Scene 2 — The Chicken That Was Never Cooked
+## Scene II — The Chicken That Was Never Cooked
 
 The burgers arrive. One contains raw chicken.
 
@@ -41,13 +41,13 @@ Make one inspection roll for the [Raw Chicken Burger](card1.png). On a catch the
 - **Rhetoric 15:** Persuade the staff that raw chicken is unacceptable.
 - **Resourcefulness 15:** Obtain an actually cooked replacement.
 
-**Bram's Delicate Constitution:** If Bram eats something inedible, he develops an Upset Stomach. He rolls Resourcefulness (10); failure ticks one Stress box. The condition persists as a narrative complication, including if he later becomes a bird.
+**Bram's Delicate Constitution:** If Bram eats something inedible, he develops an Upset Stomach. He rolls Resourcefulness (difficulty 10); failure ticks one Stress box. The condition persists as a narrative complication, including if he later becomes a bird.
 
-### Scene 3 — The Finger in the Pie
+## Scene III — The Finger in the Pie
 
 Someone notices the [Finger Pie](card2.png) is missing. Roll Rhetoric (difficulty 15) to obtain it. On a catch the party has to explain the entire order again. On failure the pie goes to the next customer, who promptly brings it back. Either way, everyone gets to see the temperature check.
 
-A pie arrives. An employee tests its temperature by inserting a finger.
+An employee tests its temperature by inserting a finger.
 
 In this nightmare version, the finger remains inside the pie. The employee continues working, apparently unconcerned.
 
@@ -61,9 +61,18 @@ In this nightmare version, the finger remains inside the pie. The employee conti
 
 ### The Adequate Feast
 
-**The replacement order:** If the party has already secured an edible replacement, hand over [The Mediocre Meal](card0.png). Otherwise make one of the replacement attempts above. On failure go to *If things go badly*, then continue to the car park. No further queueing rolls are required.
+**The replacement order:** Use the first successful replacement roll from either food scene (10–14 counts with a catch). If nobody secured a replacement, give one player a final attempt with Rhetoric or Resourcefulness (difficulty 15). Use that roll for the table below. Do not roll again for the contents.
 
-**Optional drink:** While they wait, let the party order one drink. Roll once and use the matching card.
+| Result | What Employee 47 hands over |
+| --- | --- |
+| 1–9 | The very same order, in a different bag. Use *If things go badly*, then resume here with the replacement meal. |
+| 10–14 | [The Mediocre Meal](card0.png). The party must surrender the original order, including the finger. |
+| 15+ | The Mediocre Meal, with an invitation to order a drink. |
+| Natural 20 | The Mediocre Meal and a drink of the player’s choice, already on the tray. Skip the drink roll. |
+
+Whichever route they take, the party gets the meal and the receipt.
+
+**Optional drink:** On 15+ (except a natural 20) the party may order one drink. Roll once and use the matching card.
 
 | Order | Roll | On success |
 | --- | --- | --- |
@@ -100,7 +109,7 @@ He retains his intelligence, personality and stats, can fly and scout, but can a
 
 **Restoration after the curse:** Bram can become human again only if every other party member unanimously agrees. Bram has no vote. The party may decide before the Defence, or leave him in bird form.
 
-### If Things Go Badly
+## If things go badly
 
 The staff eventually produce an edible replacement meal, but only after an agonising wait beneath the lights. The party still obtains the Receipt of Adequacy. Any Stress already suffered remains.
 
@@ -120,6 +129,6 @@ An ordinary bombardment always requires the roll above. If Bram spends his unuse
 
 "Nevertheless, the results appear reproducible."
 
-**Artefact power — provisional:** Once during the Defence, the Receipt of Adequacy turns a failed roll into a success with a catch (10–14). This power requires organiser approval.
+**Artefact power (provisional):** Once during the Final Defence, the Receipt of Adequacy turns a failed roll into a success with a catch (10–14). This power requires organiser approval.
 
 **DM's closing note:** Max is not an evil restaurant. It is simply Max. The party's greatest achievement is obtaining a meal that is neither dangerous nor especially disappointing.

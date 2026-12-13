@@ -1,4 +1,4 @@
-# **The Trial of the Impossibly Fancy Evening**
+# The Trial of the Impossibly Fancy Evening
 
 *Two gowns. One deadline. Absolutely no time.*
 
@@ -10,7 +10,7 @@
 
 **Spotlight:** Charlotte and Ambika's extraordinary creative ingenuity.
 
-## **The hook**
+## Hook
 
 *Read aloud:*
 
@@ -24,7 +24,7 @@
 
 The party must help bring Ambika's artistic vision to life and survive an evening among people whose standards of historical elegance are terrifyingly high.
 
-## **Scene I — Haute Couture Against the Clock**
+## Scene I — Haute Couture Against the Clock
 
 The party enters a chaotic workshop of fabric, flowers, needles, mysterious garments and unfinished academic work. In the distance, the Deadline Dragon retreats, only to be replaced by the rapidly approaching hour of the ball.
 
@@ -46,7 +46,7 @@ Two outfits must emerge:
 
 On a natural 20, an improvised detail becomes the most fashionable feature of the entire evening.
 
-## **Scene II — The Society of Terrifyingly Fancy People**
+## Scene II — The Society of Terrifyingly Fancy People
 
 The castle doors open to reveal chandeliers, gilded ceilings, enormous paintings and people dressed as though they have been preparing for this particular evening since the eighteenth century.
 
@@ -58,23 +58,23 @@ Nobody is actually hostile. Nevertheless, the sheer concentration of elegance co
 
 The party must enter with sufficient confidence to suggest that their outfits took months rather than hours to prepare.
 
-Rhetoric — Difficulty 15.
+**Difficulty:** 15 (Rhetoric)
 
 **The Tour of Magnificent Objects**
 
 Admire the historical weapons, armour and jewels while demonstrating convincing cultural sophistication.
 
-Rigour — Difficulty 10.
+**Difficulty:** 10 (Rigour)
 
 **The Encounter with the Creative Friends**
 
 Exchange compliments, discuss costume construction and reveal the miraculous origins of the two gowns.
 
-Rhetoric or Resourcefulness — Difficulty 15.
+**Difficulty:** 15 (Rhetoric or Resourcefulness)
 
 **Complications:** Being mistaken for a historical expert, accidentally commenting on the wrong century, or discovering another accessory that Ambika immediately wants to recreate.
 
-## **Scene III — The Défilé and the Portrait of Eternal Glory**
+## Scene III — The Défilé and the Portrait of Eternal Glory
 
 The guests gather beneath the chandeliers to watch a magnificent historical fashion show. The party must appreciate the craftsmanship and resist the temptation to start planning seventeen new creative projects.
 
@@ -92,7 +92,7 @@ Players must physically perform their chosen poses before rolling. Charlotte and
 
 The DM's golden rule applies: sufficiently funny and convincing poses should simply succeed.
 
-## **NPC — Madame de Très-Fancy**
+## NPC — Madame de Très-Fancy
 
 *Guardian of the highest standards of elegance.*
 
@@ -106,15 +106,15 @@ She initially assumes that Charlotte and Ambika commissioned their gowns from an
 
 She awards the party the Brooch of Undeniable Elegance in recognition of their outstanding creative achievement under academically unreasonable circumstances.
 
-## **The Artefact**
+## The Artefact
 
 **The Brooch of Undeniable Elegance**
 
 *Fashioned from creativity, desperation and a complete disregard for reasonable preparation times.*
 
-**Proposed power:** Once during the final Defence, a player may automatically succeed at a Rhetoric roll by presenting their argument with such elegance and confidence that the Committee cannot bring itself to object.
+**Artefact power (provisional):** Once during the Final Defence, a player may automatically succeed at a Rhetoric roll by presenting their argument with such elegance and confidence that the Committee cannot bring itself to object.
 
-## **If things go badly**
+## If things go badly
 
 The photographer mistakes the party's dishevelled outfits, exhausted expressions and chaotic poses for an avant-garde artistic statement.
 

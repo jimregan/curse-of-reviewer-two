@@ -1,4 +1,4 @@
-# **The Three Sacred Trials of Frenchness**
+# The Three Sacred Trials of Frenchness
 
 *Strength, devotion and melted cheese.*
 
@@ -7,13 +7,13 @@
 **Artefact:** The Royal Certificate of Frenchness\
 **Spotlight:** Charlotte, the Unofficial Betrothed of Ambika
 
-## **The hook**
+## Hook
 
 To defend Ambika's thesis, the party must obtain official recognition of its connection to the candidate. Charlotte's engagement would ordinarily suffice, were it not for the minor administrative inconvenience of Ambika already having a husband.
 
 The High Council of Frenchness agrees to recognise the party's devotion, provided they demonstrate the three sacred virtues: Strength, Devotion and Cheese.
 
-## **Scene I — Just One More Plate**
+## Scene I — Just One More Plate
 
 *The Trial of Strength*
 
@@ -39,7 +39,7 @@ Charlotte may invoke the legend of Josie and Ambika to inspire the party or appl
 
 **Josie’s support:** When Josie supports another character on a strength-related roll during this Trial, add +2 to that character’s roll.
 
-## **Scene II — The Matrimonial Administrative Paradox**
+## Scene II — The Matrimonial Administrative Paradox
 
 *The Trial of Devotion*
 
@@ -64,7 +64,7 @@ Charlotte can use *By the Power of Betrothal* to automatically succeed at one of
 
 The clerk eventually issues a provisional document recognising Charlotte as **Wife-to-Be, Unofficial, Non-Exclusive, Academically Recognised.**
 
-## **Scene III — The Fondue of Fate**
+## Scene III — The Fondue of Fate
 
 *The Trial of Cheese*
 
@@ -89,18 +89,18 @@ All dares have difficulty 10. The DM chooses an appropriate dare.
 
 At an inconvenient moment, an irresistibly adorable cat enters the banquet hall, allowing the DM to invoke Charlotte's *Feline Intervention*.
 
-## **The Artefact**
+## The Artefact
 
 **The Royal Certificate of Frenchness**
 
 Awarded for exceptional devotion, demonstrable strength and distinguished service to melted cheese.
 
-**Power:** Once during the Defence, the party may present the certificate to automatically succeed on a round of bureaucratic questioning.
+**Artefact power:** Once during the Final Defence, the party may present the certificate to automatically succeed on a round of bureaucratic questioning.
 
 Its academic relevance is questionable. Its administrative authority is absolute.
 
-## **If everything goes wrong**
+## If things go badly
 
 The High Council reluctantly grants the certificate anyway, on the condition that Charlotte accepts responsibility for organising the next fondue party and that every member of the party solemnly declares:
 
-# **LONG LIVE CHEESE!**
+**LONG LIVE CHEESE!**

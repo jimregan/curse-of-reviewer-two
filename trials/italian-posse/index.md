@@ -1,4 +1,4 @@
-# **Trial: Collect a Posse of Italians**
+# Collect a Posse of Italians
 
 *An adventure in culinary blasphemy, national outrage, and the defence of civilisation.*
 
@@ -6,9 +6,9 @@
 **Duration:** 30–45 minutes\
 **Spotlight:** Anna\
 **Danger:** The Banana Pizza — monster, cursed food and weapon of gastronomic destruction\
-**Reward:** The Seal of Culinary Authenticity (proposed Artefact)
+**Artefact:** The Seal of Culinary Authenticity (proposed Artefact)
 
-## **The Hook: A Crime Against Civilisation**
+## Hook — A Crime Against Civilisation
 
 As the party prepares for Ambika's defence, a terrible rumour spreads through the corridors of KTH.
 
@@ -26,7 +26,7 @@ The Dean summons the party.
 
 The party sets out to find the only people sufficiently qualified to confront this abomination.
 
-## **Scene 1: Assemble the Posse**
+## Scene I — Assemble the Posse
 
 The party must recruit **three Italians** from across the academic realm.
 
@@ -52,7 +52,7 @@ Once three Italians have assembled, they form the **Posse of Righteous Indignati
 
 Their collective outrage is powerful enough to withstand the psychological horror of the cafeteria.
 
-## **Scene 2: The Cursed Cafeteria**
+## Scene II — The Cursed Cafeteria
 
 The posse approaches the cafeteria.
 
@@ -74,7 +74,7 @@ Its central doctrine is:
 
 The party must dismantle this argument before the kitchen can be liberated.
 
-### **The Debate of Questionable Taste**
+### The Debate of Questionable Taste
 
 The Spirit advances three arguments:
 
@@ -92,7 +92,7 @@ If the party fails twice, the Spirit declares that banana pizza is now an offici
 
 The Italians become inconsolable.
 
-## **Scene 3: The Banana Pizza Awakens**
+## Scene III — The Banana Pizza Awakens
 
 The cafeteria begins to shake.
 
@@ -130,7 +130,7 @@ The monster fires a shower of hot banana slices across the room.
 
 Every player caught in the attack must find shelter, improvise a defence or endure the consequences (Resourcefulness, difficulty 10).
 
-### **Defeating the Abomination**
+### Defeating the Abomination
 
 The Banana Pizza requires **three successes at difficulty 15**.
 
@@ -148,7 +148,7 @@ The Italian at the coffee machine approaches the remains, examines them briefly 
 
 > "This was never pizza."
 
-## **The Reward: The Seal of Culinary Authenticity**
+## The Reward: The Seal of Culinary Authenticity
 
 The grateful Italians present the party with an ancient Artefact.
 
@@ -156,11 +156,11 @@ The grateful Italians present the party with an ancient Artefact.
 
 *A sacred mark of approval, bestowed only upon those who have successfully defended civilisation against unspeakable culinary innovation.*
 
-**Proposed Defence power:** Once during the final Defence, the party may invoke the Seal to reject one absurd argument from Reviewer 2 without requiring a roll.
+**Artefact power (provisional):** Once during the Final Defence, the party may invoke the Seal to reject one absurd argument from Reviewer 2 without requiring a roll.
 
 The Committee is forced to acknowledge that some things are simply indefensible.
 
-## **If Things Go Badly**
+## If things go badly
 
 If the party cannot defeat the Banana Pizza, the Italians decide that the situation is beyond repair.
 
@@ -172,7 +172,7 @@ Each player must publicly swear never to describe the abomination as "actually n
 
 Any player who refuses suffers the eternal disappointment of three Italians.
 
-## **Running Notes**
+## Running Notes
 
 The humour works best if the Italians are treated as entirely justified in their outrage, while the defenders of banana pizza remain infuriatingly calm and reasonable.
 

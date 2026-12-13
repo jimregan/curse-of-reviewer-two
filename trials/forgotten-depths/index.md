@@ -1,11 +1,11 @@
-# **Trial: The Furhat Spider and the Forgotten Depths of KTH**
+# The Furhat Spider and the Forgotten Depths of KTH
 
 **Location:** The tunnels beneath KTH\
 **Duration:** 30–45 minutes\
 **Artefact:** The Silver Seal of the First Technologists\
 **Spotlight:** Anna
 
-## **Hook**
+## Hook
 
 The Furhat Spider has escaped from the lab. Its mechanical footprints lead to a forgotten entrance to the tunnels beneath KTH, where two centuries of scientific achievements, abandoned experiments and academic ghosts lie undisturbed.
 
@@ -13,7 +13,9 @@ The Dean reveals that somewhere beneath the university lies the Silver Seal of t
 
 The party must retrieve both the Spider and the Seal before dawn.
 
-## **Scene 1: The Buried Treasures of KTH**
+**Spotlight:** Anna’s Robot Vision and Mechanical Minions Speciality applies when she examines the Spider’s mechanical tracks. She can also send her lackeys to scout ahead using Deploy the Robot Lackeys.
+
+## Scene I — The Buried Treasures of KTH
 
 *Read aloud:*
 
@@ -25,9 +27,9 @@ The party discovers the remnants of the Viking silver hoard unearthed during the
 
 **Challenges:**
 
-- **Rigour (10):** Identify and restore the genuine archaeological treasures.
-- **Resourcefulness (10):** Navigate the unstable excavation.
-- **Rhetoric (15):** Convince Lallerstedt that the expedition will not compromise the architectural integrity of his beloved campus.
+- **Rigour (difficulty 10):** Identify and restore the genuine archaeological treasures.
+- **Resourcefulness (difficulty 10):** Navigate the unstable excavation.
+- **Rhetoric (difficulty 15):** Convince Lallerstedt that the expedition will not compromise the architectural integrity of his beloved campus.
 
 **Enemy: The Undead Construction Workers.** Difficulty 10, two successes. They can be defeated or persuaded that the expedition constitutes essential maintenance.
 
@@ -35,7 +37,7 @@ The party discovers the remnants of the Viking silver hoard unearthed during the
 
 **Complication:** A party member is mistaken for an archaeological specimen and must negotiate their removal from the museum catalogue.
 
-## **Scene 2: Two Centuries of Unfinished Business**
+## Scene II — Two Centuries of Unfinished Business
 
 *Read aloud:*
 
@@ -43,7 +45,7 @@ The party discovers the remnants of the Viking silver hoard unearthed during the
 >
 > The Spider has apparently been conducting interviews.
 
-The party must follow the Spider through the historical chambers. Choose two or three encounters according to available time.
+The party must follow the Spider through the historical chambers. Choose two or three encounters according to available time. The remaining chambers are optional.
 
 | Year      | Encounter                                                                                                                              | Challenge                    |
 | --------- | -------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
@@ -67,7 +69,7 @@ Eventually, the party discovers the Spider's research notes:
 
 The trail leads towards R1.
 
-## **Scene 3: The Reactor Hall of Eternal Peer Review**
+## Scene III — The Reactor Hall of Eternal Peer Review
 
 *Read aloud:*
 
@@ -83,7 +85,7 @@ The Eternal Examination Committee has claimed the Spider as university property.
 
 To retrieve both, the party must convince the Committee that Ambika's Defence takes precedence over its own proceedings.
 
-### **Final boss: The Committee That Never Adjourned**
+### Final boss: The Committee That Never Adjourned
 
 **Difficulty:** 15\
 **Successes required:** 3\
@@ -101,7 +103,7 @@ Once the Committee is defeated, the Spider must still be persuaded to leave. It 
 
 Convincing it that Ambika's Defence represents a more prestigious occasion should suffice.
 
-## **NPC: Professor Emeritus Perpetuus**
+## NPC: Professor Emeritus Perpetuus
 
 **Voice:** Excruciatingly slow, solemn and disappointed.
 
@@ -116,21 +118,21 @@ Convincing it that Ambika's Defence represents a more prestigious occasion shoul
 - “I am not opposed in principle.”
 - “Perhaps we should establish a working group.”
 
-## **Reward: The Silver Seal of the First Technologists**
+## Reward: The Silver Seal of the First Technologists
 
 A tarnished silver seal bearing the accumulated academic authority of two centuries of KTH scholars. Its inscription changes depending on which university regulation is currently applicable.
 
-**Proposed Artefact power — Academic Precedent:** Once during the final Defence, turn a failed answer into a clean success by invoking the authority of generations of KTH scholars.
+**Artefact power (provisional) — Academic Precedent:** Once during the Final Defence, turn a failed answer into a clean success by invoking the authority of generations of KTH scholars.
 
 The Seal counts as one of the Artefacts required for the Defence. The Viking coin is merely a quest item.
 
-## **If things go badly**
+## If things go badly
 
 The Committee releases the Spider and surrenders the Seal on the condition that the entire party accepts honorary degrees in *Applied Arachnological Administration*.
 
 Each player must thank the Committee for its constructive feedback and acknowledge the limitations of their contribution.
 
-## **Ending**
+## Ending
 
 The party emerges from the tunnels with the Silver Seal and the recovered Furhat Spider.
 
@@ -139,5 +141,3 @@ The Spider announces:
 > “Fieldwork complete. I have obtained tenure.”
 
 It is immediately returned to the lab, where it begins planning its next expedition.
-
-The historical chambers are optional encounters to keep the Trial within the allotted time. I've treated the supernatural locations and buried objects as fictional extensions of KTH's real history, retained the standard game mechanics, and left the Artefact's special power as a proposal for approval.

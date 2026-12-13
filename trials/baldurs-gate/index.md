@@ -1,8 +1,12 @@
-# Trial: The Allure of Baldur's Gate
+# The Allure of Baldur's Gate
 
-*Location: The Forgotten Realm · Artefact: The Chronometer of Productivity*
+**Location:** The Forgotten Realm
 
-## The Hook: A Portal to Another World
+**Duration:** 30–45 minutes
+
+**Artefact:** The Chronometer of Productivity
+
+## Hook — A Portal to Another World
 
 A mysterious portal has appeared somewhere in KTH. Beyond it lies Faerûn, a wondrous fantasy realm of magic, adventure, ancient mysteries and extraordinary companions.
 
@@ -14,7 +18,7 @@ The party has no reason to suspect that these adventures are unnecessary. Indeed
 
 What they don't realise is that they are gradually confusing progress within Faerûn with progress towards their actual objective.
 
-## Scene 1: The One More Quest
+## Scene I — The One More Quest
 
 **What the party sees**
 
@@ -38,7 +42,7 @@ The villagers genuinely need help, the mysteries are intriguing, and the rewards
 
 **Complication:** Every failed attempt or prolonged investigation generates another seemingly important quest. The DM should invent increasingly enticing opportunities.
 
-## Scene 2: The Camp of Temptation
+## Scene II — The Camp of Temptation
 
 **What the party sees**
 
@@ -70,7 +74,7 @@ The companions invite the party to stay at their camp. There is food, drink, con
 
 The DM should play this completely straight. The companions are not deliberately misleading the party. They genuinely believe their adventures are worth pursuing.
 
-## Scene 3: The Quest Within the Quest
+## Scene III — The Quest Within the Quest
 
 **What the party sees**
 
@@ -137,7 +141,7 @@ Its greatest weapon is not laziness, but the conviction that everything worthwhi
 - "Think of the investment you've made!"
 - "You're so close to finding out what happens next!"
 
-## If Things Go Badly
+## If things go badly
 
 If the party becomes hopelessly entangled in side quests, the Chronometer eventually activates by itself.
 
@@ -151,7 +155,7 @@ An ornate pocket watch with an absurd number of hands, each pointing towards a d
 
 It is said to remind its bearer that time is finite, deadlines are real, and there is always another side quest.
 
-**Artefact power — Once per evening:** The party may reclaim one lost round during the Final Defence. The Committee's Doubt does not increase, and the next player gets another opportunity to answer the Opponent's question.
+**Artefact power:** Once per evening, the party may reclaim one lost round during the Final Defence. The Committee's Doubt does not increase, and the next player gets another opportunity to answer the Opponent's question.
 
 **Timing:** Spend the Chronometer after a failed answer, before anyone attempts the usual follow-up. The first speaker still ticks Stress and Doubt stays put. The next player answers the same question without the usual −2. Resolve that answer normally, including Stress on a failure. This replaces the follow-up for that question. There is no third attempt.
 
@@ -160,8 +164,6 @@ The Chronometer effectively grants the party another chance to make its case whe
 ## Spotlight and Running Notes
 
 **Spotlight:** The entire party. This Trial tests collective judgement, priorities and the ability to recognise when an adventure has gone on long enough.
-
-**Running time:** 30–45 minutes.
 
 **The DM's secret:**
 

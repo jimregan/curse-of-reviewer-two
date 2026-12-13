@@ -1,4 +1,4 @@
-# **Trial IV — The Waffle Siege of Charlotte**
+# The Waffle Siege of Charlotte
 
 *The Curse of the Single-Waffle Maker*
 
@@ -12,7 +12,7 @@
 
 **Artefact:** The Golden Waffle of Academic Excellence.
 
-## **The legend**
+## Hook — The legend
 
 *Read aloud:*
 
@@ -32,15 +32,15 @@ His chair shall remain empty.
 
 To obtain the Golden Waffle of Academic Excellence, the companions must demonstrate that collaboration, scientific rigour and an unreasonable amount of patience can triumph over adversity.
 
-## **Scene I — The Gathering of the Scholars**
+## Scene I — The Gathering of the Scholars
 
 QUEST I
 
-### **The Great Convergence**
+### The Great Convergence
 
 Two battles are taking place simultaneously in different parts of the realm.
 
-#### **Charlotte — The Purification of the Sanctuary**
+#### Charlotte — The Purification of the Sanctuary
 
 *Read aloud:*
 
@@ -59,13 +59,13 @@ Every time Charlotte finishes cleaning something, another object mysteriously re
 
 **Suggested rolls:** Resourcefulness or Rigour.
 
-**Difficulty:** 10.
+**Difficulty:** 10
 
 **Complication:** Just as Charlotte finishes cleaning, she receives a message announcing that the guests are almost there and discovers an entirely new surface requiring attention.
 
 **Natural 20:** The apartment is so clean that it could pass a laboratory inspection.
 
-#### **Ambika, Jim and Ruben — The Public Transport Labyrinth**
+#### Ambika, Jim and Ruben — The Public Transport Labyrinth
 
 *Read aloud:*
 
@@ -88,13 +88,13 @@ Even after reaching the correct neighbourhood, the companions must locate the en
 
 **Suggested rolls:** Rigour, Resourcefulness or Rhetoric.
 
-**Difficulty:** 15.
+**Difficulty:** 15
 
 **Complication:** The companions reach a suspiciously similar building and must reconsider their entire geographical methodology.
 
 **Natural 20:** Every connection works perfectly. A phenomenon previously believed to be impossible.
 
-#### **The reunion**
+#### The reunion
 
 At last, the four companions are reunited in Charlotte's apartment. The yellow curtains, hanging plants, fairy lights and little disco balls welcome the exhausted travellers.
 
@@ -106,11 +106,11 @@ Five places are available.
 
 Nobody needs to ask who is missing.
 
-## **Scene II — The Alchemy of the Perfect Waffle**
+## Scene II — The Alchemy of the Perfect Waffle
 
 QUEST II
 
-### **The Batter of Questionable Methodology**
+### The Batter of Questionable Methodology
 
 *Read aloud:*
 
@@ -135,7 +135,7 @@ Nobody wishes to produce a waffle that cannot be replicated.
 
 **Suggested rolls:** Rigour or Resourcefulness.
 
-**Difficulty:** 15.
+**Difficulty:** 15
 
 **Complication:** The batter becomes either a substance suitable for construction work or a liquid whose relationship to waffles remains purely theoretical.
 
@@ -145,7 +145,7 @@ The companions must collectively identify the methodological error and propose a
 
 QUEST III
 
-### **The Tyranny of the Single Waffle**
+### The Tyranny of the Single Waffle
 
 *Read aloud:*
 
@@ -175,7 +175,7 @@ Opening it too early may destroy the experiment. Waiting too long may produce an
 
 **Suggested rolls:** Rigour for baking precision, Resourcefulness for production management or Rhetoric for negotiating the waffle queue.
 
-**Difficulty:** 15.
+**Difficulty:** 15
 
 **Complication:** A waffle sticks to the machine and emerges in two pieces.
 
@@ -183,11 +183,11 @@ The scholars must determine whether this constitutes one successful waffle, two 
 
 **Natural 20:** The Perfect Waffle emerges from the machine. For a brief moment, all four academics forget their deadlines.
 
-## **Scene III — The Feast of the Four Scholars**
+## Scene III — The Feast of the Four Scholars
 
 QUEST IV
 
-### **The Waffle Feast & the Sales Pitch**
+### The Waffle Feast & the Sales Pitch
 
 *Read aloud:*
 
@@ -230,7 +230,7 @@ She is recruiting a new member into the Cult of the Waffle Maker.
 
 **Suggested roll:** Rhetoric for Charlotte's sales pitch. The others may contribute by praising or demonstrating the results.
 
-**Difficulty:** 15.
+**Difficulty:** 15
 
 **Complication:** Ambika requires further evidence. Another waffle must be produced and consumed.
 
@@ -238,7 +238,7 @@ She is recruiting a new member into the Cult of the Waffle Maker.
 
 Since Ambika is still under the Curse of Reviewer 2, her enthusiasm can be expressed through gestures, facial expressions and increasingly determined nodding.
 
-## **Epilogue — An Evening Without Deadlines**
+## Epilogue — An Evening Without Deadlines
 
 *Read aloud:*
 
@@ -264,7 +264,7 @@ Charlotte receives no commission for her extraordinary commercial performance. T
 
 *The card games are a celebratory ending, not an additional challenge. No rolls are required.*
 
-## **NPC — Bram, the Eternal Absentee**
+## NPC — Bram, the Eternal Absentee
 
 **Class:** The Unavailable Academic.
 
@@ -288,15 +288,15 @@ The empty chair is perhaps the least demanding member of the party, although its
 
 *His paper may one day be finished. The waffles will not survive until then.*
 
-## **Reward Artefact — The Golden Waffle of Academic Excellence**
+## Reward Artefact — The Golden Waffle of Academic Excellence
 
 *A legendary waffle of impeccable symmetry, flawless methodology and exceptional taste.*
 
 Created through collective effort, careful experimentation and the mastery of a severely limited production apparatus, the Golden Waffle represents everything that scholarship should be: rigorous, collaborative, reproducible and preferably delicious.
 
-**Artefact power:** Once during the final Defence, consume the Golden Waffle to clear all Stress from one character, restoring their confidence and intellectual strength.
+**Artefact power:** Once during the Final Defence, consume the Golden Waffle to clear all Stress from one character, restoring their confidence and intellectual strength.
 
-### **If the Trial goes badly**
+## If things go badly
 
 The party still receives the Artefact, but it is slightly burnt, asymmetrical and accompanied by a lengthy explanation of its methodological limitations.
 
@@ -306,9 +306,7 @@ It is officially renamed:
 
 Further experiments are recommended but not required for publication.
 
-## **Trial recap**
-
-# **The Waffle Siege of Charlotte**
+## Trial recap — The Waffle Siege of Charlotte
 
 Four quests · Four scholars · One waffle maker · One empty chair
 

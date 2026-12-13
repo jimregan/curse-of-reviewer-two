@@ -1,4 +1,4 @@
-# **The Siege of Danskroki**
+# The Siege of Danskroki
 
 *The Battle of the Last Drawing Stool*
 
@@ -11,7 +11,7 @@
 
 Find the drawing session, secure a seat and recover the Sketch of Absolute Truth before the last stool is taken.
 
-## **Scene I — The Museum of Unquiet Antiquities**
+## Scene I — The Museum of Unquiet Antiquities
 
 The party must locate the danskroki session somewhere within the museum.
 
@@ -21,7 +21,7 @@ The monsters are genuinely hostile, unlike the pensioners they will subsequently
 
 **Difficulty:** 10–15. Follow the music (Resourcefulness 10) or test the saints’ directions against the museum plan (Rigour 10). Getting the armour to escort the party past the Spider takes Rhetoric 15. Choose one approach. On a catch the armour accompanies them all the way to the drawing session. On failure the Spider leads them there and takes the last vacant stool.
 
-## **Scene II — The Ancient Order of the Sketchbook**
+## Scene II — The Ancient Order of the Sketchbook
 
 The party reaches the drawing session, where a gathering of perfectly peaceful Swedish elderly ladies has already occupied the best drawing positions.
 
@@ -39,7 +39,7 @@ The DM must describe these entirely reasonable actions as increasingly terrifyin
 
 **Difficulty:** 10–15. Ask whether a chair is free (Rhetoric 10) or rearrange the stools without spoiling a single sightline (Resourcefulness 15). Make one roll for the entire Order. On success the party secures a seat. On a catch it is directly behind a pillar. On failure everyone draws standing up.
 
-## **Scene III — The Grand Banya**
+## Scene III — The Grand Banya
 
 *Read aloud:*
 
@@ -71,15 +71,15 @@ Offer her a suitable seat and she accepts immediately. A seat behind a pillar wi
 
 ## If things go badly
 
-The newest Grand Banya produces a folding stool from her trolley. She offers the party the Sketch in exchange for a small favour. The dancer needs a break. For the next thirty seconds the party must pose as *The Defeat of the Ancient Order of the Sketchbook*. She compliments their stillness.
+The newest Grand Banya produces a folding stool from her trolley. She offers the party the Sketch in exchange for a small favour. The dancer needs a break. For the next thirty seconds the party must pose as *The Defeat of the Ancient Order of the Sketchbook*. She compliments their stillness. Hand over the Sketch and skip the request for a seat below.
 
-## **The reward — The Sketch of Absolute Truth**
+## The reward — The Sketch of Absolute Truth
 
 Among the mysterious contents of the banyatank lies the Artefact required for the Defence.
 
 The Grand Banya has no recollection of putting it there.
 
-She willingly hands it over, provided the party helps her find somewhere to sit.
+After a peaceful victory she willingly hands it over, provided the party helps her find somewhere to sit.
 
 > "Oh, you can have that. I think it's from last time."
 

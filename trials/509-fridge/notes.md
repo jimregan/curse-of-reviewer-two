@@ -11,8 +11,8 @@ The saved conversation (`Trial_ 509 Fridge.html`) ends during the interview. The
 
 ## Card checks
 
-- [The Forbidden Fridge — The Ghost of 509](card4.png) matches the other three cards at 1024 × 1536 (2:3). The caption describes the fridge after confiscation.
-- [The Last Lapin Kulta](card1.png) clears all Stress from one character, as does the Coffee of Clarity. Both powers are preserved.
+- [The Forbidden Fridge — The Ghost of 509](the-forbidden-fridge.png) and the original three item cards measure 1024 × 1536 (2:3). The caption describes the fridge after confiscation.
+- [The Last Lapin Kulta](the-last-lapin-kulta.png) clears all Stress from one character, as does the Coffee of Clarity. Both powers are preserved.
 
 ## Playtest rulings — provisional
 

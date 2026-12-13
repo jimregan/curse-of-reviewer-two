@@ -1,4 +1,4 @@
-# **The Hazards of Talking to Other People**
+# The Hazards of Talking to Other People
 
 *Or: An Adventure in Spontaneous Disfluency*
 
@@ -8,7 +8,7 @@
 
 **Artefact:** The Imago Animi — the Mirror of the Mind
 
-**Character spotlights:** Birger, Jim, Ronald, Shivam and Harm, with opportunities for the entire party to contribute.
+**Spotlight:** Birger, Jim, Ronald, Shivam and Harm, with opportunities for the entire party to contribute.
 
 **Academic source:** Ambika Kirkland, *Exploring the perception of speech disfluencies with text-to-speech* (2026).
 
@@ -16,7 +16,7 @@
 
 **Props:** Pass each tool to the party when it appears. Its use limit applies to the whole party. Only the Imago Animi counts towards the Defence.
 
-## **The hook**
+## Hook
 
 The party discovers an enormous illuminated manuscript resting upon a lectern. Its cover depicts medieval figures engaged in conversation beside a mysterious mechanical contraption.
 
@@ -36,11 +36,11 @@ A voice reverberates through the darkness:
 
 The party awakens inside the Cognitive Labyrinth, a realm in which the ordinary difficulties of human communication have acquired physical form.
 
-## **Scene I — Hell Is Other People**
+## Scene I — Hell Is Other People
 
 *Inspired by §2.1, pp. 10–11, and §2.2, pp. 12–14.*
 
-*Difficulty: 10–15 · Approximately 10 minutes*
+**Difficulty:** 10–15 · Approximately 10 minutes
 
 The party enters a vast medieval banquet hall populated by grotesque courtiers, all desperately attempting to engage them in conversation. At the opposite end stands a locked door.
 
@@ -48,7 +48,7 @@ Above the door is an inscription:
 
 *HELL IS OTHER PEOPLE.*
 
-### **The Apple of Lexical Access**
+### The Apple of Lexical Access
 
 An ancient scholar stands beside a pedestal bearing an entirely ordinary apple.
 
@@ -58,7 +58,7 @@ He continues to interrupt with questions, corrections and requests for clarifica
 
 The players may escape through logical argument (Rigour), conversational manipulation (Rhetoric), or an ingenious way of communicating without speaking (Resourcefulness).
 
-### **The Unbearable Hamlet**
+### The Unbearable Hamlet
 
 **NPC: Hamlet, Director of Natural Speech**
 
@@ -78,19 +78,19 @@ The party's efforts attract three minor demons.
 
 Inserts itself into the middle of important sentences, making even the most knowledgeable scholars appear uncertain.
 
-Difficulty 10.
+**Difficulty:** 10
 
 **Monster: The False-Start Fiend**
 
 Begins every attack, abruptly changes its mind and does something else.
 
-Difficulty 10.
+**Difficulty:** 10
 
 **Monster: The Re-Re-Repetition Wraith**
 
 Repeats increasingly inappropriate words until everyone loses track of the original sentence.
 
-Difficulty 10.
+**Difficulty:** 10
 
 The trick is that these creatures are not inherently malicious. They are manifestations of ordinary cognitive processes and can sometimes assist communication.
 
@@ -98,13 +98,13 @@ The party can banish them, accommodate them, or enlist their help.
 
 **Running the banquet:** Ask for one description of the apple, then have Hamlet interrupt it. Resolve the exchange with one roll using the chosen approach above. Use difficulty 10 to work a demon’s interruption into the speech or 15 to win over Hamlet outright. Choose one demon to interrupt the speaker. Do not run three separate fights.
 
-On success the scholar opens the door. On a catch Hamlet insists on an encore as they leave. On failure he follows them into the MOS Pit, demonstrating how they should have done it. The party takes the apple and the bottled hesitation either way.
+On success the scholar opens the door. On a catch Hamlet insists on an encore as they leave. On failure the scholar opens the door to get rid of Hamlet, who follows them into the MOS Pit, demonstrating how they should have done it. The party takes the apple and the bottled hesitation either way.
 
 **[Apple of Lexical Access](item-the-apple-of-lexical-access.png):** Once per scene, turn a simple question into a debate about labels, definitions or categories.
 
 **Spotlight:** Birger may attempt to convert the entire audience to his cause. Jim may discover that refusing to speak is considerably more effective than engaging with Hamlet.
 
-### **Reward**
+### Reward
 
 **The Uh of Holding**
 
@@ -112,13 +112,13 @@ A bottled hesitation containing a small quantity of additional thinking time.
 
 **Use:** Once during the Trial, a player may reroll a failed action by taking a moment to reconsider it.
 
-## **Scene II — Stuck in the MOS Pit**
+## Scene II — Stuck in the MOS Pit
 
 *Inspired by Chapter 3 and Paper F, particularly pp. 30–35.*
 
-*Difficulty: 10–15 · Approximately 15 minutes*
+**Difficulty:** 10–15 · Approximately 15 minutes
 
-The banquet hall opens into a subterranean concert venue. The walls reverberate with synthesized screams, and a crowd of punk robots throws itself around an enormous mosh pit.
+The banquet hall opens into a subterranean concert venue. The walls reverberate with synthesised screams, and a crowd of punk robots throws itself around an enormous mosh pit.
 
 A banner hangs above the stage:
 
@@ -128,7 +128,7 @@ A banner hangs above the stage:
 
 The party needs a certificate of sufficient naturalness to proceed.
 
-### **The three competing schools**
+### The three competing schools
 
 **The Theatre of False Spontaneity**
 
@@ -148,7 +148,7 @@ A mechanical head capable of producing virtually any utterance on demand, althou
 
 The party can use any combination of the three schools to satisfy the judges. None is intrinsically superior; each has its advantages and limitations.
 
-### **The judges**
+### The judges
 
 **Boss: The MOS Monster**
 
@@ -156,9 +156,9 @@ A hideous creature with five mouths, each of which interprets naturalness differ
 
 One judges intelligibility, another pleasantness, another expressiveness, another audio quality, and the last judges whether it simply likes the speaker.
 
-**Difficulty:** 15.
+**Difficulty:** 15
 
-**Required:** Three successful actions.
+**Successes required:** 3
 
 The monster issues scores using inconsistent instructions and rating scales.
 
@@ -172,11 +172,11 @@ Whenever the party changes one characteristic of an utterance, the Confound chan
 
 Lower the pitch and the voice becomes creaky. Change the speaking rate and the intonation becomes strange.
 
-**Difficulty:** 15.
+**Difficulty:** 15
 
 Defeated by identifying or controlling the unintended variable.
 
-**Spotlights:** Ronald can rally the punk robots against the judges. Shivam can demonstrate his mastery of speech synthesis. Harm can dismantle the evaluation criteria through technical reasoning.
+**Spotlight:** Ronald can rally the punk robots against the judges. Shivam can demonstrate his mastery of speech synthesis. Harm can dismantle the evaluation criteria through technical reasoning.
 
 The judges can be defeated by exposing their inconsistent methodology, establishing meaningful evaluation criteria, or staging a sufficiently entertaining revolt.
 
@@ -186,7 +186,7 @@ For an optional interruption, let the [Smiling Mimic](monster-the-smiling-mimic.
 
 At three successes the judges issue the certificate of sufficient naturalness. If time runs out first, they issue it to the most natural-sounding member of the audience. The party must bring that spectator along. Give out both tools and move on.
 
-### **Rewards**
+### Rewards
 
 **The Five-Point Scale of Dubious Validity**
 
@@ -202,11 +202,11 @@ Allows manipulation of pitch and speaking rate. Other consequences are entirely 
 
 These are temporary tools that may be used creatively in the final chamber.
 
-## **Scene III — Who Knows Best?**
+## Scene III — Who Knows Best?
 
 *Inspired by Papers G and H, pp. 18–21 and 33–34.*
 
-*Difficulty: 10–15 · Approximately 15 minutes*
+**Difficulty:** 10–15 · Approximately 15 minutes
 
 The party enters a magnificent theatre. Trumpets sound, an invisible audience applauds, and a terrifyingly cheerful voice welcomes them to the final round of an academic game show.
 
@@ -234,7 +234,7 @@ The party must decide whom to believe.
 
 **The confident Oracle’s offer:** The party may ask one question about a Trial. Give a forceful, confident answer whether or not it is correct.
 
-### **The three rounds**
+### The three rounds
 
 These follow the three experimental contexts described in Table 2.3.2 of the thesis, p. 21.
 
@@ -262,7 +262,7 @@ This reflects the actual design of Ambika's decision-making experiments, in whic
 
 The party can win not by choosing the hesitant speaker over the fluent one, but by recognising that neither manner of speaking establishes the truth.
 
-### **The final confrontation**
+### The final confrontation
 
 Behind the Master of Ceremonies stands a magnificent enchanted mirror.
 
@@ -278,11 +278,9 @@ The party must expose this distinction to break the enchantment and claim the mi
 
 **Running the reveal:** Ask one question per round. Take a quick vote and ask what persuaded the voters. Save the correct answers until all three votes are in. If the party has already challenged the premise, let them explain it straight away.
 
-A clear demonstration that delivery changes the impression while the facts stay the same wins outright. If the party needs a clue, allow one roll to inspect the reflections (Rigour 10), question the host (Rhetoric 15) or swap the voices (Resourcefulness 15). On success demonstrate the mismatch and invite an explanation. On failure, or if nobody can explain it before time runs out, use *If things go badly*.
+A clear demonstration that delivery changes the impression while the facts stay the same wins outright. If the party needs a clue, allow one roll to inspect the reflections (Rigour 10), question the host (Rhetoric 15) or swap the voices (Resourcefulness 15). On success demonstrate the mismatch and invite an explanation. On failure, or if nobody can explain it before time runs out, use *If things go badly*. Whether they earn the mirror or receive it as a consolation prize, read the closing announcement.
 
-## **The final Artefact**
-
-## **The Imago Animi**
+## The Artefact — The Imago Animi
 
 *The Mirror of the Mind*
 
@@ -290,11 +288,11 @@ An ancient enchanted mirror that reveals not what a speaker knows, but what a li
 
 Reputedly infallible. Extensively peer-reviewed. Fundamentally misunderstood.
 
-*Proposed Defence power:* Once during the final Defence, the party may use the mirror to turn an unsuccessful answer into an ordinary success by exposing the distinction between perceived and actual competence.
+**Artefact power (provisional):** Once during the Final Defence, the party may use the mirror to turn an unsuccessful answer into an ordinary success by exposing the distinction between perceived and actual competence.
 
 The mirror counts as the single major Artefact awarded by the Trial. The other objects are encounter tools rather than additional Artefacts contributing to the reduction of the Committee's Doubt.
 
-## **The ending — Thank You for Your Participation**
+## The ending — Thank You for Your Participation
 
 As the party claims the mirror, the Master of Ceremonies congratulates them.
 
@@ -312,7 +310,7 @@ A small parchment appears bearing the title:
 
 The party is returned to the lectern from which they entered the manuscript.
 
-### **If things go badly**
+## If things go badly
 
 The Master of Ceremonies awards the mirror anyway. The party's performance may have been disastrous, but their interaction data is exceptionally interesting.
 
@@ -320,7 +318,7 @@ They are classified as an exploratory pilot study.
 
 In either ending, hand out the [Certificate of Experimental Participation](certificate-of-experimental-participation.png).
 
-## **References for the booklet**
+## References for the booklet
 
 All page numbers refer to the printed pagination of Ambika's kappa.
 
