@@ -1,6 +1,7 @@
 # Trial: 509 Fridge
 
 **Location:** The departmental fridge, 509  
+**Spotlight:** Primarily Fancy Harm, the Encyclopaedist of 509\
 **Artefact:** [The Last Lapin Kulta](card1.png)
 
 ### Hook
@@ -15,7 +16,7 @@ The Fun Police are determined to remove the fridge. The party must get to it bef
 
 **[The Smoked Deer Heart](card3.png).** A grotesque, beating heart guards the contents of the fridge.
 
-**The Exploding Kvass.** The trap goes off when someone reaches for a drink. The kvass coats the walls and ceiling.
+**The Exploding Kvass.** Harm is the Keeper of the Kvass. While he is present, the kvass behaves itself. In his absence, it explodes as soon as someone reaches for a drink, coating the walls and ceiling.
 
 **[Tuplapukki](card2.png).** The traditional punishment beer for those who came to afterworks without their own beer and expected to be provided for. A false treasure, whose chief danger is being Tuplapukki.
 

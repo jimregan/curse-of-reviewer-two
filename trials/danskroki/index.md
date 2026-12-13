@@ -3,6 +3,7 @@
 *The Battle of the Last Drawing Stool*
 
 **Location:** Historiska museet\
+**Spotlight:** Anna (and Ambika)\
 **Artefact:** The Sketch of Absolute Truth\
 **Duration:** 30–45 minutes
 

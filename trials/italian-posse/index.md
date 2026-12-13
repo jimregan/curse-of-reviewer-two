@@ -4,6 +4,7 @@
 
 **Location:** The Cursed Cafeteria of KTH and the surrounding academic realm\
 **Duration:** 30–45 minutes\
+**Spotlight:** Anna\
 **Danger:** The Banana Pizza — monster, cursed food and weapon of gastronomic destruction\
 **Reward:** The Seal of Culinary Authenticity (proposed Artefact)
 

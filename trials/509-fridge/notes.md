@@ -11,7 +11,7 @@ The saved conversation (`Trial_ 509 Fridge.html`) ends during the interview. The
 
 ## Still to settle
 
-- Who gets the spotlight? Who is the named NPC, how do they sound and what do they want?
+- Who is the named NPC, how do they sound and what do they want?
 - What can the players try in each scene, and how difficult is it? When does the fridge get removed?
 - If the party fails, what funny price do they pay to get the Last Lapin Kulta anyway?
 
