@@ -1,5 +1,3 @@
-Absolutely — here is an expanded **character text** for Ronald, and then I’m generating the **character card** in the project style.
-
 ## Ronald, Leader of the Punk Robots
 
 **Class:** *The Cybernetic Anarchist*
@@ -28,12 +26,8 @@ He is at home wherever there is noise, energy, and just enough chaos to make the
 ### Flaw — Emergent Behaviour
 **Ronald’s creations are enthusiastic but not always obedient. When the DM invokes this Flaw, his robots interpret an instruction in the funniest possible way, escalating the scene instead of simplifying it.**
 
-### Catchphrase
-**“Let them express themselves.”**
-
 ### Inventory
 - A battle-scarred controller covered in stickers  
 - A notebook full of robot behaviour sketches and gig memories  
 - Ear protection for very loud experiments and even louder concerts  
 
-I’ve had to choose some details without explicit guidance — specifically the **exact stat spread, catchphrase, inventory, and the wording of the flavour text** — so please treat those as proposed rather than fixed. If you want, I can revise any of them after you see the card.
