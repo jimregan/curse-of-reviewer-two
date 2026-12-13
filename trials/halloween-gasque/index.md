@@ -106,18 +106,3 @@ A magnificent black thermal mug bearing the emblem of the KTH PhD Chapter, earne
 *For the doctoral student whose thirst for knowledge exceeds her actual water consumption.*
 
 **Proposed power:** Once during the final Defence, clear all Stress from one character through the restorative power of hydration.
-
-## **Suggested illustrated cards**
-
-For this Trial, I would make six individual cards in the project's gothic parchment style, using your photographs as likeness and costume references.
-
-| Card                              | Illustration                                                |
-| --------------------------------- | ----------------------------------------------------------- |
-| The Gasque of the Dancing Machine | The three companions entering the Halloween banquet         |
-| The Birth of the Machine          | Ambika assembling her robotic costume                       |
-| The Banquet of the Damned         | The decorated gasque hall filled with costumed academics    |
-| The Battle of the Costumes        | Ambika performing her robot dance on stage                  |
-| The Thunderous Companions         | Charlotte the witch and Harm the vampire cheering furiously |
-| The Thermos of Eternal Hydration  | The black mug bearing the PhD Chapter emblem                |
-
-I've kept the actual events you described, including Ambika's victory. The supernatural framing, Gasque Master, emergency dance encore and Artefact power are proposed fictional additions. Ambika's lost voice is also incorporated so the Trial remains compatible with the overarching adventure.
