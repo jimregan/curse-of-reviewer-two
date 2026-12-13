@@ -100,3 +100,28 @@ If Bram remains a seagull, he may contribute to a Defence round using Aerial Bom
 **Artefact power — provisional:** Once during the Defence, the Receipt of Adequacy turns a failed roll into a success with a catch (10–14). This power requires organiser approval.
 
 **DM's closing note:** Max is not an evil restaurant. It is simply Max. The party's greatest achievement is obtaining a meal that is neither dangerous nor especially disappointing.
+
+### Appendix — Proposed food cards
+
+This proposal would let players roll to discover what Max actually serves them. Scenes 2 and 3 already specify the raw chicken burger and the finger pie. How the roll fits those scenes remains open.
+
+#### Proposed food roll
+
+Roll **d20 + Resourcefulness** when collecting an order. The food table and refreshing effects are proposed additions.
+
+| Result | Food received | Effect |
+| --- | --- | --- |
+| 1–9 | Raw Chicken Burger or Finger Pie | Inedible. If Bram eats it, he suffers an Upset Stomach. |
+| 10–14 | The Mediocre Meal | Edible, unremarkable, reasonably OK. |
+| 15+ | Perfectly Acceptable Milkshake or Average but Not Terrible Coffee | Refreshing. Clear 1 Stress from the drinker. |
+| Natural 20 | Choice of food | Choose a safe item, with an additional benefit narrated by the player. |
+
+For the two dangerous foods, the DM can choose which horror appears, or alternate between them.
+
+The milkshake and coffee should be genuinely safe, which makes them almost miraculous in this setting.
+
+#### Card design and wording
+
+Use five individual portrait cards in the same dimensions and gothic engraving style as *The Last Lapin Kulta* and *Tuplapukki*, with matching parchment, engraved linework and decorative borders. Retain the existing *The Mediocre Meal* card as the fifth.
+
+The generated card text differs from the proposed table. The suggested drink titles are *Perfectly Acceptable Milkshake* and *Average but Not Terrible Coffee*. The proposed wording for both is “Consume to clear 1 Stress.”
