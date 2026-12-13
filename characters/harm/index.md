@@ -20,4 +20,3 @@
 
 **Stress:** □ □ □
 
-I've omitted the catchphrase as requested and chosen the bolo tie as his token of Texan fanciness. The cowboy hat and boots would also work particularly well as part of his eventual character illustration, without needing to occupy inventory slots.
