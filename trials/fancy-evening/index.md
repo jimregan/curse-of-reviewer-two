@@ -54,23 +54,17 @@ Among them are Ambika's extraordinarily creative, impeccably dressed friends.
 
 Nobody is actually hostile. Nevertheless, the sheer concentration of elegance constitutes a significant environmental hazard.
 
-[Top 7 design places in Stockholm and middle Sweden | Visit Sweden](https://images.openai.com/static-rsc-4/IMQWiuwVf4bIS4WT5q1Nk0pp3jKBUmYrEts2HE-kQmzhdFGuIW2q_HGGVfL-gr9jRKLssW5XUxA-Ozo0HrUK_09tiQZEbwwDlrdynn54JLlbeduM_K1f4mHUgx7FVQjdeXZAurk7aGvbZ81097_6OnM5aFAh_eW2uZ-8DsQvmOc?purpose=inline)
-
 **The Grand Entrance**
 
 The party must enter with sufficient confidence to suggest that their outfits took months rather than hours to prepare.
 
 Rhetoric — Difficulty 15.
 
-[Transylvania Day Tour: Exploration of Enchanting Peles and Bran Castles: Book Tours & Activities at Peek.com](https://images.openai.com/static-rsc-4/fMu6BUo-JcAkkIYALVitJCXReLgmKErzh7AAeJS9Si_wRdyABABHe1wJVlZD01biljrpUR9d29NT9fqimjDoPAFcB2U5SNZZin-7LTyA9ZU7yumJT4-GQh65_kcwpXK-8pnOYfYEbdT2LJ69DGiNdlLbX3uJwJ3QnboQSJ-PSPg?purpose=inline)
-
 **The Tour of Magnificent Objects**
 
 Admire the historical weapons, armour and jewels while demonstrating convincing cultural sophistication.
 
 Rigour — Difficulty 10.
-
-[Do salão de Baile às ruas: Como incorporar o estilo Regencial no seu dia a dia](https://images.openai.com/static-rsc-4/5swnGVfCmnSaDSc7aG2v9MdZ7cHSrFS_8fddhobcmOMGlGpYqIeSdLvqmQeOXwsUXV7as7K4cTCNBo8b7wRHzmme_IaEB95n2aLIRFsQCVh3V9vUi7WtwCW72W4df6Ti5CWfM5kvPN2IMc_bau4YAg9jskllw8rPdT1QeQVk1XI?purpose=inline)
 
 **The Encounter with the Creative Friends**
 
@@ -129,13 +123,3 @@ They receive the Artefact anyway, but their final portrait is entitled:
 **Academic Burnout: A Study in Historical Textiles.**
 
 It will be displayed in the castle indefinitely.
-
-The fictional NPC, Artefact and its power are my proposed additions. I've kept Ambika as the voiceless DM-controlled character to remain consistent with the original game's premise, while making her creativity central to the Trial.
-
-For the eventual illustrated cards, I would suggest five individual designs in the project's gothic 2:3 format:
-
-- The Impossibly Fancy Evening — featuring Charlotte and Ambika in their actual outfits.
-- Haute Couture Against the Clock.
-- The Society of Terrifyingly Fancy People.
-- The Portrait of Eternal Glory.
-- The Brooch of Undeniable Elegance.

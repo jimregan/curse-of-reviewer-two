@@ -203,13 +203,9 @@ However, another extraordinary phenomenon is about to occur.
 
 **The Sweet Treasures**
 
-[A Sweet Shift: Dessert Trends Take Over Brunch](https://images.openai.com/static-rsc-4/Xu6HDHxhd1hH7SGTAQ3xkJdMekfBYdktVAlXQwXu06vz5tYk2Xzxut0e7zIuBAdYKUG9Q09wdP7Vsj8SkHkFiBCKe6x2zT0oKHQphsWD4OggNpn4a2tUo-w-rr-wxQumml_jPdct-xrPBAIy8mV0ZDGJzjWhsJ_siuHkbgJrc7c?purpose=inline)
-
 Chocolate spread, jam, berries and fruit.
 
 **The Savoury Treasures**
-
-[Waffles with cream cheese, avocado and cucumber on a plate](https://images.openai.com/static-rsc-4/aiWvwVJLmTPGriP_VftNp-oTCyKoqp9cXV__wyFDAbCZlaynJQ9sfjPu7pF_VlQJMhgmHM-OUkzy6y8komp4AB_XYYTY34S-o93diTbVEipSFxp0os6RFE6UqtwOaIQgMH-KrJyCZkvMGu6bYoqaobBJlkjDsNxHb2s0MnfPXlL-SSgBeZ-JNoqXTzI87x6o?purpose=inline)
 
 Cheese, cream cheese, cucumber and other savoury delicacies.
 
@@ -339,5 +335,3 @@ REWARD
 **The Golden Waffle of Academic Excellence**
 
 Clear all Stress from one character during the Defence.
-
-*This final version follows the revised four quest cards, grouped into three playable scenes as required by the original Contributor kit. All four companions participate equally in the culinary experiment, the separate topping and card-game challenges have been removed, and no new game mechanics have been introduced.*
