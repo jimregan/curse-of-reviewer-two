@@ -42,7 +42,9 @@ def profile(folder):
         extra, quotes = extra.split('**Catchphrase')
         rules += '**Catchphrase' + quotes
         bio.append('**Additional Feature:' + extra)
-    return dict(card=(folder / "card.png").exists(), title=title, lead=lead, stats=stats, rules=rules.strip(),
+    card = next((name for name in ("card.png", "card.jpg", "card.jpeg")
+                 if (folder / name).is_file()), None)
+    return dict(card=card, title=title, lead=lead, stats=stats, rules=rules.strip(),
                 bio=bio, inventory=inventory)
 
 
