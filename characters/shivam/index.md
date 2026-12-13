@@ -16,8 +16,8 @@
 
 **Inventory:**
 
-- The Dumbbells of Perpetual Gains.
-- The Forbidden Grimoire of Dad Jokes.
-- The Pocket Voiceforge, capable of synthesising speech in unnecessarily dramatic voices.
+- **The Dumbbells of Perpetual Gains.** Gain +2 on rolls involving strength, physical feats, or carrying improbable amounts of stuff.
+- **The Forbidden Grimoire of Dad Jokes.** Once per scene, gain +2 on a Rhetoric roll, or automatically defuse hostility with an overwhelming pun.
+- **The Pocket Voiceforge.** Capable of synthesising speech in unnecessarily dramatic voices. Once per scene, create a synthetic voice, accent or vocal effect to gain advantage on a relevant roll.
 
 **Stress:** □ □ □
