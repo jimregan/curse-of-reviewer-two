@@ -1,0 +1,29 @@
+monsters:
+  - conference-vampire
+  - creepy-furhat
+  - deadline
+  - eisp
+  - ethics-board
+  - formatting-gremlins
+  - kitchen-note
+  - lurking-deadline
+  - meeting-not-email
+  - missing-supervisor
+  - printer-mimic
+  - reviewer-2
+
+characters:
+  - alireza
+  - anna
+  - bahar
+  - birger
+  - bram
+  - harm
+  - jim
+  - ronald
+  - shivam
+
+inventory_cards:
+  alireza: [card1.png, card3.png, card2.png]
+  bram: [the-doomed-machine.png, the-book-of-grievances.png, the-hourglass.png, harms-id.png]
+  harm: [the-unidentified-fermentation.png, the-redundant-encyclopaedia.png, the-bolo-tie-of-distinction.png]
