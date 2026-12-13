@@ -103,7 +103,7 @@ If Bram remains a seagull, he may contribute to a Defence round using Aerial Bom
 
 ### Appendix — Proposed food cards
 
-**Editorial note:** [The Max Coffee](card4.png) is **The Coffee of Clarity**. Under the original rules, it can be spent once to clear **all Stress from one character**. The proposed one-Stress effect below conflicts with that power. The card places the coffee at Max, while the original rules place it at the last working machine in the building.
+**Editorial note:** [The Max Coffee](card4.png) is the drink in this proposal. [The Coffee of Clarity](../../artefacts/coffee-of-clarity/index.md) has its own card and comes from the last working machine in the building.
 
 This proposal would let players roll to discover what Max actually serves them. Scenes 2 and 3 already specify the raw chicken burger and the finger pie. How the roll fits those scenes remains open.
 
