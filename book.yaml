@@ -15,6 +15,7 @@ monsters:
 characters:
   - alireza
   - anna
+  - anya
   - bahar
   - birger
   - bram
@@ -25,5 +26,10 @@ characters:
 
 inventory_cards:
   alireza: [card1.png, card3.png, card2.png]
+  anna: [gold-stars-of-approval.png, sketchbook-of-questionable-ambitions.png, the-inadequate-lackey.png]
+  bahar: [the-microphone-of-arachnid-obedience.png, an-enormous-sack-of-industry-gold.png, the-longbow-of-the-industrial-defector.png]
+  birger: [birgers-notebook-of-speech-analysis-and-medical-ai.png, the-thing-with-the-thing.png, a-watercolour-of-consciousness.png]
   bram: [the-doomed-machine.png, the-book-of-grievances.png, the-hourglass.png, harms-id.png]
   harm: [the-unidentified-fermentation.png, the-redundant-encyclopaedia.png, the-bolo-tie-of-distinction.png]
+  ronald: [battle-scarred-controller.png, robot-behaviour-notebook.png, ear-protection.png]
+  shivam: [the-dumbbells-of-perpetual-gains.png, the-forbidden-grimoire-of-dad-jokes.png, the-pocket-voiceforge.png]
