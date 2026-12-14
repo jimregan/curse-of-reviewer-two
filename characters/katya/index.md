@@ -26,4 +26,3 @@ Defiance is her natural state. Where others see an instruction, Katya sees an op
 - **The Tome of Excessive Safety Warnings** — A terrifyingly comprehensive catalogue of magnetic catastrophes. In Katya's hands, it reads more like a spellbook.
 - **The Unabridged Book of Grievances** — Every grievance is an anecdote; every anecdote is an epic. No one has successfully summarised its contents. Several authorities have requested its suppression, thereby earning themselves additional chapters.
 
-I've made defiance central to her identity rather than merely a comic weakness. Her willingness to complain is now an expression of that defiance, alongside her storytelling and magnetic sorcery. The existing mechanics and inventory remain intact, with some additional fictional embellishment. No invented catchphrase.
