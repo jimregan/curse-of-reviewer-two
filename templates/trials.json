@@ -1,0 +1,108 @@
+{
+  "509-fridge": [
+    ["# 509 Fridge", "the-forbidden-fridge.png", "the-fun-police.png"],
+    ["## Scene II — The Contents of the Fridge", "the-smoked-deer-heart.png", "the-exploding-kvass.png", "tuplapukki.png"],
+    ["## Scene III — The Last Lapin Kulta", "the-last-lapin-kulta.png"]
+  ],
+  "academic-trials": [
+    ["# The Hazards of Talking to Other People", "the-hazards-of-talking-to-other-people.png"],
+    ["## Hook", "location-the-cognitive-labyrinth.png"],
+    ["## Scene I — Hell Is Other People", "scene-1-hell-is-other-people.png", "item-the-apple-of-lexical-access.png", "npc-the-unbearable-hamlet.png"],
+    ["**Monster: The Uh-Monculus**", "monster-the-uh-monculus.png", "monster-the-false-start-fiend.png", "monster-the-re-re-repetition-wraith.png"],
+    ["The trick is that these creatures are not", "item-the-uh-of-holding.png"],
+    ["## Scene II — Stuck in the MOS Pit", "scene-2-stuck-in-the-mos-pit.png"],
+    ["### The judges", "monster-the-mos-monster.png", "monster-the-confound.png"],
+    ["**Running the judging:** Ask for one", "monster-the-smiling-mimic.png", "item-the-five-point-scale-of-dubious-validity.png", "item-the-dials-of-prosody.png"],
+    ["## Scene III — Who Knows Best?", "scene-3-who-knows-best.png", "npc-the-master-of-ceremonies.png"],
+    ["**The Oracle of Absolute Certainty**", "npc-the-oracle-of-absolute-certainty.png", "npc-the-hesitant-oracle.png"],
+    ["The questions are deliberately absurd and obscure."],
+    ["### The final confrontation", "the-imago-animi.png"],
+    ["## The ending — Thank You for Your Participation", "certificate-of-experimental-participation.png"],
+    ["## References for the booklet"]
+  ],
+  "baldurs-gate": [
+    ["# The Allure of Baldur's Gate", "the-allure-of-baldurs-gate.png"],
+    ["## Scene I — The One More Quest", "scene-1-the-one-more-quest.png"],
+    ["## Scene II — The Camp of Temptation", "scene-2-the-camp-of-temptation.png"],
+    ["Each companion offers to help the party, but", "npc-astarion.png", "npc-shadowheart.png", "npc-gale.png"],
+    ["## Scene III — The Quest Within the Quest", "scene-3-the-quest-within-the-quest.png"],
+    ["**The solution**", "npc-the-one-more-quest.png"],
+    ["## If things go badly", "the-chronometer-of-productivity.png"],
+    ["## Spotlight and Running Notes", "quest-recap.png"]
+  ],
+  "danskroki": [
+    ["# The Siege of Danskroki", "the-siege-of-danskroki.png", "scene-1-the-museum-of-unquiet-antiquities.png"],
+    ["## Scene II — The Ancient Order of the Sketchbook", "scene-2-the-ancient-order-of-the-sketchbook.png"],
+    ["## Scene III — The Grand Banya", "scene-3-the-grand-banya.png"],
+    ["## If things go badly", "the-sketch-of-absolute-truth.png"]
+  ],
+  "fancy-evening": [
+    ["# The Trial of the Impossibly Fancy Evening", "the-impossibly-fancy-evening.png"],
+    ["## Scene I — Haute Couture Against the Clock", "scene-1-haute-couture-against-the-clock.png"],
+    ["## Scene II — The Society of Terrifyingly Fancy People", "scene-2-the-society-of-terrifyingly-fancy-people.png"],
+    ["## Scene III — The Défilé and the Portrait of Eternal Glory", "scene-3-the-defile-and-the-portrait-of-eternal-glory.png"],
+    ["## NPC — Madame de Très-Fancy", "the-brooch-of-undeniable-elegance.png", "quest-recap.png"]
+  ],
+  "forgotten-depths": [
+    ["# The Furhat Spider and the Forgotten Depths of KTH", "the-furhat-spider-and-the-forgotten-depths-of-kth.png"],
+    ["## Scene I — The Buried Treasures of KTH", "scene-1-the-buried-treasures-of-kth.png"],
+    ["## Scene II — Two Centuries of Unfinished Business", "scene-2-two-centuries-of-unfinished-business.png"],
+    ["| Year      | Encounter                          "],
+    ["## Scene III — The Reactor Hall of Eternal Peer Review", "scene-3-the-reactor-hall-of-eternal-peer-review.png"],
+    ["## NPC: Professor Emeritus Perpetuus", "npc-professor-emeritus-perpetuus.png"],
+    ["## Reward: The Silver Seal of the First Technologists", "the-silver-seal-of-the-first-technologists.png"]
+  ],
+  "frenchness": [
+    ["# The Three Sacred Trials of Frenchness", "the-three-sacred-trials-of-frenchness.png"],
+    ["## Scene I — Just One More Plate", "scene-1-just-one-more-plate.png", "npc-josie-the-french-strength-champion.png"],
+    ["## Scene II — The Matrimonial Administrative Paradox", "scene-2-the-matrimonial-administrative-paradox.png", "npc-tino-the-husband-in-question.png"],
+    ["## Scene III — The Fondue of Fate", "scene-3-the-fondue-of-fate.png", "npc-katya-the-legendary-wine-thief.png"],
+    ["## The Artefact", "the-royal-certificate-of-frenchness.png"]
+  ],
+  "halloween-gasque": [
+    ["# The Gasque of the Dancing Machine", "the-gasque-of-the-dancing-machine.png"],
+    ["## Scene I — The Birth of the Machine", "scene-1-the-birth-of-the-machine.png"],
+    ["## Scene II — The Banquet of the Damned PhD Students", "scene-2-the-banquet-of-the-damned.png"],
+    ["## Scene III — The Battle of the Costumes", "scene-3-the-battle-of-the-costumes.png"],
+    ["## NPC — The Grand Gasque Master", "the-thermos-of-eternal-hydration.png", "quest-recap.png"]
+  ],
+  "italian-posse": [
+    ["# Collect a Posse of Italians", "collect-a-posse-of-italians.png"],
+    ["## Scene I — Assemble the Posse", "scene-1-assemble-the-posse.png"],
+    ["## Scene II — The Cursed Cafeteria", "scene-2-the-spirit-of-culinary-relativism.png"],
+    ["## Scene III — The Banana Pizza Awakens", "scene-3-the-banana-pizza.png"],
+    ["### Defeating the Abomination", "the-seal-of-culinary-authenticity.png"],
+    ["## If things go badly"]
+  ],
+  "max": [
+    ["# MAX — The Restaurant at the End of Hope", "max-the-restaurant-at-the-end-of-hope.png"],
+    ["## Scene I — The Fluorescent Purgatory", "scene-1-the-fluorescent-purgatory.png"],
+    ["## Scene II — The Chicken That Was Never Cooked", "the-raw-chicken-burger.png"],
+    ["## Scene III — The Finger in the Pie", "the-finger-pie.png"],
+    ["### The Adequate Feast", "the-mediocre-meal.png"],
+    ["**Optional drink:** On 15+ (except a natural 20)", "the-milkshake-of-adequacy.png", "the-max-coffee.png"],
+    ["### Final Encounter — The Gulls of Max", "the-gulls-of-max.png"],
+    ["## If things go badly", "the-receipt-of-adequacy.png"]
+  ],
+  "the-doors": [
+    ["# The Doors", "the-doors.png", "the-queens-summons.png"],
+    ["## Scene I — The Phantom Fellowship", "scene-1-the-phantom-fellowship.png"],
+    ["## Scene II — The Perils of The Doors", "scene-2-the-perils-of-the-doors.png"],
+    ["## Scene III — The Queen's Favour", "the-pint-of-liquid-courage.png"],
+    ["### The Funeral of Uncle László", "the-funeral-of-uncle-laszlo.png", "the-stroopwafel-ordeal.png"],
+    ["### Budapest — The City of Restoration", "the-royal-beer-mat.png"]
+  ],
+  "waffle-night": [
+    ["# The Waffle Siege of Charlotte", "the-waffle-siege-of-charlotte.png"],
+    ["## Scene I — The Gathering of the Scholars", "quest-1-the-great-convergence.png"],
+    ["#### Ambika, Jim and Ruben — The Public Transport Labyrinth"],
+    ["## Scene II — The Alchemy of the Perfect Waffle", "quest-2-the-batter-of-questionable-methodology.png"],
+    ["QUEST III", "quest-3-the-tyranny-of-the-single-waffle.png"],
+    ["## Scene III — The Feast of the Four Scholars", "quest-4-the-waffle-feast-and-the-sales-pitch.png"],
+    ["As everyone eats, talks, laughs and experiments"],
+    ["## Epilogue — An Evening Without Deadlines"],
+    ["## NPC — Bram, the Eternal Absentee", "npc-bram-the-eternal-absentee.png"],
+    ["## Reward Artefact — The Golden Waffle of Academic Excellence", "the-golden-waffle-of-academic-excellence.png"],
+    ["## Trial recap — The Waffle Siege of Charlotte"]
+  ]
+}
