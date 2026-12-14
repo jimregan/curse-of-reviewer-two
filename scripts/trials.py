@@ -58,7 +58,7 @@ def convert(chunks):
     return iter(s.strip() for s in result.split(marker))
 
 
-def main():
+def prepare():
     chunks, pages = [], []
     for slug, plan in layout.items():
         for text, (_, *names) in zip(sections(slug, plan), plan, strict=True):
@@ -97,6 +97,11 @@ def main():
     code.append('#for slug in order { entries.at(slug) }')
     source = build / 'trials.typ'
     source.write_text('\n'.join(code))
+    return source
+
+
+def main():
+    source = prepare()
     typst.compile(str(source), root=str(root), output=str(build / 'trials.pdf'), pdf_tags=False)
 
 

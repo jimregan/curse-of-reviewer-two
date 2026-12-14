@@ -1,7 +1,8 @@
+#import "cards.typ": card, placeholder
 #let guide(pages) = {
   let order = yaml("/book.yaml").story
   assert(order.sorted() == pages.keys().sorted(), message: "Check story order")
-  set document(title: "The Defence — Story and rules")
+  set document(title: "The Defence — Story and rules") if "full" not in sys.inputs
   set page(paper: "a5", margin: (x: 13mm, top: 18mm, bottom: 14mm),
     header: [
       #set text(size: 8pt, tracking: 1pt)
@@ -28,7 +29,7 @@
       v(4mm)
       grid(columns: (1fr, 1fr, 1fr), gutter: 3mm,
         ..("signed-form", "final-pdf", "coffee-of-clarity").map(name =>
-          image("/artefacts/" + name + "/card.png", width: 100%)))
+          card("/artefacts/" + name + "/card.png", width: 100%)))
     }
   }
 }

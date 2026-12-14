@@ -6,7 +6,7 @@ from trials import convert
 root = Path(__file__).resolve().parents[1]
 
 
-def main():
+def prepare():
     pages = sorted((root / 'story').glob('*.md'))
     parts = convert([p.read_text().strip() for p in pages])
     code = ['#import "/templates/story.typ": guide', '#guide((']
@@ -17,7 +17,12 @@ def main():
     target.mkdir(exist_ok=True)
     source = target / 'story.typ'
     source.write_text('\n'.join(code))
-    typst.compile(str(source), root=str(root), output=str(target / 'story.pdf'), pdf_tags=False)
+    return source
+
+
+def main():
+    source = prepare()
+    typst.compile(str(source), root=str(root), output=str(source.with_suffix('.pdf')), pdf_tags=False)
 
 
 if __name__ == '__main__':

@@ -1,4 +1,5 @@
-#set document(title: "The Defence — Characters")
+#import "cards.typ": card, placeholder
+#set document(title: "The Defence — Characters") if "full" not in sys.inputs
 #set page(paper: "a5", margin: (x: 13mm, top: 18mm, bottom: 14mm),
   header: [
     #set text(size: 8pt, tracking: 1pt)
@@ -23,7 +24,7 @@
 }
 #let book = yaml("/book.yaml")
 #let profiles = json(bytes(sys.inputs.profiles))
-#let heading(title) = block(height: 17pt, context layout(size => {
+#let title-line(title) = block(height: 17pt, context layout(size => {
   let width = measure(text(size: 23pt, weight: "bold", title)).width
   text(size: 23pt * calc.min(1, size.width / width * 0.99), weight: "bold", title)
 }))
@@ -43,7 +44,8 @@
   set par(leading: 0.41em, spacing: 0.85em)
   let name = p.title.split(",").first()
   let long = p.title.len() > 45
-  heading(if long { name } else { p.title })
+  show heading.where(level: 1): it => title-line(if long { name } else { p.title })
+  heading(level: 1, p.title)
   v(3mm)
   let overview = {
     if long { emph(p.title.slice(name.len()+2)); parbreak() }
@@ -56,16 +58,19 @@
     if slug == "alireza" { parbreak(); [Three Stress marks: On Sabbatical.] }
   }
   if p.card != none {
-    grid(columns: (1fr, 47mm), gutter: 5mm, overview, image(dir + p.card, width: 47mm, alt: p.title))
-  } else { overview }
+    grid(columns: (1fr, 47mm), gutter: 5mm, overview, card(dir + p.card, width: 47mm, alt: p.title))
+  } else {
+    grid(columns: (1fr, 47mm), gutter: 5mm, overview, placeholder(name, 47mm))
+  }
   v(2mm)
   paragraphs(p.rules)
   let packed = slug in ("alireza", "bram", "ronald")
   set text(size: if packed { 9.6pt } else { 10.5pt })
   set par(leading: 0.4em, spacing: if packed { 0.69em } else { 0.95em })
-  if p.bio.len() > 0 or slug in book.inventory_cards {
+  let missing = book.inventory_placeholders.at(slug, default: 0)
+  if p.bio.len() > 0 or slug in book.inventory_cards or missing > 0 {
     pagebreak()
-    heading(name)
+    title-line(name)
     v(3mm)
     for para in p.bio { paragraphs(para) }
   }
@@ -75,7 +80,13 @@
     v(3mm)
     grid(columns: cards.len(), gutter: 2mm, ..cards.map(file => {
       let path = if file.starts-with("/") { file } else { dir + "inventory/" + file }
-      image(path, width: 100%)
+      card(path, width: 100%)
     }))
+  } else if missing > 0 {
+    let names = p.inventory.split("\n").map(line => line.split("**").at(1))
+    assert(names.len() == missing)
+    let w = (122mm - (missing - 1) * 2mm) / missing
+    v(4mm)
+    grid(columns: missing, gutter: 2mm, ..names.map(item => placeholder(item, w)))
   }
 }

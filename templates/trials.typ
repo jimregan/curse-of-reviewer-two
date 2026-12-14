@@ -1,5 +1,6 @@
+#import "cards.typ": card, placeholder
 #let booklet(body) = {
-  set document(title: "The Defence — Trials")
+  set document(title: "The Defence — Trials") if "full" not in sys.inputs
   set page(paper: "a5", margin: (x: 13mm, top: 18mm, bottom: 14mm),
     header: context {
       set text(size: 8pt, tracking: 1pt)
@@ -26,16 +27,18 @@
   set table(stroke: (x, y) => (bottom: 0.3pt), inset: 3pt)
   show table: set text(size: 0.9em)
   show table.cell.where(y: 0): strong
-  text(size: 24pt, weight: "bold", "Trials")
-  v(6mm)
-  set par(spacing: 1.35em)
-  show outline.entry: it => block(above: 5mm, it)
-  outline(title: none, depth: 1, indent: 0pt)
+  if "full" not in sys.inputs {
+    text(size: 24pt, weight: "bold", "Trials")
+    v(6mm)
+    set par(spacing: 1.35em)
+    show outline.entry: it => block(above: 5mm, it)
+    outline(title: none, depth: 1, indent: 0pt)
+  }
   body
 }
 
 #let spread(cards, title, lead, body) = {
-  pagebreak()
+  pagebreak(weak: true)
   context layout(size => {
     let count = cards.len()
     let compose(ptsize) = {

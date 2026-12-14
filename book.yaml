@@ -22,6 +22,7 @@ characters:
   - charlotte
   - harm
   - jim
+  - katya
   - ronald
   - shivam
 
@@ -60,3 +61,32 @@ story:
   - final-defence
   - epilogue
   - bestiary-and-locations
+
+sections:
+  - story
+  - characters
+  - trials
+  - monsters
+  - artefacts
+  - mementos
+
+artefacts:
+  - signed-form
+  - final-pdf
+  - coffee-of-clarity
+  - post-it
+
+inventory_placeholders:
+  charlotte: 4
+  katya: 3
+
+mementos:
+  - "509, as it was"
+
+photo_rows:
+  - [52414136021_4bddbab3cf_o.jpg, 52063183485_aec29752a5_o.jpg, 52391356881_502db2d26e_o.jpg, 52029230622_b3964ba472_o.jpg]
+  - [52390436002_3dc2bd903d_o.jpg, 54737322448_fb571cb495_o.jpg]
+  - [52414135871_2b1cd14a35_o.jpg, 52030526619_5aa1d6e9b7_o.jpg, 53316039970_501773a5a0_o.jpg]
+  - [52463730238_cc4fbaf5e6_o.jpg, signal-2025-09-07-211954_002.jpeg]
+  - [53290869124_fbb7b88ea8_o.jpg, IMG_20231107_122538947.jpg, signal-2025-08-29-150612_002.jpeg]
+  - [C4BjqgW.jpeg, signal-2025-09-01-155611_012.jpeg]

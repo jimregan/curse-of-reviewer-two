@@ -21,7 +21,8 @@ def profile(folder):
     for name in ('Rigour', 'Rhetoric', 'Resourcefulness'):
         stats.append(re.search(name + r'[\s:*|]+([0-3])', rest).group(1))
     intro, rules = re.split(r'(?m)^(?=(?:\*\*|### )Speciality)', rest, maxsplit=1)
-    rules, inventory = re.split(r'(?m)^(?:\*\*|### )Inventory[:* ]*\n', rules, maxsplit=1)
+    rules, inventory = re.split(r'(?m)^(?:### )?(?:\*\*)?Inventory[:* ]*\n', rules, maxsplit=1)
+    rules = re.sub(r'(?m)^\*\*Stress:\*\* [□ ]+$', '', rules)
     inventory = inventory.split('**Stress')[0].strip()
     rules = re.sub(r'(?m)^### (.*)\n\*\*(.*)\*\*$', r'**\1** \2', rules)
     rules = re.sub(r'(?m)^(\*\*[^*]+\*\*)\n\n', r'\1 ', rules)

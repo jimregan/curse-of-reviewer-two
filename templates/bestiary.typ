@@ -1,4 +1,5 @@
-#set document(title: "The Defence — Bestiary")
+#import "cards.typ": card, placeholder
+#set document(title: "The Defence — Bestiary") if "full" not in sys.inputs
 #set page(paper: "a5", margin: (x: 13mm, top: 18mm, bottom: 14mm),
   header: [
     #set text(size: 8pt, tracking: 1pt)
@@ -42,11 +43,12 @@
   let dir = "/monsters/" + slug + "/"
   let lines = read(dir + "index.md").trim().split("\n")
   let title = lines.remove(0).slice(2)
-  block(height: 17pt, context layout(size => {
+  show heading.where(level: 1): it => block(height: 17pt, context layout(size => {
     let heading = text(size: 23pt, weight: "bold", title)
     let factor = calc.min(1, size.width / measure(heading).width * 0.99)
     text(size: 23pt * factor, weight: "bold", title)
   }))
+  heading(level: 1, title)
   v(3mm)
   let split = (deadline: "An ancient", ethics-board: "### Defeat", formatting-gremlins: "### Defeat", printer-mimic: "### Defeat", reviewer-2: "### Defeat").at(slug, default: "Behaviour")
   let cut = lines.position(s => s.starts-with(split) or s.starts-with("**" + split) or s.starts-with("### " + split))
@@ -55,7 +57,7 @@
   set par(leading: 0.41em, spacing: if dense { 0.65em } else { 0.95em })
   grid(columns: (1fr, 47mm), gutter: 5mm,
     body(lines.slice(0, cut)),
-    image(dir + "card.png", width: 47mm, alt: title),
+    card(dir + "card.png", width: 47mm, alt: title),
   )
   v(2mm)
   body(lines.slice(cut))
