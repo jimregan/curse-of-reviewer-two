@@ -1,6 +1,6 @@
 # Forgotten Depths — working notes
 
-Keep the Trial. Its supernatural locations and buried objects include fictional embellishments. Check the historical references before publication.
+The Trial takes liberties with KTH history. No historical fact-check is required for publication.
 
 ## Rulings
 

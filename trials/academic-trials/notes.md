@@ -1,5 +1,7 @@
 # The Hazards of Talking to Other People — working notes
 
+Jim checked and confirmed the references to Ambika’s thesis.
+
 ## Running the Trial
 
 To keep within 30–45 minutes, the DM can use most minor monsters as complications within scenes. The monsters represent scientific problems. Disfluency itself is not the enemy.

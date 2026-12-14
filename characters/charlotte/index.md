@@ -18,13 +18,13 @@ Once per game, Charlotte invokes her unwavering devotion to Ambika and automatic
 
 The presence of a cat immediately jeopardises Charlotte's ability to concentrate on the quest. Playing along when the DM invokes this weakness earns her a Citation.
 
-**Catchphrase (proposed)**
+**Catchphrase**
 
-*“For Ambika — and for France.”*
+*“Long live cheese.”*
 
 **Inventory**
 
 1. **Yellow Béret of Betrothal** — worn by Ambika’s Wife-to-Be, Unofficial, Non-Exclusive, Academically Recognised.
 2. **Fondue Pot of Fellowship** — for gathering friends around a shared pot of melted cheese.
 3. **Certificate of Frenchness** — Charlotte’s declaration that Ambika is officially French.
-4. **Disco ball** — a gift from Ambika to a woman obsessed with colours and lights.
+4. **The Disco Ball of Dazzling Delight** — a gift from Ambika to a woman obsessed with colours and lights.
