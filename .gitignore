@@ -1,2 +1,6 @@
 .DS_Store
 __pycache__
+
+/build/venv/
+/build/book-images/
+/build/print-images/

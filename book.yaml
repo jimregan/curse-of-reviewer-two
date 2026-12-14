@@ -33,8 +33,10 @@ inventory_cards:
   bahar: [the-microphone-of-arachnid-obedience.png, an-enormous-sack-of-industry-gold.png, the-longbow-of-the-industrial-defector.png]
   birger: [birgers-notebook-of-speech-analysis-and-medical-ai.png, the-thing-with-the-thing.png, a-watercolour-of-consciousness.png]
   bram: [the-doomed-machine.png, the-book-of-grievances.png, the-hourglass.png, harms-id.png]
+  charlotte: [yellow-beret-of-betrothal.png, fondue-pot-of-fellowship.png, certificate-of-frenchness.png, disco-ball-of-dazzling-delight.png]
   harm: [the-unidentified-fermentation.png, the-redundant-encyclopaedia.png, the-bolo-tie-of-distinction.png]
   jim: [/artefacts/cookies/card.png, /artefacts/post-it/card.png]
+  katya: [the-forbidden-ferromagnetic-spoon.png, the-tome-of-excessive-safety-warnings.png, the-unabridged-book-of-grievances.png]
   ronald: [battle-scarred-controller.png, robot-behaviour-notebook.png, ear-protection.png]
   shivam: [the-dumbbells-of-perpetual-gains.png, the-forbidden-grimoire-of-dad-jokes.png, the-pocket-voiceforge.png]
 
@@ -76,9 +78,7 @@ artefacts:
   - coffee-of-clarity
   - post-it
 
-inventory_placeholders:
-  charlotte: 4
-  katya: 3
+inventory_placeholders: {}
 
 mementos:
   - "509, as it was"

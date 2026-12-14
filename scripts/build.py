@@ -5,6 +5,7 @@ from pathlib import Path
 
 import typst
 
+from print_cards import cover_path
 import characters
 import story
 import trials
@@ -53,7 +54,7 @@ def main():
     artefacts()
     profiles = {p.parent.name: characters.profile(p.parent)
                 for p in (ROOT / 'characters').glob('*/index.md')}
-    inputs = {'full': 'true', 'profiles': json.dumps(profiles),
+    inputs = {'full': 'true', 'cover': cover_path(), 'profiles': json.dumps(profiles),
               'images': json.dumps(illustrations())}
     target = OUT / 'the-defence.pdf'
     document = typst.compile(str(ROOT / 'templates/book.typ'), root=str(ROOT),
