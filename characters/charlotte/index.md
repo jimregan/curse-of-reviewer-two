@@ -29,3 +29,23 @@ Charlotte does not tell jokes; nevertheless, people laugh at things she says. Wh
 - The **Certificate of Frenchness**
 
 I’m now turning this into a full illustrated character card in the project’s approved style: early-1980s gothic cartoon, black ink, crosshatching, parchment tones, and matching the established 2:3 card format. One thing I had to choose without explicit guidance is the **catchphrase**, since you said you don’t really have one; I’ve used a proposed line that fits the character, but you should absolutely change it if you want.
+
+---
+
+Oh! I'm obsessed with colors and lights, and Ambika offered me a discoball
+
+
+This one i wanna keep Flaw — Feline Intervention
+The presence of a cat immediately jeopardises Charlotte's ability to concentrate on the quest. Playing along when the DM invokes this weakness earns her a Citation.
+---
+Absolutely! **Feline Intervention** will be your official Flaw, replacing *Accidentally Hilarious*.
+
+**Flaw — Feline Intervention**\
+The presence of a cat immediately jeopardises Charlotte's ability to concentrate on the quest. Playing along when the DM invokes this weakness earns her a Citation.
+
+Your involuntary comedy will remain part of your character's personality and justify your class, **The Accidental Enchantress**, rather than being a mechanical weakness.
+
+This also creates a lovely comic contradiction: your devotion to Ambika can overcome virtually any obstacle in the academic realm… except a sufficiently adorable cat.
+
+Everything else about your character remains unchanged.
+
