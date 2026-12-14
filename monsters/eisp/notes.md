@@ -1,6 +1,6 @@
 # The eISP — working notes
 
-Verify Nicolas’s exact words before printing. The first-person quotation in the draft is a paraphrase.
+The flavour text paraphrases Nicolas’s description of his job.
 
 The resubmission complications are narrative. They impose no additional penalties and do not reset the success count.
 
