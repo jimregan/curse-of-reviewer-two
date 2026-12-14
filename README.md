@@ -21,7 +21,7 @@ Register inventory artwork under `inventory_cards` in `book.yaml`. List the file
 
 ## Duplex cards
 
-Save one portrait cover as `cover.png`, `cover.jpg` or `cover.jpeg` at the repository root. Both the booklet and the card sheets use it when rebuilt. Without it, the backs show a temporary title. The artwork fits inside a 2 mm margin on each back to allow for printer drift.
+Save one portrait cover as `cover.png`, `cover.jpg` or `cover.jpeg` at the repository root. Both the booklet and the card sheets use it when rebuilt. Without it, the backs show a temporary title. The large deck fits both faces to the full 90 × 135 mm trim area, stretching artwork where needed. The standard deck retains a 2 mm inset on the backs.
 
 ```sh
 build/venv/bin/python scripts/print_cards.py

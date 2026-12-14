@@ -28,6 +28,8 @@
 #let back = if cover == "" {
   block(width: w, height: h, inset: 3mm,
     align(center + horizon, text(size: w/12, weight: "bold", "The Defence")))
+} else if n == 2 {
+  image(cover, width: w, height: h, fit: "stretch")
 } else {
   block(width: w, height: h, inset: 2mm,
     image(cover, width: 100%, height: 100%, fit: "contain"))
@@ -41,7 +43,7 @@
       let x = if reverse { n - 1 - col } else { col }
       let y = calc.floor(i/n)
       place(top + left, dx: x0 + x*(w + gap), dy: y0 + y*(h + gap),
-        if reverse { back } else { image(path, width: w, height: h, fit: "contain") })
+        if reverse { back } else { image(path, width: w, height: h, fit: if n == 2 { "stretch" } else { "contain" }) })
     }
     place(bottom + center, dy: -5mm, text(size: 7pt,
       "The Defence   /   " + str(sheet + 1) + if reverse { "   /   Back" } else { "   /   Front" }))

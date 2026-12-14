@@ -9,20 +9,17 @@
 #let cover = sys.inputs.at("cover", default: "")
 #let dedication = "For Annika... uh... Ambika"
 #if cover != "" {
-  page(margin: 0mm, grid(
-    columns: (148mm,), rows: (192mm, 18mm), align: center + horizon,
-    image(cover, width: 100%, height: 100%, fit: "contain"),
-    text(size: 13pt, style: "italic", dedication),
-  ))
-} else {
-  align(center + horizon)[
-    #text(size: 33pt, weight: "bold")[The Defence]
-    #v(2mm)
-    #text(size: 16pt, style: "italic")[An academic one-shot]
-    #v(14mm)
-    #text(size: 13pt, dedication)
-  ]
+  page(margin: 0mm, image(cover, width: 100%, height: 100%, fit: "contain"))
+  page([])
 }
+#counter(page).update(1)
+#align(center + horizon)[
+  #text(size: 33pt, weight: "bold")[The Defence]
+  #v(2mm)
+  #text(size: 16pt, style: "italic")[An academic one-shot]
+  #v(14mm)
+  #text(size: 13pt, dedication)
+]
 
 #let contents(groups) = {
   set page(footer: align(right, context counter(page).display("1")))
@@ -37,7 +34,7 @@
         for h in entries.slice(start, end) {
           let dest = h.location()
           block(width: 100%, spacing: if groups.len() > 2 { 1.3mm } else { 2mm }, link(dest, [
-            #(if key == "mementos" { book.mementos.first() } else { h.body }) #box(width: 1fr, repeat[. ]) #dest.page()
+            #(if key == "mementos" { book.mementos.first() } else { h.body }) #box(width: 1fr, repeat[. ]) #counter(page).at(dest).first()
           ]))
         }
       }
@@ -57,8 +54,8 @@
   if key == "artefacts" { include "artefacts.typ" }
 }
 #pagebreak()
-#align(center + horizon)[
-  #image("/back-cover.png", alt: "509 skull")
-  #v(5mm)
-  #text(size: 16pt, style: "italic", "Thank you! :)")
-]
+#align(center + horizon, text(size: 16pt, style: "italic", "Thank you! :)"))
+#if cover != "" {
+  page([])
+  page(margin: 0mm, align(center + horizon, image("/back-cover.png", alt: "509 skull")))
+}
