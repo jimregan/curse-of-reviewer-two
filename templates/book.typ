@@ -9,7 +9,11 @@
 #let cover = sys.inputs.at("cover", default: "")
 #let dedication = "For Annika... uh... Ambika"
 #if cover != "" {
-  page(margin: 0mm, image(cover, width: 100%, height: 100%, fit: "contain"))
+  page(margin: 0mm, grid(
+    columns: (148mm,), rows: (192mm, 18mm), align: center + horizon,
+    image(cover, width: 100%, height: 100%, fit: "contain"),
+    text(size: 13pt, style: "italic", dedication),
+  ))
 } else {
   align(center + horizon)[
     #text(size: 33pt, weight: "bold")[The Defence]
@@ -22,10 +26,6 @@
 
 #let contents(groups) = {
   set page(footer: align(right, context counter(page).display("1")))
-  if cover != "" and book.sections.first() in groups {
-    align(center, text(size: 13pt, style: "italic", dedication))
-    v(6mm)
-  }
   text(size: 23pt, weight: "bold", "Contents")
   context {
     let entries = query(heading.where(level: 1))
