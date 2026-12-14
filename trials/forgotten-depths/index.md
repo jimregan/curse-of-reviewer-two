@@ -7,6 +7,8 @@
 
 ## Hook
 
+[Trial card](the-furhat-spider-and-the-forgotten-depths-of-kth.png)
+
 The Furhat Spider has escaped from the lab. Its mechanical footprints lead to a forgotten entrance to the tunnels beneath KTH, where two centuries of scientific achievements, abandoned experiments and academic ghosts lie undisturbed.
 
 The Dean reveals that somewhere beneath the university lies the Silver Seal of the First Technologists, an artefact that would grant the party the academic authority to defend Ambika's thesis.
@@ -16,6 +18,8 @@ The party must retrieve both the Spider and the Seal before dawn.
 **Spotlight:** Anna’s Robot Vision and Mechanical Minions Speciality applies when she examines the Spider’s mechanical tracks. She can also send her lackeys to scout ahead using Deploy the Robot Lackeys.
 
 ## Scene I — The Buried Treasures of KTH
+
+[Scene I card](scene-1-the-buried-treasures-of-kth.png)
 
 *Read aloud:*
 
@@ -38,6 +42,8 @@ The party discovers the remnants of the Viking silver hoard unearthed during the
 **Complication:** A party member is mistaken for an archaeological specimen and must negotiate their removal from the museum catalogue.
 
 ## Scene II — Two Centuries of Unfinished Business
+
+[Scene II card](scene-2-two-centuries-of-unfinished-business.png)
 
 *Read aloud:*
 
@@ -70,6 +76,8 @@ Eventually, the party discovers the Spider's research notes:
 The trail leads towards R1.
 
 ## Scene III — The Reactor Hall of Eternal Peer Review
+
+[Scene III card](scene-3-the-reactor-hall-of-eternal-peer-review.png)
 
 *Read aloud:*
 
@@ -105,6 +113,8 @@ Convincing it that Ambika's Defence represents a more prestigious occasion shoul
 
 ## NPC: Professor Emeritus Perpetuus
 
+[NPC card](npc-professor-emeritus-perpetuus.png)
+
 **Voice:** Excruciatingly slow, solemn and disappointed.
 
 **Appearance:** A skeletal professor in decaying academic robes, carrying an enormous book of meeting minutes.
@@ -119,6 +129,8 @@ Convincing it that Ambika's Defence represents a more prestigious occasion shoul
 - “Perhaps we should establish a working group.”
 
 ## Reward: The Silver Seal of the First Technologists
+
+[Artefact card](the-silver-seal-of-the-first-technologists.png)
 
 A tarnished silver seal bearing the accumulated academic authority of two centuries of KTH scholars. Its inscription changes depending on which university regulation is currently applicable.
 

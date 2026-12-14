@@ -6,7 +6,9 @@
 **Duration:** 30–45 minutes\
 **Spotlight:** Anna\
 **Danger:** The Banana Pizza — monster, cursed food and weapon of gastronomic destruction\
-**Artefact:** The Seal of Culinary Authenticity (proposed Artefact)
+**Artefact:** [The Seal of Culinary Authenticity](the-seal-of-culinary-authenticity.png) (proposed Artefact)
+
+[Trial card](collect-a-posse-of-italians.png)
 
 ## Hook — A Crime Against Civilisation
 
@@ -28,7 +30,7 @@ The party sets out to find the only people sufficiently qualified to confront th
 
 ## Scene I — Assemble the Posse
 
-The party must recruit **three Italians** from across the academic realm.
+The party must recruit **[three Italians](scene-1-assemble-the-posse.png)** from across the academic realm.
 
 The Italians are generic NPCs, united by their horror at what has happened to pizza. Each is initially occupied with important academic business and must be persuaded that the crisis requires immediate intervention.
 
@@ -66,7 +68,7 @@ The Italians recoil.
 
 One begins shouting. Another makes a series of gestures so expressive that they briefly become visible as physical shockwaves. The third simply sits down, overcome by grief.
 
-The party discovers that the cafeteria has been corrupted by **the Spirit of Culinary Relativism**, an entity that believes all food combinations are equally valid.
+The party discovers that the cafeteria has been corrupted by **[the Spirit of Culinary Relativism](scene-2-the-spirit-of-culinary-relativism.png)**, an entity that believes all food combinations are equally valid.
 
 Its central doctrine is:
 
@@ -98,7 +100,7 @@ The cafeteria begins to shake.
 
 From within the industrial oven emerges an unspeakable creature.
 
-**[THE BANANA PIZZA](card.png)**
+**[THE BANANA PIZZA](scene-3-the-banana-pizza.png)**
 
 *Culinary Abomination. Enemy of Tradition. Destroyer of Civilisation.*
 

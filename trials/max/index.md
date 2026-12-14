@@ -5,7 +5,9 @@
 **Location:** Max, the Swedish fast-food chain  
 **Duration:** 30–45 minutes  
 **Spotlight:** Bram  
-**Artefact:** The Receipt of Adequacy
+**Artefact:** [The Receipt of Adequacy](the-receipt-of-adequacy.png)
+
+[Trial card](max-the-restaurant-at-the-end-of-hope.png)
 
 ## Hook
 
@@ -17,7 +19,7 @@ Inside, fluorescent lights hum with a frequency that drains the will to live. Th
 
 ## Scene I — The Fluorescent Purgatory
 
-The lights are painfully bright, yet somehow illuminate nothing. The ordering terminals offer dozens of choices, none appealing.
+[The lights](scene-1-the-fluorescent-purgatory.png) are painfully bright, yet somehow illuminate nothing. The ordering terminals offer dozens of choices, none appealing.
 
 - **Rigour 15:** Navigate the ordering system without becoming trapped in endless menus.
 - **Rhetoric 15:** Convince an employee to take the order directly.
@@ -35,7 +37,7 @@ The burgers arrive. One contains raw chicken.
 
 Bram has encountered this particular betrayal before. His repeated misfortunes at Max make him especially suspicious.
 
-Make one inspection roll for the [Raw Chicken Burger](card1.png). On a catch the customer spots the pink centre only after passing the burger to Bram. On failure Employee 47 insists it is cooked. Let the party decide whether to risk a bite or demand a replacement.
+Make one inspection roll for the [Raw Chicken Burger](the-raw-chicken-burger.png). On a catch the customer spots the pink centre only after passing the burger to Bram. On failure Employee 47 insists it is cooked. Let the party decide whether to risk a bite or demand a replacement.
 
 - **Rigour 10:** Identify the uncooked meat.
 - **Rhetoric 15:** Persuade the staff that raw chicken is unacceptable.
@@ -45,7 +47,7 @@ Make one inspection roll for the [Raw Chicken Burger](card1.png). On a catch the
 
 ## Scene III — The Finger in the Pie
 
-Someone notices the [Finger Pie](card2.png) is missing. Roll Rhetoric (difficulty 15) to obtain it. On a catch the party has to explain the entire order again. On failure the pie goes to the next customer, who promptly brings it back. Either way, everyone gets to see the temperature check.
+Someone notices the [Finger Pie](the-finger-pie.png) is missing. Roll Rhetoric (difficulty 15) to obtain it. On a catch the party has to explain the entire order again. On failure the pie goes to the next customer, who promptly brings it back. Either way, everyone gets to see the temperature check.
 
 An employee tests its temperature by inserting a finger.
 
@@ -66,7 +68,7 @@ In this nightmare version, the finger remains inside the pie. The employee conti
 | Result | What Employee 47 hands over |
 | --- | --- |
 | 1–9 | The very same order, in a different bag. Use *If things go badly*, then resume here with the replacement meal. |
-| 10–14 | [The Mediocre Meal](card0.png). The party must surrender the original order, including the finger. |
+| 10–14 | [The Mediocre Meal](the-mediocre-meal.png). The party must surrender the original order, including the finger. |
 | 15+ | The Mediocre Meal, with an invitation to order a drink. |
 | Natural 20 | The Mediocre Meal and a drink of the player’s choice, already on the tray. Skip the drink roll. |
 
@@ -76,8 +78,8 @@ Whichever route they take, the party gets the meal and the receipt.
 
 | Order | Roll | On success |
 | --- | --- | --- |
-| [The Milkshake of Adequacy](card3.png) | Unmodified d20, 10+ (provisional) | Cold, drinkable, and entirely adequate. |
-| [The Max Coffee](card4.png) | d20 + Resourcefulness, 10+ | Warm, caffeinated, and disappointingly ordinary. |
+| [The Milkshake of Adequacy](the-milkshake-of-adequacy.png) | Unmodified d20, 10+ (provisional) | Cold, drinkable, and entirely adequate. |
+| [The Max Coffee](the-max-coffee.png) | d20 + Resourcefulness, 10+ | Warm, caffeinated, and disappointingly ordinary. |
 
 On a miss the drink never arrives. Neither drink clears Stress. [The Coffee of Clarity](../../artefacts/coffee-of-clarity/index.md) is a separate Artefact.
 
@@ -89,7 +91,7 @@ The receipt prints. The party obtains **The Receipt of Adequacy**.
 
 ### Final Encounter — The Gulls of Max
 
-Outside, seagulls patrol the car park. They sense weakness. They recognise Bram.
+Outside, [seagulls](the-gulls-of-max.png) patrol the car park. They sense weakness. They recognise Bram.
 
 The flock attacks.
 
