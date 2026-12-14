@@ -1,6 +1,6 @@
 # 509 Fridge — working notes
 
-The saved conversation (`Trial_ 509 Fridge.html`) ends during the interview. The draft uses the contributor’s outline and the suggested three-scene order. The order is provisional.
+The saved conversation (`Trial_ 509 Fridge.html`) ends during the interview. The Trial uses the contributor’s outline and the suggested three-scene order.
 
 ## Behind the jokes
 
@@ -14,6 +14,6 @@ The saved conversation (`Trial_ 509 Fridge.html`) ends during the interview. The
 - [The Forbidden Fridge — The Ghost of 509](the-forbidden-fridge.png) and the original three item cards measure 1024 × 1536 (2:3). The caption describes the fridge after confiscation.
 - [The Last Lapin Kulta](the-last-lapin-kulta.png) clears all Stress from one character, as does the Coffee of Clarity. Both powers are preserved.
 
-## Playtest rulings — provisional
+## Rulings
 
-Pat, the three scene checks, the splash consequences and the contents form are draft additions. The removal deadline is the single exit attempt. Harm prevents the explosion automatically. The Ghost of 509 is the closing image.
+Pat, the three scene checks, the splash consequences and the contents form are additions to the outline. The removal deadline is the single exit attempt. Harm prevents the explosion automatically. The Ghost of 509 is the closing image.

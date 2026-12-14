@@ -105,4 +105,4 @@ A magnificent black thermal mug bearing the emblem of the KTH PhD Chapter, earne
 
 *For the doctoral student whose thirst for knowledge exceeds her actual water consumption.*
 
-**Artefact power (provisional):** Once during the Final Defence, clear all Stress from one character through the restorative power of hydration.
+**Artefact power:** Once during the Final Defence, clear all Stress from one character through the restorative power of hydration.

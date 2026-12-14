@@ -9,10 +9,10 @@ The setting is the medieval exhibitions at Historiska museet, Stockholm.
 - **The Final Insult:** Having survived the entire ordeal, the party discovers that the Grand Banya is exceptionally good at drawing.
 - **The Drawing Challenge:** The DM gives the players thirty seconds to sketch a dancer. The Grand Banya compliments their efforts, regardless of the results.
 
-## Proposed ruling
+## Peaceful resolution
 
 Give the peaceful resolution the same mechanical weight as victory in combat. The entire catastrophe could have been avoided by offering a nice old lady a chair.
 
-## Playtest rulings — provisional
+## Rulings
 
-The difficulty ranges, heroic 18 and Sketch power come from the cards. The routes, consequences, one-success challenge, limit of two challenges and group pose are proposals. A satisfactory seat wins without a roll.
+The difficulty ranges, heroic 18 and Sketch power come from the cards. The routes, consequences, one-success challenge, limit of two challenges and group pose are specific to this Trial. A satisfactory seat wins without a roll.

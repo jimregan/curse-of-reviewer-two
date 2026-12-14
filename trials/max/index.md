@@ -78,7 +78,7 @@ Whichever route they take, the party gets the meal and the receipt.
 
 | Order | Roll | On success |
 | --- | --- | --- |
-| [The Milkshake of Adequacy](the-milkshake-of-adequacy.png) | Unmodified d20, 10+ (provisional) | Cold, drinkable, and entirely adequate. |
+| [The Milkshake of Adequacy](the-milkshake-of-adequacy.png) | Unmodified d20, 10+ | Cold, drinkable, and entirely adequate. |
 | [The Max Coffee](the-max-coffee.png) | d20 + Resourcefulness, 10+ | Warm, caffeinated, and disappointingly ordinary. |
 
 On a miss the drink never arrives. Neither drink clears Stress. [The Coffee of Clarity](../../artefacts/coffee-of-clarity/index.md) is a separate Artefact.
@@ -131,6 +131,6 @@ An ordinary bombardment always requires the roll above. If Bram spends his unuse
 
 "Nevertheless, the results appear reproducible."
 
-**Artefact power (provisional):** Once during the Final Defence, the Receipt of Adequacy turns a failed roll into a success with a catch (10–14). This power requires organiser approval.
+**Artefact power:** Once during the Final Defence, the Receipt of Adequacy turns a failed roll into a success with a catch (10–14).
 
 **DM's closing note:** Max is not an evil restaurant. It is simply Max. The party's greatest achievement is obtaining a meal that is neither dangerous nor especially disappointing.

@@ -54,7 +54,7 @@ Anna, as a player character, can guide the party toward either of two paths.
 
 The party receives the **Pint of Liquid Courage** and ends the Trial.
 
-**Artefact power (provisional):** Once during the Final Defence, turn a failed Rhetoric roll into a success with a catch.
+**Artefact power:** Once during the Final Defence, turn a failed Rhetoric roll into a success with a catch.
 
 **Path B: Invoke the Budapest Protocol**
 
@@ -103,7 +103,7 @@ Once the party reaches Budapest, the city's mysterious restorative power takes e
 
 The party claims the **Royal Beer Mat**, completing the Trial.
 
-**Artefact power (provisional):** Once during the Final Defence, silence the Opponent and end one round of questioning.
+**Artefact power:** Once during the Final Defence, silence the Opponent and end one round of questioning.
 
 ### NPCs — The Boorish Swedes
 

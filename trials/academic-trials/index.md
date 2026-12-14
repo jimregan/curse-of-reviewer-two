@@ -212,7 +212,7 @@ The party enters a magnificent theatre. Trumpets sound, an invisible audience ap
 
 **NPC: The Master of Ceremonies**
 
-An elaborately dressed, grinning figure who seems considerably more interested in the party's behaviour than in their answers.
+The elaborately dressed host of the Ball is tonight’s game-show presenter. He grins throughout and seems considerably more interested in the party’s behaviour than in their answers.
 
 **Voice:** Relentlessly cheerful, like a game show host who has been awake for several centuries.
 
@@ -288,7 +288,7 @@ An ancient enchanted mirror that reveals not what a speaker knows, but what a li
 
 Reputedly infallible. Extensively peer-reviewed. Fundamentally misunderstood.
 
-**Artefact power (provisional):** Once during the Final Defence, the party may use the mirror to turn an unsuccessful answer into an ordinary success by exposing the distinction between perceived and actual competence.
+**Artefact power:** Once during the Final Defence, the party may use the mirror to turn an unsuccessful answer into an ordinary success by exposing the distinction between perceived and actual competence.
 
 The mirror counts as the single major Artefact awarded by the Trial. The other objects are encounter tools rather than additional Artefacts contributing to the reduction of the Committee's Doubt.
 

@@ -134,7 +134,7 @@ Convincing it that Ambika's Defence represents a more prestigious occasion shoul
 
 A tarnished silver seal bearing the accumulated academic authority of two centuries of KTH scholars. Its inscription changes depending on which university regulation is currently applicable.
 
-**Artefact power (provisional) — Academic Precedent:** Once during the Final Defence, turn a failed answer into a clean success by invoking the authority of generations of KTH scholars.
+**Artefact power — Academic Precedent:** Once during the Final Defence, turn a failed answer into a clean success by invoking the authority of generations of KTH scholars.
 
 The Seal counts as one of the Artefacts required for the Defence. The Viking coin is merely a quest item.
 

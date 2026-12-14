@@ -1,7 +1,5 @@
 # The Hazards of Talking to Other People — working notes
 
-The numerical difficulties and item powers are proposals for approval.
-
 ## Running the Trial
 
 To keep within 30–45 minutes, the DM can use most minor monsters as complications within scenes. The monsters represent scientific problems. Disfluency itself is not the enemy.
@@ -54,8 +52,8 @@ Ambika's thesis cover could inspire the entrance to the Cognitive Labyrinth.
 | Artefact      | The Imago Animi                                       |
 | Miscellaneous | Certificate of Experimental Participation             |
 
-## Playtest rulings — provisional
+## Rulings
 
-The scene exits, group use limits, shared MOS tally, optional Mimic substitution, spectator fallback, host’s lead and mirror check are draft rulings. The three observations in the game show are not three separate tests.
+The scene exits, group use limits, shared MOS tally, optional Mimic substitution, spectator fallback, host’s lead and mirror check are Trial-specific rulings. The three observations in the game show are not three separate tests.
 
-The Master of Ceremonies card describes a ball. Use its gatekeeper challenge at the theatre entrance and the game-show voice in the text. The card still needs a wording correction. The temporary tools and confident Oracle use their printed effects. Distinguish the naturalness certificate from the participation souvenir.
+The host of the Ball presents the game show. Use the card’s gatekeeper challenge at the theatre entrance. The temporary tools and confident Oracle use their printed effects. Distinguish the naturalness certificate from the participation souvenir.

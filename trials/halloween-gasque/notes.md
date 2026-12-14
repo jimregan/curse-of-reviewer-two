@@ -1,6 +1,6 @@
 # The Gasque of the Dancing Machine — working notes
 
-Ambika won the costume competition. The supernatural framing, Gasque Master, emergency dance encore and Artefact power are proposed additions.
+Ambika won the costume competition. The supernatural framing, Gasque Master, emergency dance encore and Artefact power are additions to the original account.
 
 ## Suggested illustrated cards
 

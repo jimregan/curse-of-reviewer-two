@@ -6,7 +6,7 @@
 **Duration:** 30–45 minutes\
 **Spotlight:** Anna\
 **Danger:** The Banana Pizza — monster, cursed food and weapon of gastronomic destruction\
-**Artefact:** [The Seal of Culinary Authenticity](the-seal-of-culinary-authenticity.png) (proposed Artefact)
+**Artefact:** [The Seal of Culinary Authenticity](the-seal-of-culinary-authenticity.png)
 
 [Trial card](collect-a-posse-of-italians.png)
 
@@ -140,7 +140,7 @@ Players can attack by whatever method seems appropriate: conventional violence, 
 
 The Italian posse can provide assistance through dramatic denunciations.
 
-**Special opportunity:** If a player convinces all three Italians to act together, their united cry of "BASTA!" automatically counts as one success against the creature. This is a proposed Trial-specific effect, not a new character ability.
+**Special opportunity:** If a player convinces all three Italians to act together, their united cry of "BASTA!" automatically counts as one success against the creature.
 
 When the third success is achieved, the pizza collapses into an ordinary, thoroughly unappetising meal.
 
@@ -158,7 +158,7 @@ The grateful Italians present the party with an ancient Artefact.
 
 *A sacred mark of approval, bestowed only upon those who have successfully defended civilisation against unspeakable culinary innovation.*
 
-**Artefact power (provisional):** Once during the Final Defence, the party may invoke the Seal to reject one absurd argument from Reviewer 2 without requiring a roll.
+**Artefact power:** Once during the Final Defence, the party may invoke the Seal to reject one absurd argument from Reviewer 2 without requiring a roll.
 
 The Committee is forced to acknowledge that some things are simply indefensible.
 

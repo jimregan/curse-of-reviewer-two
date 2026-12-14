@@ -112,7 +112,7 @@ She awards the party the Brooch of Undeniable Elegance in recognition of their o
 
 *Fashioned from creativity, desperation and a complete disregard for reasonable preparation times.*
 
-**Artefact power (provisional):** Once during the Final Defence, a player may automatically succeed at a Rhetoric roll by presenting their argument with such elegance and confidence that the Committee cannot bring itself to object.
+**Artefact power:** Once during the Final Defence, a player may automatically succeed at a Rhetoric roll by presenting their argument with such elegance and confidence that the Committee cannot bring itself to object.
 
 ## If things go badly
 
