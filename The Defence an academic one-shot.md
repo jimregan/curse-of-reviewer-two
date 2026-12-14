@@ -77,6 +77,53 @@ The game runs about three and a half hours: a short opening, two or three Trials
 
 **Running short on time?** Cut a Trial and say the missing Artefact was delivered by a passing postdoc. Running long? Skip the break chat and go straight to the Defence.
 
+## The story
+
+The curse was cast by Reviewer 2, who is really Barnaby Thorne, a doctoral student who never finished. The party pieces this together between Trials, then confronts him at the Defence, where he has secretly taken a seat on the Committee. The Trials can run in any order; the story lives in the gaps between them.
+
+### The secret (for the DM only)
+
+In 1995 Barnaby Thorne was due to defend. The night before, his supervisor left, his data corrupted, and none of his friends came. He never walked into the Great Hall. He has haunted the department ever since, all but dissertation, turning into Reviewer 2: hooded, red pen in hand, demanding revisions from everyone who gets further than he did.
+
+He cursed Ambika because she has what he never had: a hall full of friends willing to fight for her. He isn't evil, just bitter, and he can be beaten or won over.
+
+### Opening (read aloud)
+
+> It is midnight in the department kitchen. The dishwasher hums. A note on the fridge reads: "WHOEVER KEEPS TAKING MY MUG: I KNOW." Tomorrow at dawn, Ambika defends her thesis. Tonight, she opens her mouth to rehearse her opening slide, and nothing comes out. On the table, where no one put it, lies a single red pen.
+
+After introductions, the Passive-Aggressive Kitchen Note on the fridge comes to life (difficulty 15, 2 successes). It is a warm-up fight that teaches everyone the rules before anything is at stake. Once it sighs "Thank you! :)", the Dean sweeps in, robes askew, and explains the curse and the proxy rule.
+
+> "A voiceless candidate may be defended by proxy, but only if three Artefacts are laid before the doors of the Great Hall by dawn. The Opponent arrives at first light. And the Deadline is already awake."
+
+### Between Trials: the clues
+
+After each Trial, run a short interlude of about 5 minutes. Give the clues in this order, whichever Trial just finished; the clue simply turns up in that Trial's location. With only two Trials, give clues 2 and 3 together.
+
+1. **The pen.** The red pen from the kitchen is engraved "B.T., 1995" and "MAJOR REVISIONS". Whoever holds it hears whispered review comments about their own work.
+2. **The draft.** A yellowed, unfinished thesis, every page covered in red ink in the same handwriting. The acknowledgements page is blank. If a Trial features the Missing Supervisor, the draft is in their empty office: they were Barnaby's supervisor too, and vanished the week before his defence.
+3. **The eISP.** In the Graduate Office, or wherever the eISP is fought, the party finds Barnaby Thorne's Individual Study Plan, returned for revision every year since 1995. The newest comment is in fresh red ink: "Neither will she."
+
+### The Deadline (a clock)
+
+The Deadline is a dragon that can't be fought, only outrun. Each interlude, describe it getting closer: first a distant roar, then the lights flickering as it circles the building, then its shadow passing over the windows. It sets the pace and gives the DM a reason to hurry any scene that drags. If the party dawdles, one of its offspring, a Lurking Deadline (difficulty 15, 2 successes), ambushes them.
+
+### The twist at the Defence (read aloud)
+
+> The doors of the Great Hall swing open. The Opponent is at the lectern. The Committee sits in a row. But there is one chair too many, and in it sits a hooded figure with a red pen, who smiles and says, "Shall we begin?"
+
+While Reviewer 2 sits on the Committee, every failed answer raises Doubt by 1. Once during the Defence, the party can confront him instead of answering a question:
+
+- **Expose him** (Rigour, difficulty 15, or 10 if they found all three clues): they prove he was never on the Committee, and the Chair has him removed. His Doubt penalty ends.
+- **Win him over** (Rhetoric, difficulty 15, or 10 if someone shows him the blank acknowledgements page): they tell him that nobody should go into the Hall alone, and offer him a seat with them. He puts down the pen, his penalty ends, and he lowers Doubt by 2 by asking a kind question.
+
+If they never confront him, he simply leaves in a huff when Doubt reaches 0.
+
+### Epilogue (read aloud, after Doubt reaches 0)
+
+> The red pen cracks in two. Warmth floods back into Ambika's throat, and the whole hall turns to her for the last word.
+
+Ambika says the last line herself. Then the Chair announces that the thesis is approved, the Deadline lands outside and is revealed to be quite small and quite tired, and, if they won him over, Barnaby Thorne is invited to the party. A small note appears on the Hall doors: "Thank you! :)" This is the moment for real cards, toasts or a mock certificate.
+
 ## The Final Defence
 
 The party wins when the Committee's **Doubt** drops to 0. It starts at 10, minus 2 for every Artefact the party brought. The DM plays the Opponent and is encouraged to ask real questions about her own thesis.
@@ -102,17 +149,22 @@ The party wins when the Committee's **Doubt** drops to 0. It starts at 10, minus
 
 ## Bestiary and locations
 
-These are shared building blocks, so the Trials feel like one world. Monsters have no stats: the DM sets a difficulty (10 easy, 15 hard, 18 heroic) and says how many successes it takes to beat them.
+These are shared building blocks, so the Trials feel like one world. Each monster has a difficulty and a number of successes needed. Read-aloud text and complications are on its own page.
 
-| Monster | Behaviour | Beaten by |
-| --- | --- | --- |
-| Reviewer 2 | Hooded, faceless; demands experiments you didn't do | 3 successes; Rigour or Rhetoric |
-| Scope Creep | An ooze that grows each round it's ignored | Saying "no" convincingly (Rhetoric) |
-| Formatting Gremlins | Swarm that misaligns margins and breaks references | Resourcefulness, or a LaTeX expert |
-| The Printer Mimic | Looks like a printer; eats documents and hands | Unjamming it (Resourcefulness, 15) |
-| Ethics Board Hydra | Every form you fill in grows two more | Finding the one form to rule them all |
-| The Deadline | A dragon, always approaching, never quite here | Can't be beaten, only outrun |
-| Plagiarism Wraith | Whispers your own sentences back at you | Proper citation (Rigour) |
+| Monster | Difficulty | Successes | Where it fits the story |
+| --- | --- | --- | --- |
+| Passive-Aggressive Kitchen Note | 15 | 2 | Act 1 warm-up |
+| Formatting Gremlins | 15 | 3 | Any Trial |
+| The Printer Mimic | 15 | 2 | Guarding the Final PDF |
+| Ethics Board Hydra | 18 | 3 | Any Trial |
+| The eISP | 18 | 3 | Graduate Office; clue 3 |
+| The Conference Vampire | 15 | 2 | Any Trial |
+| The Meeting That Could Have Been an Email | 15 | 2 | Any Trial |
+| The Missing Supervisor | 15 | 2 | Clue 2 |
+| Creepy Furhat | 15 | 2 | The Lab |
+| The Lurking Deadline | 15 | 2 | Ambush if the party dawdles |
+| Reviewer 2 | 15 | 3 | The Defence |
+| The Deadline | Can't be beaten | None | The clock between Trials |
 
 **Locations** for Trials to use or invent alongside:
 
