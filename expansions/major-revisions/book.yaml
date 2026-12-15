@@ -8,6 +8,11 @@ characters:
   - kajornsak
   - haotian
   - julio
+  - siyang
+  - nikita
+  - fredrik
+  - pablo
+  - laura
 
 monsters:
   - department-fridges
@@ -51,3 +56,23 @@ inventory_cards:
     - listening-horn.png
     - porcelain-teacup.png
     - exhibit-a.png
+  siyang:
+    - the-unfinished-dialogue-tree.png
+    - the-patent-pending-narrator.png
+    - the-transcript-of-eternal-regret.png
+  nikita:
+    - the-living-glossary.png
+    - snowboard-of-haste.png
+    - the-speed-dial.png
+  fredrik:
+    - the-missing-dimension.png
+    - the-old-adapter.png
+    - a-fair-wind.png
+  pablo:
+    - the-travelling-knight.png
+    - the-persuasive-peer.png
+    - the-scroll-of-degrees.png
+  laura:
+    - the-silver-flute.png
+    - the-annotated-loaf.png
+    - the-dancing-arrows.png

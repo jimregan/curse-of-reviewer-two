@@ -8,8 +8,6 @@ Before coming to KTH, Siyang programmed the characters you meet in games. His do
 
 One summer, Siyang volunteered to work as a deckhand. This puts him in the unusual position of being able to tell the party what happens if you actually get on the ship.
 
-By the end of his PhD, Siyang had grown disillusioned with academia and took a job as an AI engineer. He now lives in China with his Swedish wife, Jasmine.
-
 The harbourmaster is still on the quay, pointing to the left.
 
 **Stats:** Rigour 2 · Rhetoric 1 · Resourcefulness 1
