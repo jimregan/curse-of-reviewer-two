@@ -67,10 +67,21 @@ def print_copy(source):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--large', action='store_true', help='Four 90 × 135 mm cards per sheet')
+    parser.add_argument('--expansion', choices=[p.parent.name for p in (ROOT / 'expansions').glob('*/book.yaml')],
+                        help='Print only the cards of this expansion')
     args = parser.parse_args()
     side = 2 if args.large else 3
     name = 'cards-large' if args.large else 'cards'
-    cards = deck()
+    if args.expansion:
+        folder = ROOT / 'expansions' / args.expansion
+        config = typst.query(b'#metadata(yaml(sys.inputs.path)) <config>', '<config>',
+                             root=str(ROOT), sys_inputs={'path': f'/expansions/{args.expansion}/book.yaml'})
+        book = json.loads(config)[0]['value']
+        cards = [folder / section / slug / 'card.png'
+                 for section in ('characters', 'monsters') for slug in book.get(section, [])]
+        name = args.expansion + '-' + name
+    else:
+        cards = deck()
     cover = cover_path()
     inputs = {'side': str(side), 'cover': cover,
               'fronts': json.dumps([print_copy(p) for p in cards])}
