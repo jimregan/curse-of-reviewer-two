@@ -77,8 +77,15 @@ def main():
         config = typst.query(b'#metadata(yaml(sys.inputs.path)) <config>', '<config>',
                              root=str(ROOT), sys_inputs={'path': f'/expansions/{args.expansion}/book.yaml'})
         book = json.loads(config)[0]['value']
-        cards = [folder / section / slug / 'card.png'
-                 for section in ('characters', 'monsters') for slug in book.get(section, [])]
+        cards = []
+        for section in ('characters', 'monsters'):
+            for slug in book.get(section, []):
+                directory = folder / section / slug
+                matches = [directory / ('card' + ext) for ext in FORMATS
+                           if (directory / ('card' + ext)).is_file()]
+                if len(matches) != 1:
+                    raise ValueError(f'Expected one card in {directory}')
+                cards.append(matches[0])
         name = args.expansion + '-' + name
     else:
         cards = deck()
