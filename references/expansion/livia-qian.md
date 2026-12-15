@@ -10,7 +10,7 @@ Lívia’s [KTH profile](https://www.kth.se/profile/liviaq?l=en) describes her d
 
 When Lívia starts with “Uh…”, sarcasm will follow.
 
-Lívia and Anna team up to call Bram *paraszt*, among other Hungarian insults.
+Lívia and Anna team up to call Bram *paraszt*, among other Hungarian insults. Anna specifically requested the inclusion of *büdös paraszt*.
 
 ## Publication
 
