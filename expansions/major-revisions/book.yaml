@@ -27,6 +27,19 @@ characters:
   - esther
   - ghazaleh
 
+trials:
+  - retreat
+
+trial_pages:
+  retreat:
+    - ["# The Retreat", the-retreat-from-which-there-is-no-retreat.png]
+    - ["## Scene I —", scene-1-the-team-building-activity.png]
+    - ["### No one left"]
+    - ["## Scene II —", scene-2-the-breakfast.png]
+    - ["## Scene III —", scene-3-the-last-bus.png]
+    - ["### Knowledge sharing"]
+    - ["## The Collaboration Contract", the-collaboration-contract.png]
+
 monsters:
   - department-fridges
   - toxic-coffee-machine
