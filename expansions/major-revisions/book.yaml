@@ -17,6 +17,10 @@ characters:
   - ulme
   - lubos
   - huanchen
+  - juliana
+  - pablo-perez-zarazaga
+  - axel
+  - nicolas
 
 monsters:
   - department-fridges
@@ -96,3 +100,19 @@ inventory_cards:
     - the-vocal-atlas.png
     - the-portable-laboratory.png
     - the-watermelon.png
+  juliana:
+    - the-voice-blender.png
+    - the-reviewing-fork.png
+    - the-ring-light.png
+  pablo-perez-zarazaga:
+    - the-binaural-microphone.png
+    - the-annotated-thesis.png
+    - the-velvet-windscreen.png
+  axel:
+    - the-orangutans-kazoo.png
+    - vikis-cup.png
+    - the-synthetic-meow.png
+  nicolas:
+    - the-increasingly-happy-rabbit.png
+    - the-eternal-resubmission.png
+    - the-official-kth-trigger-warning.png
