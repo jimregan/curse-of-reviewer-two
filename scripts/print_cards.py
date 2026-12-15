@@ -86,6 +86,13 @@ def main():
                 if len(matches) != 1:
                     raise ValueError(f'Expected one card in {directory}')
                 cards.append(matches[0])
+                if section == 'characters':
+                    inventory = directory / 'inventory'
+                    items = book.get('inventory_cards', {}).get(slug, [])
+                    files = {p.name for p in inventory.glob('*') if p.suffix.lower() in FORMATS}
+                    if sorted(files) != sorted(items):
+                        raise ValueError(f'Check inventory_cards for {slug} against {inventory}')
+                    cards.extend(inventory / item for item in items)
         name = args.expansion + '-' + name
     else:
         cards = deck()

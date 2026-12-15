@@ -22,7 +22,8 @@
     }
   }
 }
-#let book = yaml("/book.yaml")
+#let base = sys.inputs.at("base", default: "")
+#let book = yaml(base + "/book.yaml")
 #let profiles = json(bytes(sys.inputs.profiles))
 #let title-line(title) = block(height: 17pt, context layout(size => {
   let width = measure(text(size: 23pt, weight: "bold", title)).width
@@ -39,7 +40,7 @@
 }
 #for slug in book.characters {
   let p = profiles.at(slug)
-  let dir = "/characters/" + slug + "/"
+  let dir = base + "/characters/" + slug + "/"
   pagebreak(weak: true)
   set par(leading: 0.41em, spacing: 0.85em)
   let name = p.title.split(",").first()
@@ -67,7 +68,7 @@
   let packed = slug in ("alireza", "bram", "ronald")
   set text(size: if packed { 9.6pt } else { 10.5pt })
   set par(leading: 0.4em, spacing: if packed { 0.69em } else { 0.95em })
-  let missing = book.inventory_placeholders.at(slug, default: 0)
+  let missing = book.at("inventory_placeholders", default: (:)).at(slug, default: 0)
   if p.bio.len() > 0 or slug in book.inventory_cards or missing > 0 {
     pagebreak()
     title-line(name)

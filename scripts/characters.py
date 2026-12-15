@@ -1,4 +1,5 @@
 """Run with Python and the typst package to build the character proof."""
+import argparse
 import json
 import re
 from pathlib import Path
@@ -37,6 +38,10 @@ def profile(folder):
             continue
         else:
             bio.append(para)
+    if '**Known Alpine achievements:**' in inventory:
+        inventory, achievements = inventory.split('**Known Alpine achievements:**')
+        inventory = inventory.strip()
+        bio.append('**Known Alpine achievements:**' + achievements)
     if folder.name == 'bram':
         lead.append(bio.pop(0))
         rules, extra = rules.split('**Additional Feature:')
@@ -50,9 +55,14 @@ def profile(folder):
 
 
 if __name__ == '__main__':
-    data = {folder.name: profile(folder) for folder in (root / 'characters').iterdir()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--expansion', choices=[p.parent.name for p in (root / 'expansions').glob('*/book.yaml')])
+    expansion = parser.parse_args().expansion
+    base = f'/expansions/{expansion}' if expansion else ''
+    name = f'{expansion}-characters.pdf' if expansion else 'characters.pdf'
+    data = {folder.name: profile(folder) for folder in (root / base.lstrip('/') / 'characters').iterdir()
             if (folder / 'index.md').exists() or (folder / 'card-transcript.md').exists()}
     (root / 'build').mkdir(exist_ok=True)
     typst.compile(str(root / 'templates/characters.typ'), root=str(root),
-                  output=str(root / 'build/characters.pdf'), pdf_tags=False,
-                  sys_inputs={'profiles': json.dumps(data)})
+                  output=str(root / 'build' / name), pdf_tags=False,
+                  sys_inputs={'base': base, 'profiles': json.dumps(data)})
