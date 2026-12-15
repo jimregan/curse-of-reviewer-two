@@ -13,6 +13,10 @@ characters:
   - fredrik
   - pablo
   - laura
+  - agnes
+  - ulme
+  - lubos
+  - huanchen
 
 monsters:
   - department-fridges
@@ -76,3 +80,19 @@ inventory_cards:
     - the-silver-flute.png
     - the-annotated-loaf.png
     - the-dancing-arrows.png
+  agnes:
+    - the-stop-button.png
+    - the-behaviour-tree.png
+    - gold-and-silver.png
+  ulme:
+    - the-universal-chord.png
+    - the-wallpaper-scraper.png
+    - the-holdout-pawn.png
+  lubos:
+    - the-patient-dough.png
+    - the-voice-coach.png
+    - the-dancing-shoes.png
+  huanchen:
+    - the-vocal-atlas.png
+    - the-portable-laboratory.png
+    - the-watermelon.png
