@@ -21,6 +21,11 @@ characters:
   - pablo-perez-zarazaga
   - axel
   - nicolas
+  - livia
+  - ruben
+  - ayushi
+  - esther
+  - ghazaleh
 
 monsters:
   - department-fridges
@@ -116,3 +121,23 @@ inventory_cards:
     - the-increasingly-happy-rabbit.png
     - the-eternal-resubmission.png
     - the-official-kth-trigger-warning.png
+  livia:
+    - the-hungarian-phrasebook.png
+    - the-vector-of-disapproval.png
+    - the-dictionary-of-untranslatable-expressions.png
+  ruben:
+    - the-artificial-conversation-starter.png
+    - the-social-signal-detector.png
+    - rubens-homemade-belgian-chocolate.png
+  ayushi:
+    - the-five-point-scale.png
+    - the-headphones-of-uncomfortable-detail.png
+    - the-reference-utterance.png
+  esther:
+    - the-scanner-of-absolute-fidelity.png
+    - the-monumentally-large-nobel-medal.png
+    - the-emergency-drawing-stool.png
+  ghazaleh:
+    - the-last-piece-of-chalk.png
+    - the-debrecen-field-notes.png
+    - the-raised-hand.png
