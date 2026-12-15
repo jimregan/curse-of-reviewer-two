@@ -4,3 +4,7 @@ __pycache__
 /build/venv/
 /build/book-images/
 /build/print-images/
+
+/references/expansion/*.[jJ][pP][gG]
+/references/expansion/*.[jJ][pP][eE][gG]
+/references/expansion/*.[pP][nN][gG]
