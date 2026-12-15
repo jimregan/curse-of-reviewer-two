@@ -1,4 +1,5 @@
 """Build the A5 Trial proof with Pandoc, ImageMagick and Python Typst."""
+import argparse
 import json
 import re
 import subprocess
@@ -13,8 +14,8 @@ layout = json.loads((root / 'templates/trials.json').read_text())
 marker = 'TRIALPAGEBOUNDARY'
 
 
-def sections(slug, plan):
-    folder = root / 'trials' / slug
+def sections(slug, plan, base=root):
+    folder = base / 'trials' / slug
     source = (folder / 'index.md').read_text()
     for target in re.findall(r'\]\(([^)]+)\)', source):
         if '://' not in target and not (folder / target.split('#')[0]).exists():
@@ -37,9 +38,9 @@ def sections(slug, plan):
         yield text.strip()
 
 
-def card_path(slug, name):
-    original = root / 'trials' / slug / name
-    output = build / 'trial-proof' / slug / (original.stem + '.jpg')
+def card_path(slug, name, base=root):
+    original = base / 'trials' / slug / name
+    output = build / 'trial-proof' / base.relative_to(root) / slug / (original.stem + '.jpg')
     output.parent.mkdir(parents=True, exist_ok=True)
     if not output.exists() or output.stat().st_mtime < original.stat().st_mtime:
         subprocess.run(['magick', original, '-resize', '660x990>', '-background',
@@ -58,11 +59,19 @@ def convert(chunks):
     return iter(s.strip() for s in result.split(marker))
 
 
-def prepare():
+def prepare(expansion=None):
+    base = root / 'expansions' / expansion if expansion else root
+    book = '/' + (base / 'book.yaml').relative_to(root).as_posix()
+    plans = layout
+    if expansion:
+        config = typst.query(b'#metadata(yaml(sys.inputs.path)) <config>', '<config>',
+                             root=str(root), sys_inputs={'path': book})
+        plans = json.loads(config)[0]['value']['trial_pages']
+    build.mkdir(exist_ok=True)
     chunks, pages = [], []
-    for slug, plan in layout.items():
-        for text, (_, *names) in zip(sections(slug, plan), plan, strict=True):
-            cards = [card_path(slug, name) for name in names]
+    for slug, plan in plans.items():
+        for text, (_, *names) in zip(sections(slug, plan, base), plan, strict=True):
+            cards = [card_path(slug, name, base) for name in names]
             title = re.match(r'^#{1,4} .+\n', text)
             chunks.append(title[0].strip() if title else '')
             body = text[title.end():].strip() if title else text
@@ -81,7 +90,7 @@ def prepare():
             pages.append((slug, cards))
     converted = convert(chunks)
     code = ['#import "/templates/trials.typ": booklet, spread', '#show: booklet']
-    for slug, plan in layout.items():
+    for slug, plan in plans.items():
         code.append(f'#let trial-{slug} = [')
         for _ in plan:
             key, cards = pages.pop(0)
@@ -91,18 +100,20 @@ def prepare():
             code.append(f'#spread(({paths}), [\n{title}\n], [\n{lead}\n], [\n{body}\n])')
         code.append(']')
     assert next(converted, None) is None
-    code.append('#let entries = (' + ''.join(f'"{s}": trial-{s},' for s in layout) + ')')
-    code.append('#let order = yaml("/book.yaml").trials')
+    code.append('#let entries = (' + ''.join(f'"{s}": trial-{s},' for s in plans) + ')')
+    code.append('#let order = yaml(' + json.dumps(book) + ').trials')
     code.append('#assert(order.sorted() == entries.keys().sorted(), message: "Check trial order")')
     code.append('#for slug in order { entries.at(slug) }')
-    source = build / 'trials.typ'
+    source = build / (f'{expansion}-trials.typ' if expansion else 'trials.typ')
     source.write_text('\n'.join(code))
     return source
 
 
 def main():
-    source = prepare()
-    typst.compile(str(source), root=str(root), output=str(build / 'trials.pdf'), pdf_tags=False)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--expansion', choices=[p.parent.name for p in (root / 'expansions').glob('*/book.yaml')])
+    source = prepare(parser.parse_args().expansion)
+    typst.compile(str(source), root=str(root), output=str(source.with_suffix('.pdf')), pdf_tags=False)
 
 
 if __name__ == '__main__':

@@ -93,6 +93,13 @@ def main():
                     if sorted(files) != sorted(items):
                         raise ValueError(f'Check inventory_cards for {slug} against {inventory}')
                     cards.extend(inventory / item for item in items)
+        for slug in book.get('trials', []):
+            directory = folder / 'trials' / slug
+            items = [item for _, *names in book['trial_pages'][slug] for item in names]
+            files = [p.name for p in directory.iterdir() if p.suffix.lower() in FORMATS]
+            if sorted(files) != sorted(items):
+                raise ValueError(f'Check trial_pages for {slug} against {directory}')
+            cards.extend(directory / item for item in items)
         name = args.expansion + '-' + name
     else:
         cards = deck()
