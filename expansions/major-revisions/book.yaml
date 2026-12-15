@@ -8,6 +8,7 @@ characters:
 monsters:
   - department-fridges
   - toxic-coffee-machine
+  - cardboard-box-behemoth
 
 inventory_cards:
   lia:

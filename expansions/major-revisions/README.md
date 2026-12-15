@@ -6,4 +6,4 @@ Build the five character sheets with `build/venv/bin/python scripts/characters.p
 
 Rebuild the four-up duplex sheets from the repository root with `build/venv/bin/python scripts/print_cards.py --large --expansion major-revisions`.
 
-The two bestiary entries are drafts. Their encounter mechanics, offspring and loot are proposed. The coffee machine’s tricolour mould is documented in the contribution.
+The bestiary entries are drafts. Their encounter mechanics, offspring and loot are proposed. The coffee machine’s tricolour mould is documented in the contribution.
