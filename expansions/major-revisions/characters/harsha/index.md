@@ -10,6 +10,10 @@ He’s always up for an adventure. Tell him you’re setting out at dawn for a c
 
 You’re still explaining the purpose of the expedition. Harsha is wondering whether there might be a Vapiano along the way.
 
+He found one in Sydney, too. The usual order is pizza and red wine.
+
+Jim is extremely jealous of his capybara.
+
 **Stats:** Rigour 2 · Rhetoric 1 · Resourcefulness 1
 
 **Speciality — Conversational Timing.** +2 on rolls involving turn-taking, interpreting a silence or getting a word in edgeways.
