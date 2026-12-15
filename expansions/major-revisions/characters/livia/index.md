@@ -16,6 +16,6 @@ Anna and Lívia have also compiled a small Hungarian corpus. Bram appears in eve
 
 **Inventory**
 
-- **The Hungarian Phrasebook:** Anna’s handwritten correction: “You missed büdös paraszt. That’s important.”
+- **The Hungarian Phrasebook:** Heavily annotated by Anna. Bram features in most of the examples.
 - **The Vector of Disapproval:** Points unerringly towards Bram.
 - **The Dictionary of Untranslatable Expressions:** Paraszt translates perfectly well. The difficulty lies in conveying the affection.
