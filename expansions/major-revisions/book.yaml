@@ -5,6 +5,9 @@ characters:
   - joris
   - elli
   - harsha
+  - kajornsak
+  - haotian
+  - julio
 
 monsters:
   - department-fridges
@@ -36,3 +39,15 @@ inventory_cards:
     - the-vapiano-atlas.png
     - the-travelling-basketball.png
     - the-prize-courgette.png
+  kajornsak:
+    - baton-of-entry.png
+    - pocket-cathedral.png
+    - the-silent-singer.png
+  haotian:
+    - token-of-the-floor.png
+    - clockwork-lookout.png
+    - the-quicksave.png
+  julio:
+    - listening-horn.png
+    - porcelain-teacup.png
+    - exhibit-a.png
