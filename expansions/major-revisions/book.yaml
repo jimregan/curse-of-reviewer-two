@@ -8,3 +8,25 @@ characters:
 monsters:
   - department-fridges
   - toxic-coffee-machine
+
+inventory_cards:
+  lia:
+    - camera-of-record.png
+    - walking-boots.png
+    - diving-certificate.png
+  jura:
+    - enchanted-headset.png
+    - bag-of-dice.png
+    - mushroom-basket.png
+  christina:
+    - talking-tome.png
+    - swedish-lexicon.png
+    - bottomless-bookmark.png
+  joris:
+    - concert-score.png
+    - tuning-fork.png
+    - book-of-figures.png
+  elli:
+    - the-austrian-emergency-jause.png
+    - the-itinerary-of-destiny.png
+    - the-enchanted-theatre-programme.png
