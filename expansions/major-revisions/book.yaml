@@ -160,3 +160,41 @@ inventory_cards:
     - the-last-piece-of-chalk.png
     - the-debrecen-field-notes.png
     - the-raised-hand.png
+
+appendix:
+  thanks-for-the-thanks:
+    - Anna
+    - Birger
+    - Bram
+    - Charlotte
+    - Jim
+    - Harm
+    - Shivam
+  for-ambika:
+    - author: Jim
+      directory: "."
+      photo: jims-message.jpg
+      viewport: [798, 750, 887, -299, 90]
+      cards:
+        - 1-the-doctorate.png
+        - 2-headbanging.png
+        - 3-the-unsent-email.png
+        - 4-the-standing-offer.png
+    - author: Gustav
+      directory: gustav
+      photo: gustavs-message.jpg
+      viewport: [785, 522, -153, -382, 0]
+      cards:
+        - 1-doctor-kirkland.png
+        - 2-an-interesting-pause.png
+        - 3-office-spirit.png
+        - 4-spooky-spirits.png
+    - author: Katya
+      directory: katya
+      photo: katyas-message.png
+      viewport: [732, 481, -118, -151, 0]
+      cards:
+        - 1-a-global-shortage.png
+        - 2-one-more.png
+        - 3-the-lightning-bolt.png
+        - 4-peer-review.png
