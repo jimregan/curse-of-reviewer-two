@@ -100,6 +100,8 @@ def main():
             if sorted(files) != sorted(items):
                 raise ValueError(f'Check trial_pages for {slug} against {directory}')
             cards.extend(directory / item for item in items)
+        for slug in book.get('epilogue', []):
+            cards.append(folder / 'story' / slug / 'card.png')
         name = args.expansion + '-' + name
     else:
         cards = deck()

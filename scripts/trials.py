@@ -14,8 +14,8 @@ layout = json.loads((root / 'templates/trials.json').read_text())
 marker = 'TRIALPAGEBOUNDARY'
 
 
-def sections(slug, plan, base=root):
-    folder = base / 'trials' / slug
+def sections(slug, plan, base=root, section='trials'):
+    folder = base / section / slug
     source = (folder / 'index.md').read_text()
     for target in re.findall(r'\]\(([^)]+)\)', source):
         if '://' not in target and not (folder / target.split('#')[0]).exists():
@@ -38,8 +38,8 @@ def sections(slug, plan, base=root):
         yield text.strip()
 
 
-def card_path(slug, name, base=root):
-    original = base / 'trials' / slug / name
+def card_path(slug, name, base=root, section='trials'):
+    original = base / section / slug / name
     output = build / 'trial-proof' / base.relative_to(root) / slug / (original.stem + '.jpg')
     output.parent.mkdir(parents=True, exist_ok=True)
     if not output.exists() or output.stat().st_mtime < original.stat().st_mtime:
@@ -63,15 +63,21 @@ def prepare(expansion=None):
     base = root / 'expansions' / expansion if expansion else root
     book = '/' + (base / 'book.yaml').relative_to(root).as_posix()
     plans = layout
+    epilogue = []
     if expansion:
         config = typst.query(b'#metadata(yaml(sys.inputs.path)) <config>', '<config>',
                              root=str(root), sys_inputs={'path': book})
-        plans = json.loads(config)[0]['value']['trial_pages']
+        data = json.loads(config)[0]['value']
+        plans = data['trial_pages']
+        epilogue = data.get('epilogue', [])
+        for slug in epilogue:
+            plans[slug] = [['# ', 'card.png']]
     build.mkdir(exist_ok=True)
     chunks, pages = [], []
     for slug, plan in plans.items():
-        for text, (_, *names) in zip(sections(slug, plan, base), plan, strict=True):
-            cards = [card_path(slug, name, base) for name in names]
+        section = 'story' if slug in epilogue else 'trials'
+        for text, (_, *names) in zip(sections(slug, plan, base, section), plan, strict=True):
+            cards = [card_path(slug, name, base, section) for name in names]
             title = re.match(r'^#{1,4} .+\n', text)
             chunks.append(title[0].strip() if title else '')
             body = text[title.end():].strip() if title else text
@@ -102,6 +108,8 @@ def prepare(expansion=None):
     assert next(converted, None) is None
     code.append('#let entries = (' + ''.join(f'"{s}": trial-{s},' for s in plans) + ')')
     code.append('#let order = yaml(' + json.dumps(book) + ').trials')
+    if epilogue:
+        code.append('#let order = order + yaml(' + json.dumps(book) + ').epilogue')
     code.append('#assert(order.sorted() == entries.keys().sorted(), message: "Check trial order")')
     code.append('#for slug in order { entries.at(slug) }')
     source = build / (f'{expansion}-trials.typ' if expansion else 'trials.typ')
