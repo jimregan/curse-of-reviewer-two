@@ -39,6 +39,7 @@
     if sheet > 0 or reverse { pagebreak() }
     if not reverse { marks() }
     for (i, path) in group.enumerate() {
+      if path == "" { continue }
       let col = calc.rem(i, n)
       let x = if reverse { n - 1 - col } else { col }
       let y = calc.floor(i/n)

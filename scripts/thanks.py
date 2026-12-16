@@ -1,0 +1,64 @@
+"""Build the Major Revisions acknowledgements appendix and its separate duplex sheets."""
+import json
+from pathlib import Path
+
+import typst
+
+from print_cards import ROOT, OUT, print_copy, cover_path
+
+
+def main():
+    base = ROOT / 'expansions/major-revisions'
+    folder = base / 'appendix/thanks-for-the-thanks'
+    config = typst.query(b'#metadata(yaml("/expansions/major-revisions/book.yaml").appendix) <order>',
+                         '<order>', root=str(ROOT))
+    appendix = json.loads(config)[0]['value']
+    names = appendix[folder.name]
+    title, quote, credit = (folder / 'index.md').read_text().strip().split('\n\n')
+    groups = []
+    fronts = []
+    for name in names:
+        directory = ROOT / 'retreat/jim/cards' if name == 'Jim' else folder / name.lower()
+        cards = sorted(directory.glob('*.png'))
+        if not 3 <= len(cards) <= 5:
+            raise ValueError(f'Check the cards in {directory}')
+        paths = [print_copy(card) for card in cards]
+        groups.append(dict(name=name, cards=paths))
+        fronts.extend(paths)
+    reply = base / 'appendix/for-ambika'
+    replies = []
+    sheets = fronts + [""] * (-len(fronts) % 4)
+    for entry in appendix[reply.name]:
+        directory = reply / entry['directory']
+        greeting, message, signature, *notes = (directory / 'index.md').read_text().strip().split('\n\n')
+        cards = [print_copy(directory / name) for name in entry['cards']]
+        sheets.extend(cards)
+        sheets.extend([""] * (-len(cards) % 4))
+        photo = ROOT / 'references/expansion' / entry['photo']
+        inscription = ''
+        if photo.exists():
+            viewport = OUT / (photo.stem + '.png')
+            typst.compile(str(ROOT / 'templates/inscription.typ'), root=str(ROOT),
+                          sys_inputs=dict(photo='/' + photo.relative_to(ROOT).as_posix(),
+                                          viewport=json.dumps(entry['viewport'])),
+                          output=str(viewport), format='png', ppi=72)
+            inscription = '/build/' + viewport.name
+        replies.append(dict(greeting=greeting.removeprefix('# '), message=message,
+                            signature=signature, notes=notes, inscription=inscription, cards=cards))
+    inputs = dict(replies=json.dumps(replies), only_b='false',
+                  title=title.removeprefix('# '), quote=quote, credit=credit,
+                  groups=json.dumps(groups))
+    for template, suffix, data in [
+        ('thanks', '', inputs),
+        ('print-cards', '-cards-large', dict(side='2', cover=cover_path(), fronts=json.dumps(sheets))),
+    ]:
+        typst.compile(str(ROOT / f'templates/{template}.typ'), root=str(ROOT),
+                      sys_inputs=data, output=str(OUT / f'{folder.name}{suffix}.pdf'), pdf_tags=False)
+    typst.compile(str(ROOT / 'templates/thanks.typ'), root=str(ROOT),
+                  sys_inputs=dict(inputs, only_b='true'), output=str(OUT / 'appendix-b.pdf'),
+                  pdf_tags=False)
+    print(f'{len(groups)} acknowledgements, {len(replies)} replies, {sum(map(bool, sheets))} cards')
+
+
+if __name__ == '__main__':
+    main()
