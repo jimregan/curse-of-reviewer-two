@@ -31,6 +31,17 @@
 #set page(header: text(size: 8pt, tracking: 1pt)[MAJOR REVISIONS #h(1fr) APPENDIX B])
 #for reply in json(bytes(sys.inputs.replies)) {
   pagebreak(weak: true)
+  if reply.cards.len() == 1 {
+    align(center + horizon, block(width: 105mm)[
+      #align(center, text(size: 23pt, weight: "bold", reply.greeting))
+      #v(3mm)
+      #align(left, reply.message)
+      #align(right, emph(reply.signature.replace("\n", " ")))
+      #v(3mm)
+      #image(reply.cards.first(), width: 75mm)
+    ])
+    continue
+  }
   align(center + horizon, block(width: 113mm)[
     #align(center, text(size: 23pt, weight: "bold", reply.greeting.replace("Dr. ", "Dr. ")))
     #v(5mm)

@@ -34,9 +34,9 @@ def main():
         cards = [print_copy(directory / name) for name in entry['cards']]
         sheets.extend(cards)
         sheets.extend([""] * (-len(cards) % 4))
-        photo = ROOT / 'references/expansion' / entry['photo']
+        photo = ROOT / 'references/expansion' / entry.get('photo', '')
         inscription = ''
-        if photo.exists():
+        if photo.is_file():
             viewport = OUT / (photo.stem + '.png')
             typst.compile(str(ROOT / 'templates/inscription.typ'), root=str(ROOT),
                           sys_inputs=dict(photo='/' + photo.relative_to(ROOT).as_posix(),
