@@ -26,6 +26,8 @@ characters:
   - ayushi
   - esther
   - ghazaleh
+  - simon
+  - katharina
 
 trials:
   - retreat
@@ -160,6 +162,14 @@ inventory_cards:
     - the-last-piece-of-chalk.png
     - the-debrecen-field-notes.png
     - the-raised-hand.png
+  simon:
+    - berimbau.png
+    - tanto-2006.png
+    - artificial-actor.png
+  katharina:
+    - volleyball.png
+    - silent-partner.png
+    - transcript.png
 
 appendix:
   thanks-for-the-thanks:
@@ -198,3 +208,16 @@ appendix:
         - 2-one-more.png
         - 3-the-lightning-bolt.png
         - 4-peer-review.png
+    - author: Alireza
+      directory: alireza
+      photo: alirezas-message.png
+      viewport: [654, 628, -156, -254, 0]
+      cards:
+        - 1-a-splash-of-colour.png
+        - 2-the-first-meeting.png
+        - 3-the-means-of-production.png
+        - 4-comrade-doctor.png
+    - author: Julio
+      directory: julio
+      cards:
+        - the-next-chapter.png
