@@ -30,7 +30,7 @@ Give the players a piece of paper. Write *“We undertake to…”* at the top. 
 
 ## Scene I — The Team-Building Activity
 
-**Spotlight:** Jim, Anna and Jūra  
+**Spotlight:** Jim, Anna and Jūra\
 **Duration:** 10–15 minutes
 
 *Read aloud:*
@@ -105,7 +105,7 @@ If anyone asks which activity, Jūra turns the form over.
 
 ## Scene II — The Breakfast from Which There Is No Breakfast
 
-**Spotlight:** Katya  
+**Spotlight:** Katya\
 **Duration:** 5–10 minutes
 
 *Read aloud:*
@@ -140,7 +140,7 @@ As they leave, someone asks what time the bus goes. Give the two programmes to d
 
 ## Scene III — The Last Bus
 
-**Spotlight:** Lia and whoever kept the pen  
+**Spotlight:** Lia and whoever kept the pen\
 **Duration:** 10 minutes
 
 *Read aloud:*

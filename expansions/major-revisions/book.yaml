@@ -30,6 +30,9 @@ characters:
 trials:
   - retreat
 
+epilogue:
+  - the-weight-of-tradition
+
 trial_pages:
   retreat:
     - ["# The Retreat", the-retreat-from-which-there-is-no-retreat.png]
