@@ -48,6 +48,8 @@ monsters:
   - toxic-coffee-machine
   - cardboard-box-behemoth
   - fika-leviathan
+  - capricious-gatekeeper
+  - vertical-compactor
 
 inventory_cards:
   lia:
