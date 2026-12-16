@@ -7,7 +7,8 @@ import typst
 from print_cards import ROOT, OUT, print_copy, cover_path
 
 
-def main():
+def prepare():
+    OUT.mkdir(exist_ok=True)
     base = ROOT / 'expansions/major-revisions'
     folder = base / 'appendix/thanks-for-the-thanks'
     config = typst.query(b'#metadata(yaml("/expansions/major-revisions/book.yaml").appendix) <order>',
@@ -48,16 +49,22 @@ def main():
     inputs = dict(replies=json.dumps(replies), only_b='false',
                   title=title.removeprefix('# '), quote=quote, credit=credit,
                   groups=json.dumps(groups))
+    return inputs, sheets
+
+
+def main():
+    inputs, sheets = prepare()
     for template, suffix, data in [
         ('thanks', '', inputs),
-        ('print-cards', '-cards-large', dict(side='2', cover=cover_path(), fronts=json.dumps(sheets))),
+        ('print-cards', '-cards-large', dict(side='2', cover=cover_path('major-revisions'), fronts=json.dumps(sheets))),
     ]:
         typst.compile(str(ROOT / f'templates/{template}.typ'), root=str(ROOT),
-                      sys_inputs=data, output=str(OUT / f'{folder.name}{suffix}.pdf'), pdf_tags=False)
+                      sys_inputs=data, output=str(OUT / f'thanks-for-the-thanks{suffix}.pdf'), pdf_tags=False)
     typst.compile(str(ROOT / 'templates/thanks.typ'), root=str(ROOT),
                   sys_inputs=dict(inputs, only_b='true'), output=str(OUT / 'appendix-b.pdf'),
                   pdf_tags=False)
-    print(f'{len(groups)} acknowledgements, {len(replies)} replies, {sum(map(bool, sheets))} cards')
+    print(f"{len(json.loads(inputs['groups']))} acknowledgements, "
+          f"{len(json.loads(inputs['replies']))} replies, {sum(map(bool, sheets))} cards")
 
 
 if __name__ == '__main__':

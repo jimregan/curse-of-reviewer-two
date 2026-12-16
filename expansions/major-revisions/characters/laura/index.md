@@ -8,7 +8,9 @@ Suppose, for instance, that you ask the enchanted music box why it thinks a part
 
 Laura puts down her flute. She plays the recording again. The breathing continues well into the next track.
 
-She switches off the music box.\n\nThe sound engineer wakes up.
+She switches off the music box.
+
+The sound engineer wakes up.
 
 **Stats:** Rigour 2 · Rhetoric 1 · Resourcefulness 1
 

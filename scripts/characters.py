@@ -63,6 +63,12 @@ if __name__ == '__main__':
     data = {folder.name: profile(folder) for folder in (root / base.lstrip('/') / 'characters').iterdir()
             if (folder / 'index.md').exists() or (folder / 'card-transcript.md').exists()}
     (root / 'build').mkdir(exist_ok=True)
+    images = {}
+    if expansion:
+        from print_cards import print_copy
+        folder = root / base.lstrip('/') / 'characters'
+        images = {'/' + p.relative_to(root).as_posix(): print_copy(p)
+                  for p in folder.rglob('*.png')}
     typst.compile(str(root / 'templates/characters.typ'), root=str(root),
                   output=str(root / 'build' / name), pdf_tags=False,
-                  sys_inputs={'base': base, 'profiles': json.dumps(data)})
+                  sys_inputs={'base': base, 'profiles': json.dumps(data), 'images': json.dumps(images)})

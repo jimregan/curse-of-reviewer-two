@@ -8,3 +8,12 @@ __pycache__
 /references/expansion/*.[jJ][pP][gG]
 /references/expansion/*.[jJ][pP][eE][gG]
 /references/expansion/*.[pP][nN][gG]
+
+/.codex-attachments/
+/build/*.pdf
+/build/*.png
+/build/*.jpg
+/build/review/
+/build/trial-proof/
+/build/major-revisions-guide.typ
+/build/major-revisions-rules.typ

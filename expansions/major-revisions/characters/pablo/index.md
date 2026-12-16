@@ -12,7 +12,7 @@ For a quick demonstration, put a chessboard in front of the party. Move a knight
 
 **Speciality — Social Influence.** +2 on rolls involving persuasion, teaching or human–robot interaction.
 
-**Signature Move — Are You Sure?.** Once per game, make an NPC reconsider a decision and accept the party’s alternative.
+**Signature Move — Are You Sure?** Once per game, make an NPC reconsider a decision and accept the party’s alternative.
 
 **Flaw — One More Variable.** Pablo wants to repeat the whole thing with a control group. Earn a Citation when the DM invokes this and you play along.
 

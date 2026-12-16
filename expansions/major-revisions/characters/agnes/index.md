@@ -12,7 +12,7 @@ Agnes left TMH for a postdoc in Delft. Should the party follow her there by bus,
 
 **Speciality — Audience Feedback.** +2 on rolls involving presentations, audience reactions or social robots.
 
-**Signature Move — Do You Follow?.** Once per game, recover a failed explanation. The listener points out the exact difficulty and the party clears it up.
+**Signature Move — Do You Follow?** Once per game, recover a failed explanation. The listener points out the exact difficulty and the party clears it up.
 
 **Flaw — Questions Welcome.** Agnes invites feedback. A hand goes up in the back row. Earn a Citation when the DM invokes this and you play along.
 

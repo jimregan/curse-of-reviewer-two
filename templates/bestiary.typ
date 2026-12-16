@@ -31,7 +31,7 @@
     } else if s.starts-with("- ") {
       list.item(inline(s.slice(2)))
     } else if s.starts-with(">") {
-      if s != ">" { emph(s.slice(2)); linebreak() }
+      if s != ">" { emph(inline(s.slice(2))); linebreak() }
     } else if s != "" {
       inline(s.trim())
       if s.ends-with("  ") { linebreak() } else { parbreak() }
@@ -39,9 +39,10 @@
   }
 }
 
+#let base = sys.inputs.at("base", default: "")
 #let entry(slug) = {
-  let dir = "/monsters/" + slug + "/"
-  let lines = read(dir + "index.md").trim().split("\n")
+  let dir = base + "/monsters/" + slug + "/"
+  let lines = read(dir + "index.md").replace("\\\n", "  \n").trim().split("\n")
   let title = lines.remove(0).slice(2)
   show heading.where(level: 1): it => block(height: 17pt, context layout(size => {
     let heading = text(size: 23pt, weight: "bold", title)
@@ -52,7 +53,8 @@
   v(3mm)
   let split = (deadline: "An ancient", ethics-board: "### Defeat", formatting-gremlins: "### Defeat", printer-mimic: "### Defeat", reviewer-2: "### Defeat").at(slug, default: "Behaviour")
   let cut = lines.position(s => s.starts-with(split) or s.starts-with("**" + split) or s.starts-with("### " + split))
-  let dense = slug == "eisp"
+  if slug == "fika-leviathan" { cut = lines.position(s => s.starts-with("If they move")) }
+  let dense = slug in ("eisp", "vertical-compactor", "capricious-gatekeeper")
   set text(size: if dense { 9.5pt } else { 10.5pt })
   set par(leading: 0.41em, spacing: if dense { 0.65em } else { 0.95em })
   grid(columns: (1fr, 47mm), gutter: 5mm,
@@ -60,10 +62,17 @@
     card(dir + "card.png", width: 47mm, alt: title),
   )
   v(2mm)
-  body(lines.slice(cut))
+  if slug == "fika-leviathan" {
+    let second = lines.position(s => s == "### Behaviour")
+    body(lines.slice(cut, second))
+    pagebreak()
+    text(size: 18pt, weight: "bold", title)
+    v(3mm)
+    body(lines.slice(second))
+  } else { body(lines.slice(cut)) }
 }
 
-#for slug in yaml("/book.yaml").monsters {
+#for slug in yaml(base + "/book.yaml").monsters {
   pagebreak(weak: true)
   entry(slug)
 }

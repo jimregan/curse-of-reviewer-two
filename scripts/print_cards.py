@@ -12,7 +12,11 @@ OUT = ROOT / 'build'
 FORMATS = ('.png', '.jpg', '.jpeg')
 
 
-def cover_path():
+def cover_path(expansion=None):
+    if expansion:
+        path = ROOT / "expansions" / expansion / "cover.png"
+        if path.is_file():
+            return "/" + path.relative_to(ROOT).as_posix()
     files = [ROOT / ('cover' + ext) for ext in FORMATS if (ROOT / ('cover' + ext)).is_file()]
     if len(files) > 1:
         raise ValueError('Keep only one cover.png, cover.jpg or cover.jpeg')
@@ -102,10 +106,12 @@ def main():
             cards.extend(directory / item for item in items)
         for slug in book.get('epilogue', []):
             cards.append(folder / 'story' / slug / 'card.png')
+        if len(set(cards)) != len(cards):
+            raise ValueError(f"Duplicate card path in {args.expansion}")
         name = args.expansion + '-' + name
     else:
         cards = deck()
-    cover = cover_path()
+    cover = cover_path(args.expansion)
     inputs = {'side': str(side), 'cover': cover,
               'fronts': json.dumps([print_copy(p) for p in cards])}
     pdf = typst.compile(str(ROOT / 'templates/print-cards.typ'), root=str(ROOT),

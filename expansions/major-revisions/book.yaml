@@ -221,3 +221,10 @@ appendix:
       directory: julio
       cards:
         - the-next-chapter.png
+
+sections:
+  - guide
+  - characters
+  - monsters
+  - trials
+  - appendix

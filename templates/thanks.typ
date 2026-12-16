@@ -1,4 +1,4 @@
-#set document(title: sys.inputs.title)
+#set document(title: sys.inputs.title) if "full" not in sys.inputs
 #set page(paper: "a5", margin: (x: 10mm, top: 16mm, bottom: 13mm),
   header: text(size: 8pt, tracking: 1pt)[MAJOR REVISIONS #h(1fr) APPENDIX A],
   footer: align(center, text(size: 9pt, context counter(page).display("1"))))
@@ -14,6 +14,7 @@
   }
 }
 #if sys.inputs.only_b == "false" {
+  [#metadata("Thanks for the Thanks") <thanks-a>]
   align(center + horizon, block(width: 115mm)[
     #align(center, text(size: 24pt, weight: "bold", sys.inputs.title))
     #v(5mm)
@@ -29,8 +30,9 @@
   }
 }
 #set page(header: text(size: 8pt, tracking: 1pt)[MAJOR REVISIONS #h(1fr) APPENDIX B])
-#for reply in json(bytes(sys.inputs.replies)) {
+#for (i, reply) in json(bytes(sys.inputs.replies)).enumerate() {
   pagebreak(weak: true)
+  if i == 0 { [#metadata("For Ambika") <thanks-b>] }
   if reply.cards.len() == 1 {
     align(center + horizon, block(width: 105mm)[
       #align(center, text(size: 23pt, weight: "bold", reply.greeting))

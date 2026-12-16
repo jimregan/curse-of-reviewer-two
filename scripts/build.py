@@ -14,11 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'build'
 
 
-def illustrations():
+def illustrations(base=ROOT):
     """Cache print-sized copies without touching the source artwork."""
     paths = {}
     for section in ('characters', 'monsters', 'artefacts', '509-as-was'):
-        for original in (ROOT / section).rglob('*'):
+        for original in (base / section).rglob('*'):
             if original.suffix.lower() not in ('.png', '.jpeg', '.jpg'):
                 continue
             relative = original.relative_to(ROOT)
