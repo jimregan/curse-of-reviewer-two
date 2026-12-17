@@ -1,0 +1,8 @@
+characters:
+  - martina
+
+inventory_cards:
+  martina:
+    - frog-collection.png
+    - voice-detectives-notebook.png
+    - emergency-thermal-layer.png
