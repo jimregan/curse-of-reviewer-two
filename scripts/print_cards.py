@@ -71,12 +71,22 @@ def print_copy(source):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--large', action='store_true', help='Four 90 × 135 mm cards per sheet')
-    parser.add_argument('--expansion', choices=[p.parent.name for p in (ROOT / 'expansions').glob('*/book.yaml')],
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument('--selection', type=Path, help='Ordered list of project-relative card paths')
+    source.add_argument('--expansion', choices=[p.parent.name for p in (ROOT / 'expansions').glob('*/book.yaml')],
                         help='Print only the cards of this expansion')
     args = parser.parse_args()
     side = 2 if args.large else 3
     name = 'cards-large' if args.large else 'cards'
-    if args.expansion:
+    if args.selection:
+        cards = [ROOT / line.strip() for line in args.selection.read_text().splitlines() if line.strip()]
+        if not cards or len(cards) != len(set(cards)):
+            parser.error('Selection must contain distinct cards')
+        for card in cards:
+            if not card.resolve().is_relative_to(ROOT) or not card.is_file() or card.suffix.lower() not in FORMATS:
+                parser.error(f'Invalid card: {card}')
+        name = args.selection.stem + ('-large' if args.large else '')
+    elif args.expansion:
         folder = ROOT / 'expansions' / args.expansion
         config = typst.query(b'#metadata(yaml(sys.inputs.path)) <config>', '<config>',
                              root=str(ROOT), sys_inputs={'path': f'/expansions/{args.expansion}/book.yaml'})
