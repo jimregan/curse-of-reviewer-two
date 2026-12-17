@@ -229,6 +229,35 @@ Your phone vibrates.
 #strong[Artefact power:] Once during the Defence, compel a Committee member to give constructive feedback and lower Doubt by 1. Ask the Committee member to say something the candidate could actually use.
 ])
 ]
+#let trial-vending-machine-at-globen = [
+#spread(("/build/trial-proof/expansions/major-revisions/vending-machine-at-globen/card.jpg",), [
+= The Vending Machine at Globen
+], [
+#emph[The Harbinger of the End Times]
+
+#strong[Read aloud:]
+
+#quote(block: true)[
+Ambika inserts payment. \ An item falls into the collection tray.
+
+She attempts a second purchase.
+
+A second item falls into the collection tray.
+
+Somewhere beneath KTH, an ancient seal is broken.
+]
+
+#strong[Difficulty:] None. This is what makes it so terrifying.
+
+#strong[Effect:] Both purchases succeed without incident. Advance the Deadline.
+
+#strong[Loot:] Two items. Exactly the two items requested.
+
+#emph["The end times must be nigh"] \ --- Dr Ambika Kirkland, eyewitness
+], [
+
+])
+]
 #let trial-the-weight-of-tradition = [
 #spread(("/build/trial-proof/expansions/major-revisions/the-weight-of-tradition/card.jpg",), [
 = The Weight of Tradition
@@ -268,8 +297,9 @@ Next time, it'll be a little heavier.
 ]
 ])
 ]
-#let entries = ("retreat": trial-retreat,"the-weight-of-tradition": trial-the-weight-of-tradition,)
+#let entries = ("retreat": trial-retreat,"vending-machine-at-globen": trial-vending-machine-at-globen,"the-weight-of-tradition": trial-the-weight-of-tradition,)
 #let order = yaml("/expansions/major-revisions/book.yaml").trials
+#let order = order + yaml("/expansions/major-revisions/book.yaml").omens
 #let order = order + yaml("/expansions/major-revisions/book.yaml").epilogue
 #assert(order.sorted() == entries.keys().sorted(), message: "Check trial order")
 #for slug in order { entries.at(slug) }
