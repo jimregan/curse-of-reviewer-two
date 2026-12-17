@@ -238,6 +238,14 @@ appendix:
       directory: lia
       cards:
         - du-och-dina.png
+    - author: Christina
+      directory: christina
+      cards:
+        - fantastiska-kreationer.png
+    - author: Martina
+      directory: martina
+      cards:
+        - a-turn-of-the-page.png
 
 sections:
   - guide
