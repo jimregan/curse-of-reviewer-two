@@ -2,6 +2,8 @@
 
 An expansion for *The Defence — The Curse of Reviewer 2*. Use the original opening, clues and final Defence. The rules reference is on page 2 and the DM guide on page 5. The Retreat takes one Trial slot. Save the hat until the thesis has been approved.
 
+The main roster closes with Martina and Julia. Future contributions go in Appendix B. The Globen omen belongs to the gameplay deck.
+
 ## Building the edition
 
 From the repository root, use the project's Python environment with Typst installed, plus Pandoc and ImageMagick on the path.
@@ -16,10 +18,10 @@ Omit `--all` for the integrated book, bestiary and handout only. The builder rea
 
 | File under build/ | Format | Contents |
 | --- | --- | --- |
-| major-revisions.pdf | A5, 96 pages including covers | Complete expansion with both appendices |
-| major-revisions-cards-large.pdf | A4, 32 duplex sheets | 29 character sets, six monsters, five Retreat cards and the hat |
+| major-revisions.pdf | A5, 104 pages including covers | Complete expansion with both appendices |
+| major-revisions-cards-large.pdf | A4, 35 duplex sheets | 31 character sets, six monsters, five Retreat cards, the Globen omen and the hat |
 | retreat-handout.pdf | A4, one side | Cut apart the programmes and contract before the session |
-| thanks-for-the-thanks-cards-large.pdf | A4, 12 duplex sheets | 43 keepsakes from both appendices, with intentional empty positions |
+| thanks-for-the-thanks-cards-large.pdf | A4, 12 duplex sheets | 44 keepsakes from both appendices, with intentional empty positions |
 
 Print the decks at actual size, flipping on the long edge. Check alignment on one sheet before running the rest. The card fronts measure 90 × 135 mm. The A5 book is in reading order. For an A4 folded copy, use booklet imposition once.
 

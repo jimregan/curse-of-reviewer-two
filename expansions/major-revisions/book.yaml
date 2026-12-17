@@ -28,9 +28,14 @@ characters:
   - ghazaleh
   - simon
   - katharina
+  - martina
+  - julia
 
 trials:
   - retreat
+
+omens:
+  - vending-machine-at-globen
 
 epilogue:
   - the-weight-of-tradition
@@ -170,6 +175,14 @@ inventory_cards:
     - volleyball.png
     - silent-partner.png
     - transcript.png
+  martina:
+    - frog-collection.png
+    - voice-detectives-notebook.png
+    - emergency-thermal-layer.png
+  julia:
+    - chalice.png
+    - sacred-coca-cola.png
+    - grimoire.png
 
 appendix:
   thanks-for-the-thanks:
@@ -221,6 +234,10 @@ appendix:
       directory: julio
       cards:
         - the-next-chapter.png
+    - author: Lia
+      directory: lia
+      cards:
+        - du-och-dina.png
 
 sections:
   - guide

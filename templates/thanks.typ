@@ -32,7 +32,11 @@
 #set page(header: text(size: 8pt, tracking: 1pt)[MAJOR REVISIONS #h(1fr) APPENDIX B])
 #for (i, reply) in json(bytes(sys.inputs.replies)).enumerate() {
   pagebreak(weak: true)
-  if i == 0 { [#metadata("For Ambika") <thanks-b>] }
+  if i == 0 {
+    [#metadata("For Ambika") <thanks-b>]
+    align(center + horizon, text(size: 26pt, weight: "bold", "For Ambika"))
+    pagebreak()
+  }
   if reply.cards.len() == 1 {
     align(center + horizon, block(width: 105mm)[
       #align(center, text(size: 23pt, weight: "bold", reply.greeting))

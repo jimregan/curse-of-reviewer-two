@@ -69,7 +69,7 @@ def prepare(expansion=None):
                              root=str(root), sys_inputs={'path': book})
         data = json.loads(config)[0]['value']
         plans = data['trial_pages']
-        epilogue = data.get('epilogue', [])
+        epilogue = data.get('omens', []) + data.get('epilogue', [])
         for slug in epilogue:
             plans[slug] = [['# ', 'card.png']]
     build.mkdir(exist_ok=True)
@@ -108,7 +108,9 @@ def prepare(expansion=None):
     assert next(converted, None) is None
     code.append('#let entries = (' + ''.join(f'"{s}": trial-{s},' for s in plans) + ')')
     code.append('#let order = yaml(' + json.dumps(book) + ').trials')
-    if epilogue:
+    if expansion and data.get('omens'):
+        code.append('#let order = order + yaml(' + json.dumps(book) + ').omens')
+    if expansion and data.get('epilogue'):
         code.append('#let order = order + yaml(' + json.dumps(book) + ').epilogue')
     code.append('#assert(order.sorted() == entries.keys().sorted(), message: "Check trial order")')
     code.append('#for slug in order { entries.at(slug) }')

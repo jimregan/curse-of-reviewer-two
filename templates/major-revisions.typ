@@ -20,7 +20,7 @@
   let entries = all.slice(1)
   let n = book.characters.len()
   let m = book.monsters.len()
-  assert(all.len() == n + m + 4)
+  assert(all.len() == n + m + 4 + book.omens.len())
   set page(footer: align(right, context counter(page).display("1")))
   text(size: 26pt, weight: "bold", "Major Revisions")
   parbreak()
@@ -31,7 +31,7 @@
   row(entries.first().location(), entries.first().body)
   section("Bestiary")
   for h in entries.slice(n+1, n+m+1) { row(h.location(), h.body) }
-  section("Trial and epilogue")
+  section("Trial, omen and epilogue")
   for h in entries.slice(n+m+1) { row(h.location(), h.body) }
   section("Appendices")
   row(locate(<thanks-a>), "A · Thanks for the Thanks")
@@ -60,5 +60,9 @@
   else if key == "trials" { include "/build/major-revisions-trials.typ" }
   else if key == "appendix" { include "thanks.typ" }
   else { panic("Unrecognised section " + key) }
+}
+#pagebreak()
+#context {
+  for i in range(calc.rem(4 - calc.rem(counter(page).get().first(), 4), 4)) { page([]) }
 }
 #page(margin: 0mm, align(center + horizon, image("/back-cover.png", alt: "509 skull")))

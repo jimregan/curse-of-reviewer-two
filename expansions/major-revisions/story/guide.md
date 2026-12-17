@@ -18,6 +18,10 @@ Allow 30–45 minutes for one Trial. Put the three scene cards in order and keep
 
 On the return to KTH, collect the signatures and hand over the Contract. Give the usual clue and advance the Deadline. If you run only two Trials, remember the passing postdoc with the third Artefact.
 
+## Between Trials
+
+If the party passes Globen, put the vending machine card on the table. Give them a moment to count the items in the tray before you advance the Deadline.
+
 ## At the Defence
 
 Count the Contract towards starting Doubt as usual. During the Defence it can also lower Doubt by one when the party calls for constructive feedback.

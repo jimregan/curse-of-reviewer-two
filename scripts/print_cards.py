@@ -104,7 +104,7 @@ def main():
             if sorted(files) != sorted(items):
                 raise ValueError(f'Check trial_pages for {slug} against {directory}')
             cards.extend(directory / item for item in items)
-        for slug in book.get('epilogue', []):
+        for slug in book.get('omens', []) + book.get('epilogue', []):
             cards.append(folder / 'story' / slug / 'card.png')
         if len(set(cards)) != len(cards):
             raise ValueError(f"Duplicate card path in {args.expansion}")

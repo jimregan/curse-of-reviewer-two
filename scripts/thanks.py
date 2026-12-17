@@ -33,8 +33,9 @@ def prepare():
         directory = reply / entry['directory']
         greeting, message, signature, *notes = (directory / 'index.md').read_text().strip().split('\n\n')
         cards = [print_copy(directory / name) for name in entry['cards']]
+        if len(cards) > 1:
+            sheets.extend([""] * (-len(sheets) % 4))
         sheets.extend(cards)
-        sheets.extend([""] * (-len(cards) % 4))
         photo = ROOT / 'references/expansion' / entry.get('photo', '')
         inscription = ''
         if photo.is_file():

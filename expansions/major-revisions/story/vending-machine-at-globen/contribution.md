@@ -6,4 +6,4 @@ Original message
 >
 > The end times must be nigh
 
-[Proposed bonus card](index.md). The omen and its effect on the Deadline are draft game material.
+[Bonus omen](index.md). The effect on the Deadline is a game adaptation.
