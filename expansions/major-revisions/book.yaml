@@ -246,6 +246,22 @@ appendix:
       directory: martina
       cards:
         - a-turn-of-the-page.png
+    - author: Bram
+      directory: bram
+      cards:
+        - 1-academic-quest.png
+        - 2-phat-stacks-of-cash.png
+        - 3-the-dankest-of-memes.png
+        - 4-the-postscript.png
+    - author: Joris
+      directory: joris
+      photo: joris-message.jpg
+      viewport: [735, 742, -45, -250, 0]
+      cards:
+        - 1-the-fourth-floor.png
+        - 2-but-alas.png
+        - 3-the-defence.png
+        - 4-future-adventures.png
 
 sections:
   - guide
