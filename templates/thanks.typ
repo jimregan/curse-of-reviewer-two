@@ -97,7 +97,7 @@
       #align(center, text(size: 23pt, weight: "bold", reply.greeting.replace("Dr. ", "Dr. ")))
       #v(5mm)
       #if reply.inscription != "" {
-        image(reply.inscription, width: 101mm)
+        if individual { align(center, image(reply.inscription, height: 96mm)) } else { image(reply.inscription, width: 101mm) }
         v(4mm)
         set text(size: 11pt)
         align(left, reply.message)
