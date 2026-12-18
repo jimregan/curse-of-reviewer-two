@@ -37,6 +37,12 @@
     align(center + horizon, text(size: 26pt, weight: "bold", "For Ambika"))
     pagebreak()
   }
+  if reply.at("standalone", default: false) {
+    align(center + horizon, image(reply.cards.first(), width: if reply.photograph { 128mm } else { 110mm },
+      height: if reply.photograph { 178mm } else { 165mm },
+      fit: "contain", alt: reply.alt))
+    continue
+  }
   if reply.cards.len() == 1 {
     align(center + horizon, block(width: 105mm)[
       #align(center, text(size: 23pt, weight: "bold", reply.greeting))
@@ -48,20 +54,41 @@
     ])
     continue
   }
-  align(center + horizon, block(width: 113mm)[
-    #align(center, text(size: 23pt, weight: "bold", reply.greeting.replace("Dr. ", "Dr. ")))
-    #v(5mm)
-    #if reply.inscription != "" {
-      image(reply.inscription, width: 101mm)
-      v(4mm)
-      set text(size: 11pt)
-      align(left, reply.message)
-    } else {
-      align(left, reply.message)
-    }
-    #align(right, emph(reply.signature))
-    #for note in reply.notes { align(right, text(size: 10pt, style: "italic", note)) }
-  ])
+  if reply.letter {
+    align(center + horizon, image(reply.inscription, width: 128mm, height: 178mm, fit: "contain"))
+    pagebreak()
+    align(center + horizon, block(width: 122mm, {
+      set align(left)
+      set text(size: 12pt)
+      set par(leading: 0.38em, spacing: 0.82em)
+      text(size: 17pt, weight: "bold", reply.greeting)
+      for paragraph in reply.message.split("\n\n") {
+        parbreak()
+        text(paragraph)
+      }
+      align(right, emph(reply.signature))
+    }))
+  } else {
+    align(center + horizon, block(width: 113mm)[
+      #align(center, text(size: 23pt, weight: "bold", reply.greeting.replace("Dr. ", "Dr. ")))
+      #v(5mm)
+      #if reply.inscription != "" {
+        image(reply.inscription, width: 101mm)
+        v(4mm)
+        set text(size: 11pt)
+        align(left, reply.message)
+      } else {
+        if reply.message.contains("\n\n") {
+          set text(size: 12pt)
+          for paragraph in reply.message.split("\n\n") { align(left, paragraph) }
+        } else {
+          align(left, reply.message)
+        }
+      }
+      #align(right, emph(reply.signature))
+      #for note in reply.notes { align(right, text(size: 10pt, style: "italic", note)) }
+    ])
+  }
   pagebreak()
   align(center, text(size: 22pt, weight: "bold", "Ambika"))
   v(2mm)

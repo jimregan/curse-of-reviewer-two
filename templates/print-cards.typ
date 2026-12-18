@@ -44,7 +44,9 @@
       let x = if reverse { n - 1 - col } else { col }
       let y = calc.floor(i/n)
       place(top + left, dx: x0 + x*(w + gap), dy: y0 + y*(h + gap),
-        if reverse { back } else { image(path, width: w, height: h, fit: if n == 2 { "stretch" } else { "contain" }) })
+        if reverse { back } else if type(path) == dictionary {
+          image(path.photo, width: w, height: h, fit: "cover")
+        } else { image(path, width: w, height: h, fit: if n == 2 { "stretch" } else { "contain" }) })
     }
     place(bottom + center, dy: -5mm, text(size: 7pt,
       "The Defence   /   " + str(sheet + 1) + if reverse { "   /   Back" } else { "   /   Front" }))

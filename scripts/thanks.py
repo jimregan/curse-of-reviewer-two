@@ -31,33 +31,52 @@ def prepare():
     sheets = fronts + [""] * (-len(fronts) % 4)
     for entry in appendix[reply.name]:
         directory = reply / entry['directory']
-        greeting, message, signature, *notes = (directory / 'index.md').read_text().strip().split('\n\n')
+        greeting, *parts = (directory / 'index.md').read_text().strip().split('\n\n')
         cards = [print_copy(directory / name) for name in entry['cards']]
         if len(cards) > 1:
             sheets.extend([""] * (-len(sheets) % 4))
-        sheets.extend(cards)
-        photo = ROOT / 'references/expansion' / entry.get('photo', '')
+        if entry.get('photograph'):
+            sheets.extend(dict(photo=path) for path in cards)
+        else:
+            sheets.extend(cards)
+        if entry.get('standalone'):
+            if len(cards) != 1:
+                raise ValueError(f'Expected one standalone card in {directory}')
+            replies.append(dict(standalone=True, cards=cards, photograph=entry.get('photograph', False),
+                                alt=' '.join([greeting.removeprefix('# '), *parts])))
+            continue
+        letter = entry.get('letter')
+        count = len(parts) - 1 if letter else entry.get('paragraphs', 1)
+        message = '\n\n'.join(parts[:count])
+        signature, *notes = parts[count:]
+        photo = directory / letter if letter else ROOT / 'references/expansion' / entry.get('photo', '')
+        if letter and not photo.is_file():
+            raise FileNotFoundError(photo)
         inscription = ''
         if photo.is_file():
-            viewport = OUT / (photo.stem + '.png')
+            viewport = OUT / (directory.name + '-letter.png' if letter else photo.stem + '.png')
             typst.compile(str(ROOT / 'templates/inscription.typ'), root=str(ROOT),
                           sys_inputs=dict(photo='/' + photo.relative_to(ROOT).as_posix(),
                                           viewport=json.dumps(entry['viewport'])),
                           output=str(viewport), format='png', ppi=72)
             inscription = '/build/' + viewport.name
         replies.append(dict(greeting=greeting.removeprefix('# '), message=message,
-                            signature=signature, notes=notes, inscription=inscription, cards=cards))
+                            signature=signature, letter=bool(letter), notes=notes, inscription=inscription, cards=cards))
     inputs = dict(replies=json.dumps(replies), only_b='false',
                   title=title.removeprefix('# '), quote=quote, credit=credit,
                   groups=json.dumps(groups))
     return inputs, sheets
 
 
+def deck_inputs(sheets):
+    return dict(side='2', cover=cover_path('major-revisions'), fronts=json.dumps(sheets))
+
+
 def main():
     inputs, sheets = prepare()
     for template, suffix, data in [
         ('thanks', '', inputs),
-        ('print-cards', '-cards-large', dict(side='2', cover=cover_path('major-revisions'), fronts=json.dumps(sheets))),
+        ('print-cards', '-cards-large', deck_inputs(sheets)),
     ]:
         typst.compile(str(ROOT / f'templates/{template}.typ'), root=str(ROOT),
                       sys_inputs=data, output=str(OUT / f'thanks-for-the-thanks{suffix}.pdf'), pdf_tags=False)

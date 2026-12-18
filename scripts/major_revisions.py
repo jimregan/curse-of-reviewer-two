@@ -31,16 +31,19 @@ def handouts():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--all", action="store_true", help="Also rebuild standalone sections and decks")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--appendix-update", action="store_true", help="Build just the book and keepsake deck")
+    mode.add_argument("--all", action="store_true", help="Also rebuild standalone sections and decks")
     args = parser.parse_args()
     OUT.mkdir(exist_ok=True)
-    inputs, _ = thanks.prepare()
+    inputs, sheets = thanks.prepare()
     trials.prepare(NAME)
     guide = (BASE / "story/guide.md").read_text()
     rules = (ROOT / "story/rules.md").read_text()
     for part, body in zip(("guide", "rules"), trials.convert([guide, rules]), strict=True):
         (OUT / f"{NAME}-{part}.typ").write_text(body)
-    handouts()
+    if not args.appendix_update:
+        handouts()
     profiles = {p.parent.name: characters.profile(p.parent)
                 for p in (BASE / "characters").glob("*/index.md")}
     for slug, profile in profiles.items():
@@ -49,10 +52,15 @@ def main():
     images = illustrations(BASE)
     inputs.update(base=f"/expansions/{NAME}", full="true", cover=cover_path(NAME),
                   profiles=json.dumps(profiles), images=json.dumps(images))
-    for template, name in [("bestiary", NAME + "-bestiary"), (NAME, NAME)]:
+    outputs = [(NAME, NAME, inputs)]
+    if args.appendix_update:
+        outputs.append(("print-cards", "thanks-for-the-thanks-cards-large", thanks.deck_inputs(sheets)))
+    else:
+        outputs.append(("bestiary", NAME + "-bestiary", inputs))
+    for template, name, data in outputs:
         path = OUT / (name + ".pdf")
         pdf = typst.compile(str(ROOT / f"templates/{template}.typ"), root=str(ROOT),
-                            sys_inputs=inputs, pdf_tags=False)
+                            sys_inputs=data, pdf_tags=False)
         path.write_bytes(pdf)
         print(path)
     if args.all:

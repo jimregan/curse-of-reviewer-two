@@ -262,6 +262,53 @@ appendix:
         - 2-but-alas.png
         - 3-the-defence.png
         - 4-future-adventures.png
+    - author: Shivam
+      directory: shivam
+      paragraphs: 2
+      cards:
+        - 1-my-amazing-roomie.png
+        - 2-the-most-badass-gymbro.png
+        - 3-without-anaesthesia.png
+        - 4-both.png
+    - author: Kajornsak
+      directory: kajornsak
+      cards:
+        - colour-and-good-vibes.png
+    - directory: anya
+      standalone: true
+      cards:
+        - randomly.png
+    - author: Charlotte
+      directory: charlotte
+      letter: letter.jpg
+      viewport: [840, 1084, -34, -131, 0]
+      cards:
+        - 1-weirdness-welcome.png
+        - 2-ambi-coach.png
+        - 3-doing-things-properly.png
+        - 4-numerous-ndas.png
+    - directory: spanking-water
+      standalone: true
+      cards:
+        - randomly.png
+    - directory: defence-flags
+      standalone: true
+      photograph: true
+      cards:
+        - flags.jpg
+    - directory: defence-plaque
+      standalone: true
+      photograph: true
+      cards:
+        - plaque.jpg
+    - author: Harm
+      directory: harm
+      photo: harms-message.jpg
+      viewport: [597, 509, -168, -468, 0]
+      cards:
+        - 1-korea.png
+        - 2-the-soup.png
+        - 3-the-lunch-invitation.png
 
 sections:
   - guide

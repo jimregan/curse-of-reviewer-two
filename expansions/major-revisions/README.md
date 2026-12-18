@@ -9,19 +9,19 @@ The main roster closes with Martina and Julia. Future contributions go in Append
 From the repository root, use the project's Python environment with Typst installed, plus Pandoc and ImageMagick on the path.
 
 ```sh
-build/venv/bin/python scripts/major_revisions.py --all
+build/venv/bin/python scripts/major_revisions.py --appendix-update
 ```
 
-Omit `--all` for the integrated book, bestiary and handout only. The builder reads the base rules from `story/rules.md`, the section order and card lists from this directory's `book.yaml`, and the two programmes directly from the Last Bus table. Edit the Markdown sources and Typst templates, then rebuild.
+Use `--appendix-update` for the integrated book and large keepsake deck, or `--all` for every output. Omit both flags for the integrated book, bestiary and handout only. The builder reads the base rules from `story/rules.md`, the section order and card lists from this directory's `book.yaml`, and the two programmes directly from the Last Bus table. Edit the Markdown sources and Typst templates, then rebuild.
 
 ## Printing
 
 | File under build/ | Format | Contents |
 | --- | --- | --- |
-| major-revisions.pdf | A5, 112 pages including covers | Complete expansion with both appendices |
+| major-revisions.pdf | A5, 124 pages including covers | Complete expansion with both appendices |
 | major-revisions-cards-large.pdf | A4, 35 duplex sheets | 31 character sets, six monsters, five Retreat cards, the Globen omen and the hat |
 | retreat-handout.pdf | A4, one side | Cut apart the programmes and contract before the session |
-| thanks-for-the-thanks-cards-large.pdf | A4, 14 duplex sheets | 54 keepsakes from both appendices, with intentional empty positions |
+| thanks-for-the-thanks-cards-large.pdf | A4, 19 duplex sheets | 70 keepsakes from both appendices, with intentional empty positions |
 
 Print the decks at actual size, flipping on the long edge. Check alignment on one sheet before running the rest. The card fronts measure 90 × 135 mm. The A5 book is in reading order. For an A4 folded copy, use booklet imposition once.
 
