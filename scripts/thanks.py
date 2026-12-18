@@ -33,7 +33,7 @@ def prepare():
         directory = reply / entry['directory']
         greeting, *parts = (directory / 'index.md').read_text().strip().split('\n\n')
         cards = [print_copy(directory / name) for name in entry['cards']]
-        if len(cards) > 1:
+        if len(cards) > 1 or entry.get('new_sheet'):
             sheets.extend([""] * (-len(sheets) % 4))
         if entry.get('photograph'):
             sheets.extend(dict(photo=path) for path in cards)
@@ -42,6 +42,15 @@ def prepare():
         if entry.get('standalone'):
             if len(cards) != 1:
                 raise ValueError(f'Expected one standalone card in {directory}')
+            if entry.get('companion'):
+                extra = {}
+                if entry.get('closing_photo'):
+                    extra = dict(closing_photo=print_copy(directory / entry['closing_photo']),
+                                 closing_alt=parts[1])
+                replies.append(dict(**extra, cards=cards, alt=greeting.removeprefix('# '),
+                                    companion=print_copy(directory / entry['companion']),
+                                    companion_alt=parts[0]))
+                continue
             replies.append(dict(standalone=True, cards=cards, photograph=entry.get('photograph', False),
                                 alt=' '.join([greeting.removeprefix('# '), *parts])))
             continue
@@ -65,6 +74,7 @@ def prepare():
     inputs = dict(replies=json.dumps(replies), only_b='false',
                   title=title.removeprefix('# '), quote=quote, credit=credit,
                   groups=json.dumps(groups))
+    sheets.append(print_copy(base / 'story/the-candidate/card.png'))
     return inputs, sheets
 
 

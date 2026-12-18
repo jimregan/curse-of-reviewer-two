@@ -59,10 +59,30 @@
   else if key == "monsters" { include "bestiary.typ" }
   else if key == "trials" { include "/build/major-revisions-trials.typ" }
   else if key == "appendix" { include "thanks.typ" }
+  else if key == "the-candidate" {
+    let dir = sys.inputs.base + "/story/" + key + "/"
+    set page(margin: 8mm)
+    align(center + horizon, stack(dir: ttb, spacing: 5mm,
+      image(dir + key + ".png", width: 132mm,
+        alt: read(dir + "index.md").split("\n\n").last().trim()),
+      align(center, image(dir + "card.png", width: 74mm, alt: "The Candidate")),
+    ))
+  }
+  else if key == "declaration" {
+    context {
+      let padding = calc.rem(3 - calc.rem(counter(page).get().first(), 4), 4)
+      for i in range(padding) { page([]) }
+    }
+    let (title, ..body) = read(sys.inputs.base + "/story/" + key + "/index.md").trim().split("\n\n")
+    align(center + horizon, block(width: 101mm)[
+      #align(center, text(size: 19pt, weight: "bold", title.slice(2).replace(" of ", " of\n")))
+      #v(3mm)
+      #align(center, line(length: 30mm, stroke: 0.5pt))
+      #v(4mm)
+      #set par(leading: 0.55em, spacing: 1.15em)
+      #text(size: 12pt, body.join("\n\n"))
+    ])
+  }
   else { panic("Unrecognised section " + key) }
-}
-#pagebreak()
-#context {
-  for i in range(calc.rem(4 - calc.rem(counter(page).get().first(), 4), 4)) { page([]) }
 }
 #page(margin: 0mm, align(center + horizon, image("/back-cover.png", alt: "509 skull")))

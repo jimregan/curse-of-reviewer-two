@@ -21,7 +21,7 @@ Use `--appendix-update` for the integrated book and large keepsake deck, or `--a
 | major-revisions.pdf | A5, 124 pages including covers | Complete expansion with both appendices |
 | major-revisions-cards-large.pdf | A4, 35 duplex sheets | 31 character sets, six monsters, five Retreat cards, the Globen omen and the hat |
 | retreat-handout.pdf | A4, one side | Cut apart the programmes and contract before the session |
-| thanks-for-the-thanks-cards-large.pdf | A4, 19 duplex sheets | 70 keepsakes from both appendices, with intentional empty positions |
+| thanks-for-the-thanks-cards-large.pdf | A4, 20 duplex sheets | 72 keepsakes including The Candidate, with intentional empty positions |
 
 Print the decks at actual size, flipping on the long edge. Check alignment on one sheet before running the rest. The card fronts measure 90 × 135 mm. The A5 book is in reading order. For an A4 folded copy, use booklet imposition once.
 

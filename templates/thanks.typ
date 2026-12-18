@@ -1,7 +1,8 @@
+#let individual = "individual" in sys.inputs
 #set document(title: sys.inputs.title) if "full" not in sys.inputs
 #set page(paper: "a5", margin: (x: 10mm, top: 16mm, bottom: 13mm),
   header: text(size: 8pt, tracking: 1pt)[MAJOR REVISIONS #h(1fr) APPENDIX A],
-  footer: align(center, text(size: 9pt, context counter(page).display("1"))))
+  footer: if individual { none } else { align(center, text(size: 9pt, context counter(page).display("1"))) })
 #set text(font: "Libertinus Serif", size: 12.5pt, lang: "en", region: "GB")
 #set par(leading: 0.43em)
 #let keepsakes(cards) = {
@@ -32,15 +33,38 @@
 #set page(header: text(size: 8pt, tracking: 1pt)[MAJOR REVISIONS #h(1fr) APPENDIX B])
 #for (i, reply) in json(bytes(sys.inputs.replies)).enumerate() {
   pagebreak(weak: true)
-  if i == 0 {
+  if i == 0 and not individual {
     [#metadata("For Ambika") <thanks-b>]
     align(center + horizon, text(size: 26pt, weight: "bold", "For Ambika"))
     pagebreak()
+  }
+  if "closing_photo" in reply {
+    align(center + horizon, stack(dir: ttb, spacing: 4mm,
+      image(reply.companion, width: 120mm, alt: reply.companion_alt),
+      grid(columns: (58mm, 58mm), gutter: 4mm,
+        image(reply.cards.first(), width: 58mm, alt: reply.alt),
+        image(reply.closing_photo, width: 58mm, alt: reply.closing_alt)),
+    ))
+    continue
+  }
+  if "companion" in reply {
+    align(center + horizon, stack(dir: ttb, spacing: 4mm,
+      image(reply.cards.first(), width: 96mm, height: 96mm, fit: "cover", alt: reply.alt),
+      image(reply.companion, width: 96mm, alt: reply.companion_alt),
+    ))
+    continue
   }
   if reply.at("standalone", default: false) {
     align(center + horizon, image(reply.cards.first(), width: if reply.photograph { 128mm } else { 110mm },
       height: if reply.photograph { 178mm } else { 165mm },
       fit: "contain", alt: reply.alt))
+    continue
+  }
+  if reply.cards.len() == 1 and reply.inscription != "" {
+    align(center + horizon, stack(dir: ttb, spacing: 5mm,
+      image(reply.inscription, width: 110mm, height: if individual { 73mm } else { auto }, fit: "contain", alt: reply.greeting + " " + reply.message + " " + reply.signature),
+      align(center, image(reply.cards.first(), width: 68mm)),
+    ))
     continue
   }
   if reply.cards.len() == 1 {

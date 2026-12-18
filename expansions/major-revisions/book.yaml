@@ -292,11 +292,15 @@ appendix:
       cards:
         - randomly.png
     - directory: defence-flags
+      companion: opening.jpg
+      closing_photo: discussion.jpg
       standalone: true
       photograph: true
       cards:
         - flags.jpg
     - directory: defence-plaque
+      companion: disfluency.jpg
+      closing_photo: conclusion.jpg
       standalone: true
       photograph: true
       cards:
@@ -309,6 +313,13 @@ appendix:
         - 1-korea.png
         - 2-the-soup.png
         - 3-the-lunch-invitation.png
+    - author: Ghazaleh
+      directory: ghazaleh
+      photo: ghazalehs-message.jpg
+      viewport: [765, 475, -112, -495, 0]
+      new_sheet: true
+      cards:
+        - a-colleague-and-a-friend.png
 
 sections:
   - guide
@@ -316,3 +327,5 @@ sections:
   - monsters
   - trials
   - appendix
+  - the-candidate
+  - declaration
